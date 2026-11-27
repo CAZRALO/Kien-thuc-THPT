@@ -49,11 +49,11 @@
 
 | Bài toán trọng tâm | Công thức tính nhanh | Ghi chú & Đơn vị |
 | :--- | :--- | :--- |
-| Xác định số nhóm $-OH$ ($x$) | $$x = \frac{2n_{H_2}}{n_{\text{alcohol}}}$$ | Khi tác dụng với $Na, K$ dư |
-| Đốt cháy alcohol no, đơn chức, mạch hở | $$n_{\text{alcohol}} = n_{H_2O} - n_{CO_2}; \quad n = \frac{n_{CO_2}}{n_{\text{alcohol}}}$$ | $n$: số nguyên tử carbon ($n \ge 1$) |
-| Tách nước tạo alkene ($170^\circ\text{C}$) | $$n_{\text{alcohol pứ}} = n_{\text{alkene}} = n_{H_2O}; \quad m_{\text{alcohol pứ}} = m_{\text{alkene}} + m_{H_2O}$$ | Bảo toàn khối lượng ($\text{g}$) |
-| Tách nước tạo ether ($140^\circ\text{C}$) | $$n_{H_2O} = n_{\text{ether}} = \frac{1}{2}n_{\text{alcohol pứ}}; \quad m_{\text{alcohol pứ}} = m_{\text{ether}} + m_{H_2O}$$ | Số ether tối đa từ $k$ alcohol đơn chức: $\frac{k(k+1)}{2}$ |
-| Oxi hóa alcohol bằng $CuO, t^\circ$ | $$\Delta m_{\text{rắn giảm}} = m_{O\text{ (pứ)}} = 16 \cdot n_{\text{alcohol pứ}}$$ | Độ giảm khối lượng chất rắn ($\text{g}$) |
+| Xác định số nhóm $-OH$ ($x$) | $x = \frac{2n_{H_2}}{n_{\text{alcohol}}}$ | Khi tác dụng với $Na, K$ dư |
+| Đốt cháy alcohol no, đơn chức, mạch hở | $n_{\text{alcohol}} = n_{H_2O} - n_{CO_2}; \quad n = \frac{n_{CO_2}}{n_{\text{alcohol}}}$ | $n$: số nguyên tử carbon ($n \ge 1$) |
+| Tách nước tạo alkene ($170^\circ\text{C}$) | $n_{\text{alcohol pứ}} = n_{\text{alkene}} = n_{H_2O}; \quad m_{\text{alcohol pứ}} = m_{\text{alkene}} + m_{H_2O}$ | Bảo toàn khối lượng ($\text{g}$) |
+| Tách nước tạo ether ($140^\circ\text{C}$) | $n_{H_2O} = n_{\text{ether}} = \frac{1}{2}n_{\text{alcohol pứ}}; \quad m_{\text{alcohol pứ}} = m_{\text{ether}} + m_{H_2O}$ | Số ether tối đa từ $k$ alcohol đơn chức: $\frac{k(k+1)}{2}$ |
+| Oxi hóa alcohol bằng $CuO, t^\circ$ | $\Delta m_{\text{rắn giảm}} = m_{O\text{ (pứ)}} = 16 \cdot n_{\text{alcohol pứ}}$ | Độ giảm khối lượng chất rắn ($\text{g}$) |
 
 ---
 

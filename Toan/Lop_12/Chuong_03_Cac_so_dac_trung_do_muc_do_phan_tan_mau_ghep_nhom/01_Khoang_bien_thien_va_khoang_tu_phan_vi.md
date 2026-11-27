@@ -43,11 +43,11 @@ Nếu bảng số liệu ban đầu cho các khoảng rời rạc dạng $[u_i; 
 
 | Đại lượng | Công thức | Giải thích kí hiệu |
 | :--- | :--- | :--- |
-| **Khoảng biến thiên** | $$R = a_{k+1} - a_1$$ | $a_1$: đầu mút trái nhóm đầu có tần số $n_1 > 0$; $a_{k+1}$: đầu mút phải nhóm cuối có tần số $n_k > 0$. |
-| **Tứ phân vị thứ nhất** | $$Q_1 = a_p + \frac{\frac{n}{4} - cf_{p-1}}{n_p}\cdot (a_{p+1} - a_p)$$ | $[a_p; a_{p+1})$ là nhóm đầu tiên có tần số tích lũy $cf_p \ge \frac{n}{4}$; $cf_{p-1} = n_1 + \dots + n_{p-1}$ (quy ước $cf_0 = 0$). |
-| **Tứ phân vị thứ ba** | $$Q_3 = a_q + \frac{\frac{3n}{4} - cf_{q-1}}{n_q}\cdot (a_{q+1} - a_q)$$ | $[a_q; a_{q+1})$ là nhóm đầu tiên có tần số tích lũy $cf_q \ge \frac{3n}{4}$; $cf_{q-1} = n_1 + \dots + n_{q-1}$. |
-| **Khoảng tứ phân vị** | $$\Delta_Q = Q_3 - Q_1$$ | Đo độ rộng vùng chứa $50\%$ dữ liệu ở chính giữa mẫu. |
-| **Ngưỡng giá trị ngoại lệ** | $$x < Q_1 - 1{,}5\Delta_Q \quad \text{hoặc} \quad x > Q_3 + 1{,}5\Delta_Q$$ | Giá trị $x$ nằm ngoài $[Q_1 - 1{,}5\Delta_Q;\, Q_3 + 1{,}5\Delta_Q]$ là giá trị bất thường. |
+| **Khoảng biến thiên** | $R = a_{k+1} - a_1$ | $a_1$: đầu mút trái nhóm đầu có tần số $n_1 > 0$; $a_{k+1}$: đầu mút phải nhóm cuối có tần số $n_k > 0$. |
+| **Tứ phân vị thứ nhất** | $Q_1 = a_p + \frac{\frac{n}{4} - cf_{p-1}}{n_p}\cdot (a_{p+1} - a_p)$ | $[a_p; a_{p+1})$ là nhóm đầu tiên có tần số tích lũy $cf_p \ge \frac{n}{4}$; $cf_{p-1} = n_1 + \dots + n_{p-1}$ (quy ước $cf_0 = 0$). |
+| **Tứ phân vị thứ ba** | $Q_3 = a_q + \frac{\frac{3n}{4} - cf_{q-1}}{n_q}\cdot (a_{q+1} - a_q)$ | $[a_q; a_{q+1})$ là nhóm đầu tiên có tần số tích lũy $cf_q \ge \frac{3n}{4}$; $cf_{q-1} = n_1 + \dots + n_{q-1}$. |
+| **Khoảng tứ phân vị** | $\Delta_Q = Q_3 - Q_1$ | Đo độ rộng vùng chứa $50\%$ dữ liệu ở chính giữa mẫu. |
+| **Ngưỡng giá trị ngoại lệ** | $x < Q_1 - 1{,}5\Delta_Q \quad \text{hoặc} \quad x > Q_3 + 1{,}5\Delta_Q$ | Giá trị $x$ nằm ngoài $[Q_1 - 1{,}5\Delta_Q;\, Q_3 + 1{,}5\Delta_Q]$ là giá trị bất thường. |
 
 ---
 

@@ -44,10 +44,10 @@
 | **Hệ thức truy hồi** | $u_{n+1} = u_n \cdot q$ | $q$: công bội ($q \in \mathbb{R}$) |
 | **Số hạng tổng quát** | $u_n = u_1 \cdot q^{n-1} \quad (n \ge 1)$ | Quy ước $0^0 = 1$ khi $n=1, q=0$ |
 | **Liên hệ hai số hạng bất kì** | $u_n = u_k \cdot q^{n-k} \implies q^{n-k} = \frac{u_n}{u_k}$ | $u_k \ne 0, \; q \ne 0$ |
-| **Tính chất 3 số hạng liên tiếp** | $a, b, c$ lập thành CSN $\Leftrightarrow a \cdot c = b^2$ | $|b|$ là trung bình nhân của $a, c$ (cùng dấu) |
+| **Tính chất 3 số hạng liên tiếp** | $a, b, c$ lập thành CSN $\Leftrightarrow a \cdot c = b^2$ | $\vert b\vert $ là trung bình nhân của $a, c$ (cùng dấu) |
 | **Tổng $n$ số hạng đầu ($q \ne 1$)** | $S_n = u_1 \frac{1 - q^n}{1 - q} = u_1 \frac{q^n - 1}{q - 1}$ | Không dùng khi $q = 1$ |
 | **Tổng $n$ số hạng đầu ($q = 1$)** | $S_n = n \cdot u_1$ | Dãy hằng |
-| **Tổng CSN lùi vô hạn** | $S = \frac{u_1}{1 - q}$ | Điều kiện bắt buộc: $|q| < 1$ |
+| **Tổng CSN lùi vô hạn** | $S = \frac{u_1}{1 - q}$ | Điều kiện bắt buộc: $\vert q\vert  < 1$ |
 
 ---
 

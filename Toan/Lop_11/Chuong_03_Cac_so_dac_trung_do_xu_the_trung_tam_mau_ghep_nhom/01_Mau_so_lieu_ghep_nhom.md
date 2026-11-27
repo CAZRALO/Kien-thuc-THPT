@@ -49,11 +49,11 @@ Khi chia một mẫu số liệu thành $k$ nhóm, cần đảm bảo:
 
 | Tên công thức | Biểu thức toán học | Giải thích kí hiệu |
 | :--- | :---: | :--- |
-| **Độ dài nhóm thứ $i$** | $$l_i = a_{i+1} - a_i$$ | $a_i, a_{i+1}$: đầu mút trái, phải của nhóm thứ $i$ |
-| **Giá trị đại diện** | $$c_i = \frac{a_i + a_{i+1}}{2}$$ | Trung bình cộng hai đầu mút nhóm $[a_i; a_{i+1})$ |
-| **Cỡ mẫu** | $$n = m_1 + m_2 + \dots + m_k = \sum_{i=1}^k m_i$$ | $k$: số nhóm; $m_i$: tần số nhóm $i$ |
-| **Tần số tích lũy** | $$cf_i = m_1 + m_2 + \dots + m_i$$ | Với $cf_0 = 0$ và $cf_k = n$ |
-| **Tần suất nhóm $i$** | $$f_i = \frac{m_i}{n} \quad \text{hoặc} \quad f_i(\%) = \frac{m_i}{n} \cdot 100\%$$ | Tổng các tần suất luôn thỏa mãn $\sum_{i=1}^k f_i = 1$ |
+| **Độ dài nhóm thứ $i$** | $l_i = a_{i+1} - a_i$ | $a_i, a_{i+1}$: đầu mút trái, phải của nhóm thứ $i$ |
+| **Giá trị đại diện** | $c_i = \frac{a_i + a_{i+1}}{2}$ | Trung bình cộng hai đầu mút nhóm $[a_i; a_{i+1})$ |
+| **Cỡ mẫu** | $n = m_1 + m_2 + \dots + m_k = \sum_{i=1}^k m_i$ | $k$: số nhóm; $m_i$: tần số nhóm $i$ |
+| **Tần số tích lũy** | $cf_i = m_1 + m_2 + \dots + m_i$ | Với $cf_0 = 0$ và $cf_k = n$ |
+| **Tần suất nhóm $i$** | $f_i = \frac{m_i}{n} \quad \text{hoặc} \quad f_i(\%) = \frac{m_i}{n} \cdot 100\%$ | Tổng các tần suất luôn thỏa mãn $\sum_{i=1}^k f_i = 1$ |
 
 ---
 

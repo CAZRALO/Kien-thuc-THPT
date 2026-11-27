@@ -63,10 +63,10 @@ Do nguyên tử halogen có độ âm điện lớn hơn carbon, liên kết $C^
 
 | Đại lượng / Quan hệ | Công thức | Giải thích & Đơn vị |
 | :--- | :--- | :--- |
-| Khối lượng mol monohalogenoalkane | $$M_{C_nH_{2n+1}X} = 14n + 1 + M_X$$ | $M_X$: nguyên tử khối halogen ($\text{g/mol}$) |
-| Định lượng halide bằng $AgNO_3$ | $$n_{X^-} = n_{AgX\downarrow} = n_{R-X\text{ (mono)}}$$ | Áp dụng cho $Cl, Br, I$ (vì $AgF$ tan) |
-| Hiệu suất phản ứng | $$H\% = \frac{n_{\text{thực tế}}}{n_{\text{lí thuyết}}} \times 100\%$$ | Tính theo số mol hoặc khối lượng ($\%$) |
-| Thể tích khí ở đkc ($25^\circ\text{C}, 1\text{ bar}$) | $$V = n \times 24{,}79$$ | $V$: lít ($\text{L}$); $n$: số mol khí ($\text{mol}$) |
+| Khối lượng mol monohalogenoalkane | $M_{C_nH_{2n+1}X} = 14n + 1 + M_X$ | $M_X$: nguyên tử khối halogen ($\text{g/mol}$) |
+| Định lượng halide bằng $AgNO_3$ | $n_{X^-} = n_{AgX\downarrow} = n_{R-X\text{ (mono)}}$ | Áp dụng cho $Cl, Br, I$ (vì $AgF$ tan) |
+| Hiệu suất phản ứng | $H\% = \frac{n_{\text{thực tế}}}{n_{\text{lí thuyết}}} \times 100\%$ | Tính theo số mol hoặc khối lượng ($\%$) |
+| Thể tích khí ở đkc ($25^\circ\text{C}, 1\text{ bar}$) | $V = n \times 24{,}79$ | $V$: lít ($\text{L}$); $n$: số mol khí ($\text{mol}$) |
 
 ---
 

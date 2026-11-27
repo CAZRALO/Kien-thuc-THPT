@@ -47,10 +47,10 @@ Giả sử một công việc gồm $k$ công đoạn liên tiếp $C_1, C_2, \d
 
 | Tên quy tắc / Mô hình | Công thức toán học | Giải thích kí hiệu |
 | :--- | :--- | :--- |
-| **Quy tắc cộng ($k$ phương án rời nhau)** | $$N = n_1 + n_2 + \dots + n_k$$ | $n_i$: số cách của phương án thứ $i$ ($n_i \in \mathbb{N}^*$) |
-| **Quy tắc cộng (2 tập có giao)** | $$n(A \cup B) = n(A) + n(B) - n(A \cap B)$$ | $n(A), n(B)$: số phần tử của $A, B$; $n(A \cap B)$: phần tử chung |
-| **Quy tắc nhân ($k$ công đoạn)** | $$N = n_1 \cdot n_2 \cdots n_k$$ | $n_i$: số cách chọn ở công đoạn thứ $i$ (ứng với các bước trước) |
-| **Phương pháp phần bù** | $$N_{\text{thỏa mãn}} = N_{\text{tất cả}} - N_{\text{không thỏa mãn}}$$ | Dùng khi bài toán yêu cầu "ít nhất một..." hoặc tránh nhiều trường hợp |
+| **Quy tắc cộng ($k$ phương án rời nhau)** | $N = n_1 + n_2 + \dots + n_k$ | $n_i$: số cách của phương án thứ $i$ ($n_i \in \mathbb{N}^*$) |
+| **Quy tắc cộng (2 tập có giao)** | $n(A \cup B) = n(A) + n(B) - n(A \cap B)$ | $n(A), n(B)$: số phần tử của $A, B$; $n(A \cap B)$: phần tử chung |
+| **Quy tắc nhân ($k$ công đoạn)** | $N = n_1 \cdot n_2 \cdots n_k$ | $n_i$: số cách chọn ở công đoạn thứ $i$ (ứng với các bước trước) |
+| **Phương pháp phần bù** | $N_{\text{thỏa mãn}} = N_{\text{tất cả}} - N_{\text{không thỏa mãn}}$ | Dùng khi bài toán yêu cầu "ít nhất một..." hoặc tránh nhiều trường hợp |
 
 ---
 

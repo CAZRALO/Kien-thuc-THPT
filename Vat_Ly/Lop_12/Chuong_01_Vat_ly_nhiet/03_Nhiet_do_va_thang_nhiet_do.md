@@ -38,10 +38,10 @@
 
 | Nội dung | Công thức chuẩn | Ghi chú quan trọng |
 |:---|:---:|:---|
-| **Chuyển đổi Celsius $\leftrightarrow$ Kelvin** | $$T(\text{K}) = t(^{\circ}\text{C}) + 273{,}15$$ | Theo chuẩn GDPT 2018 dùng hằng số $273{,}15$ (chỉ làm tròn $273$ khi đề bài cho phép) |
-| **Độ biến thiên nhiệt độ (Celsius & Kelvin)** | $$\Delta T(\text{K}) = \Delta t(^{\circ}\text{C})$$ | Khoảng chia độ lớn $1\text{ K}$ bằng đúng $1\,^{\circ}\text{C}$ |
-| **Chuyển đổi Celsius $\leftrightarrow$ Fahrenheit** | $$t(^{\circ}\text{F}) = 1{,}8 \cdot t(^{\circ}\text{C}) + 32$$ | Tương ứng với độ biến thiên: $\Delta t(^{\circ}\text{F}) = 1{,}8 \cdot \Delta t(^{\circ}\text{C})$ |
-| **Phương trình nhiệt kế tuyến tính** | $$\frac{t - t_0}{t_{100} - t_0} = \frac{X - X_0}{X_{100} - X_0}$$ | $X$: giá trị chỉ trên nhiệt kế (chiều dài cột thủy ngân, số chỉ vạch sai...) tại nhiệt độ $t$ |
+| **Chuyển đổi Celsius $\leftrightarrow$ Kelvin** | $T(\text{K}) = t(^{\circ}\text{C}) + 273{,}15$ | Theo chuẩn GDPT 2018 dùng hằng số $273{,}15$ (chỉ làm tròn $273$ khi đề bài cho phép) |
+| **Độ biến thiên nhiệt độ (Celsius & Kelvin)** | $\Delta T(\text{K}) = \Delta t(^{\circ}\text{C})$ | Khoảng chia độ lớn $1\text{ K}$ bằng đúng $1\,^{\circ}\text{C}$ |
+| **Chuyển đổi Celsius $\leftrightarrow$ Fahrenheit** | $t(^{\circ}\text{F}) = 1{,}8 \cdot t(^{\circ}\text{C}) + 32$ | Tương ứng với độ biến thiên: $\Delta t(^{\circ}\text{F}) = 1{,}8 \cdot \Delta t(^{\circ}\text{C})$ |
+| **Phương trình nhiệt kế tuyến tính** | $\frac{t - t_0}{t_{100} - t_0} = \frac{X - X_0}{X_{100} - X_0}$ | $X$: giá trị chỉ trên nhiệt kế (chiều dài cột thủy ngân, số chỉ vạch sai...) tại nhiệt độ $t$ |
 
 ---
 

@@ -38,11 +38,11 @@ Trong khai triển $(a+b)^n$ (với $n \in \{4, 5\}$, và tổng quát $n \in \m
 
 | Nội dung | Công thức chuẩn | Ghi chú |
 | :--- | :--- | :--- |
-| **Khai triển $(a+b)^4$** | $$(a+b)^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4$$ | Hệ số: $1 - 4 - 6 - 4 - 1$ |
-| **Khai triển $(a+b)^5$** | $$(a+b)^5 = a^5 + 5a^4b + 10a^3b^2 + 10a^2b^3 + 5ab^4 + b^5$$ | Hệ số: $1 - 5 - 10 - 10 - 5 - 1$ |
-| **Số hạng tổng quát ($k$ từ $0$ đến $n$)** | $$T_{k+1} = C_n^k a^{n-k} b^k$$ | $n \in \{4; 5\}$ (GDPT 2018); $0 \le k \le n$ |
-| **Tổng các hệ số tổ hợp** | $$C_n^0 + C_n^1 + \dots + C_n^n = 2^n$$ | Thay $a = 1, b = 1$ vào $(a+b)^n$ |
-| **Tổng đan dấu các hệ số** | $$C_n^0 - C_n^1 + C_n^2 - \dots + (-1)^n C_n^n = 0$$ | Thay $a = 1, b = -1$ vào $(a+b)^n$ |
+| **Khai triển $(a+b)^4$** | $(a+b)^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4$ | Hệ số: $1 - 4 - 6 - 4 - 1$ |
+| **Khai triển $(a+b)^5$** | $(a+b)^5 = a^5 + 5a^4b + 10a^3b^2 + 10a^2b^3 + 5ab^4 + b^5$ | Hệ số: $1 - 5 - 10 - 10 - 5 - 1$ |
+| **Số hạng tổng quát ($k$ từ $0$ đến $n$)** | $T_{k+1} = C_n^k a^{n-k} b^k$ | $n \in \{4; 5\}$ (GDPT 2018); $0 \le k \le n$ |
+| **Tổng các hệ số tổ hợp** | $C_n^0 + C_n^1 + \dots + C_n^n = 2^n$ | Thay $a = 1, b = 1$ vào $(a+b)^n$ |
+| **Tổng đan dấu các hệ số** | $C_n^0 - C_n^1 + C_n^2 - \dots + (-1)^n C_n^n = 0$ | Thay $a = 1, b = -1$ vào $(a+b)^n$ |
 
 ---
 

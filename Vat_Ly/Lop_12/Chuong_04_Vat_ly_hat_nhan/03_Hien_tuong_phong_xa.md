@@ -42,12 +42,12 @@
 
 | Đại lượng | Công thức | Ý nghĩa & Đơn vị |
 | :--- | :--- | :--- |
-| **Hằng số phóng xạ** | $$\lambda = \frac{\ln 2}{T} \approx \frac{0{,}693}{T}$$ | $T$: chu kì bán rã ($\text{s}$); $\lambda$ ($\text{s}^{-1}$) |
-| **Số hạt còn lại sau thời gian $t$** | $$N(t) = N_0 e^{-\lambda t} = N_0 \cdot 2^{-t/T}$$ | $N_0$: số hạt ban đầu |
-| **Khối lượng còn lại** | $$m(t) = m_0 e^{-\lambda t} = m_0 \cdot 2^{-t/T}$$ | $m_0$: khối lượng ban đầu |
-| **Số hạt đã phân rã** | $$\Delta N = N_0 - N(t) = N_0\left(1 - 2^{-t/T}\right)$$ | Nếu hạt nhân con bền: $N_{\text{con}} = \Delta N$ |
-| **Khối lượng hạt nhân con tạo thành** | $$m_{\text{con}} = m_0 \frac{A_{\text{con}}}{A_{\text{mẹ}}} \left(1 - 2^{-t/T}\right)$$ | $A_{\text{con}}, A_{\text{mẹ}}$: số khối hạt con, hạt mẹ |
-| **Độ phóng xạ tại thời điểm $t$** | $$H(t) = \lambda N(t) = H_0 e^{-\lambda t} = H_0 \cdot 2^{-t/T}$$ | $H_0 = \lambda N_0$ ($\text{Bq}$) |
+| **Hằng số phóng xạ** | $\lambda = \frac{\ln 2}{T} \approx \frac{0{,}693}{T}$ | $T$: chu kì bán rã ($\text{s}$); $\lambda$ ($\text{s}^{-1}$) |
+| **Số hạt còn lại sau thời gian $t$** | $N(t) = N_0 e^{-\lambda t} = N_0 \cdot 2^{-t/T}$ | $N_0$: số hạt ban đầu |
+| **Khối lượng còn lại** | $m(t) = m_0 e^{-\lambda t} = m_0 \cdot 2^{-t/T}$ | $m_0$: khối lượng ban đầu |
+| **Số hạt đã phân rã** | $\Delta N = N_0 - N(t) = N_0\left(1 - 2^{-t/T}\right)$ | Nếu hạt nhân con bền: $N_{\text{con}} = \Delta N$ |
+| **Khối lượng hạt nhân con tạo thành** | $m_{\text{con}} = m_0 \frac{A_{\text{con}}}{A_{\text{mẹ}}} \left(1 - 2^{-t/T}\right)$ | $A_{\text{con}}, A_{\text{mẹ}}$: số khối hạt con, hạt mẹ |
+| **Độ phóng xạ tại thời điểm $t$** | $H(t) = \lambda N(t) = H_0 e^{-\lambda t} = H_0 \cdot 2^{-t/T}$ | $H_0 = \lambda N_0$ ($\text{Bq}$) |
 
 ---
 

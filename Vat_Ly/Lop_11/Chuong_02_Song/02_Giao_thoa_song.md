@@ -42,11 +42,11 @@ Cho hai nguồn kết hợp $S_1, S_2$ **cùng pha**, cùng biên độ $A$, bư
 
 | Nội dung | Công thức | Điều kiện & Ghi chú |
 | :--- | :--- | :--- |
-| **Phương trình giao thoa tại $M$** | $$u_M = 2A \cos\left[\frac{\pi(d_2 - d_1)}{\lambda}\right] \cos\left[\omega t - \frac{\pi(d_1 + d_2)}{\lambda}\right]$$ | $d_1, d_2$ ($\text{m}$) là khoảng cách từ $M$ đến $S_1, S_2$ |
-| **Biên độ sóng tổng hợp tại $M$** | $$A_M = 2A \left\lvert \cos\left[\frac{\pi(d_2 - d_1)}{\lambda}\right] \right\rvert$$ | Trường hợp tổng quát $A_1 \neq A_2$: $A_M = \sqrt{A_1^2 + A_2^2 + 2A_1 A_2 \cos\Delta\varphi_M}$ |
-| **Vị trí cực đại giao thoa** | $$d_2 - d_1 = k\lambda$$ | $k \in \mathbb{Z}$ ($k = 0, \pm 1, \pm 2, \dots$), $A_{\max} = 2A$ |
-| **Vị trí cực tiểu giao thoa** | $$d_2 - d_1 = \left(k + \frac{1}{2}\right)\lambda$$ | $k \in \mathbb{Z}$ ($k = 0, \pm 1, \pm 2, \dots$), $A_{\min} = 0$ |
-| **Khoảng cách giữa các vân trên $S_1 S_2$** | $$\Delta x_{\text{CĐ-CĐ}} = \Delta x_{\text{CT-CT}} = \frac{\lambda}{2}$$ | Khoảng cách giữa cực đại và cực tiểu kề nhau là $\frac{\lambda}{4}$ |
+| **Phương trình giao thoa tại $M$** | $u_M = 2A \cos\left[\frac{\pi(d_2 - d_1)}{\lambda}\right] \cos\left[\omega t - \frac{\pi(d_1 + d_2)}{\lambda}\right]$ | $d_1, d_2$ ($\text{m}$) là khoảng cách từ $M$ đến $S_1, S_2$ |
+| **Biên độ sóng tổng hợp tại $M$** | $A_M = 2A \left\lvert \cos\left[\frac{\pi(d_2 - d_1)}{\lambda}\right] \right\rvert$ | Trường hợp tổng quát $A_1 \neq A_2$: $A_M = \sqrt{A_1^2 + A_2^2 + 2A_1 A_2 \cos\Delta\varphi_M}$ |
+| **Vị trí cực đại giao thoa** | $d_2 - d_1 = k\lambda$ | $k \in \mathbb{Z}$ ($k = 0, \pm 1, \pm 2, \dots$), $A_{\max} = 2A$ |
+| **Vị trí cực tiểu giao thoa** | $d_2 - d_1 = \left(k + \frac{1}{2}\right)\lambda$ | $k \in \mathbb{Z}$ ($k = 0, \pm 1, \pm 2, \dots$), $A_{\min} = 0$ |
+| **Khoảng cách giữa các vân trên $S_1 S_2$** | $\Delta x_{\text{CĐ-CĐ}} = \Delta x_{\text{CT-CT}} = \frac{\lambda}{2}$ | Khoảng cách giữa cực đại và cực tiểu kề nhau là $\frac{\lambda}{4}$ |
 
 *(Mở rộng: Nếu hai nguồn **ngược pha**, điều kiện cực đại là $d_2 - d_1 = \left(k + \frac{1}{2}\right)\lambda$ và cực tiểu là $d_2 - d_1 = k\lambda$).*
 

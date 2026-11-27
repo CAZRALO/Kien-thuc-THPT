@@ -37,11 +37,11 @@
 
 | Đại Lượng / Quy Tắc | Công Thức Toán Học | Chú Thích Kí Hiệu & Đơn Vị |
 |:---|:---|:---|
-| **Mối liên hệ hạt cơ bản** | $$Z = p = e \quad ; \quad A = Z + N$$ | $Z$: số hiệu nguyên tử; $N$: số neutron; $A$: số khối |
-| **Nguyên tử khối trung bình** (theo % số nguyên tử) | $$\overline{A} = \frac{A_1 \cdot x_1 + A_2 \cdot x_2 + \dots + A_n \cdot x_n}{100}$$ | $A_i$: số khối đồng vị thứ $i$; $x_i$: phần trăm số nguyên tử ($\sum x_i = 100\%$) |
-| **Nguyên tử khối trung bình** (theo tỉ lệ số nguyên tử) | $$\overline{A} = \frac{A_1 \cdot a_1 + A_2 \cdot a_2 + \dots + A_n \cdot a_n}{a_1 + a_2 + \dots + a_n}$$ | $a_i$: số nguyên tử (hoặc số mol) tương ứng của đồng vị thứ $i$ |
-| **Quy tắc đường chéo** (cho 2 đồng vị $A_1 < \overline{A} < A_2$) | $$\frac{x_1}{x_2} = \frac{A_2 - \overline{A}}{\overline{A} - A_1}$$ | Tính nhanh tỉ lệ % số nguyên tử của 2 đồng vị |
-| **% khối lượng đồng vị $A_1$** trong hợp chất $\text{X}_m\text{Y}_k$ | $$\%m_{A_1} = \frac{m \cdot \left(\frac{x_1}{100}\right) \cdot A_1}{M_{\text{X}_m\text{Y}_k}} \times 100\%$$ | $M_{\text{X}_m\text{Y}_k}$ tính theo nguyên tử khối trung bình $\overline{A}_{\text{X}}$ |
+| **Mối liên hệ hạt cơ bản** | $Z = p = e \quad ; \quad A = Z + N$ | $Z$: số hiệu nguyên tử; $N$: số neutron; $A$: số khối |
+| **Nguyên tử khối trung bình** (theo % số nguyên tử) | $\overline{A} = \frac{A_1 \cdot x_1 + A_2 \cdot x_2 + \dots + A_n \cdot x_n}{100}$ | $A_i$: số khối đồng vị thứ $i$; $x_i$: phần trăm số nguyên tử ($\sum x_i = 100\%$) |
+| **Nguyên tử khối trung bình** (theo tỉ lệ số nguyên tử) | $\overline{A} = \frac{A_1 \cdot a_1 + A_2 \cdot a_2 + \dots + A_n \cdot a_n}{a_1 + a_2 + \dots + a_n}$ | $a_i$: số nguyên tử (hoặc số mol) tương ứng của đồng vị thứ $i$ |
+| **Quy tắc đường chéo** (cho 2 đồng vị $A_1 < \overline{A} < A_2$) | $\frac{x_1}{x_2} = \frac{A_2 - \overline{A}}{\overline{A} - A_1}$ | Tính nhanh tỉ lệ % số nguyên tử của 2 đồng vị |
+| **% khối lượng đồng vị $A_1$** trong hợp chất $\text{X}_m\text{Y}_k$ | $\%m_{A_1} = \frac{m \cdot \left(\frac{x_1}{100}\right) \cdot A_1}{M_{\text{X}_m\text{Y}_k}} \times 100\%$ | $M_{\text{X}_m\text{Y}_k}$ tính theo nguyên tử khối trung bình $\overline{A}_{\text{X}}$ |
 
 ---
 

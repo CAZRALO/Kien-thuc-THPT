@@ -34,12 +34,12 @@ Cho mẫu số liệu ghép nhóm gồm $k$ nhóm $[a_1; a_2), [a_2; a_3), \dots
 
 | Đại lượng | Công thức | Ghi chú & Ý nghĩa |
 | :--- | :--- | :--- |
-| **Giá trị đại diện** | $$c_i = \frac{a_i + a_{i+1}}{2}$$ | $a_i, a_{i+1}$ là hai đầu mút của nhóm thứ $i$ ($1 \le i \le k$). |
-| **Số trung bình cộng** | $$\overline{x} = \frac{1}{n}\sum_{i=1}^{k} n_i c_i$$ | Với $n = \sum_{i=1}^{k} n_i$ là cỡ mẫu. |
-| **Phương sai (định nghĩa)** | $$s^2 = \frac{1}{n}\sum_{i=1}^{k} n_i (c_i - \overline{x})^2$$ | Dùng tốt khi $\overline{x}$ là số thập phân đẹp. |
-| **Phương sai (tính nhanh)** | $$s^2 = \left(\frac{1}{n}\sum_{i=1}^{k} n_i c_i^2\right) - (\overline{x})^2$$ | Giảm sai số làm tròn khi $\overline{x}$ là số thập phân vô hạn. |
-| **Độ lệch chuẩn** | $$s = \sqrt{s^2}$$ | Cùng đơn vị đo với mẫu số liệu ban đầu. |
-| **Biến đổi tuyến tính** | $$y_i = a x_i + b \implies s_y^2 = a^2 s_x^2,\ s_y = \lvert a\rvert s_x$$ | Cộng thêm hằng số $b$ không làm thay đổi độ phân tán. |
+| **Giá trị đại diện** | $c_i = \frac{a_i + a_{i+1}}{2}$ | $a_i, a_{i+1}$ là hai đầu mút của nhóm thứ $i$ ($1 \le i \le k$). |
+| **Số trung bình cộng** | $\overline{x} = \frac{1}{n}\sum_{i=1}^{k} n_i c_i$ | Với $n = \sum_{i=1}^{k} n_i$ là cỡ mẫu. |
+| **Phương sai (định nghĩa)** | $s^2 = \frac{1}{n}\sum_{i=1}^{k} n_i (c_i - \overline{x})^2$ | Dùng tốt khi $\overline{x}$ là số thập phân đẹp. |
+| **Phương sai (tính nhanh)** | $s^2 = \left(\frac{1}{n}\sum_{i=1}^{k} n_i c_i^2\right) - (\overline{x})^2$ | Giảm sai số làm tròn khi $\overline{x}$ là số thập phân vô hạn. |
+| **Độ lệch chuẩn** | $s = \sqrt{s^2}$ | Cùng đơn vị đo với mẫu số liệu ban đầu. |
+| **Biến đổi tuyến tính** | $y_i = a x_i + b \implies s_y^2 = a^2 s_x^2,\ s_y = \lvert a\rvert s_x$ | Cộng thêm hằng số $b$ không làm thay đổi độ phân tán. |
 
 ---
 

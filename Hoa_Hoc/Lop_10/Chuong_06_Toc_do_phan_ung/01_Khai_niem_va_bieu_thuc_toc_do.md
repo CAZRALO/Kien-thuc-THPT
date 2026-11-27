@@ -44,10 +44,10 @@ Cho phản ứng tổng quát: $a\text{A} + b\text{B} \longrightarrow c\text{C} 
 
 | Nội dung | Công thức chuẩn | Giải thích kí hiệu & Đơn vị |
 | :--- | :--- | :--- |
-| **Tốc độ trung bình** | $$\bar{v} = -\frac{1}{a}\frac{\Delta C_\text{A}}{\Delta t} = -\frac{1}{b}\frac{\Delta C_\text{B}}{\Delta t} = \frac{1}{c}\frac{\Delta C_\text{C}}{\Delta t} = \frac{1}{d}\frac{\Delta C_\text{D}}{\Delta t}$$ | $\Delta C = C_2 - C_1$ ($\text{M}$); $\Delta t = t_2 - t_1 > 0$ ($\text{s}$, $\text{min}$, $\text{h}$). Chất phản ứng có $\Delta C < 0$ nên đặt dấu trừ để $\bar{v} > 0$. |
-| **Độ biến thiên nồng độ theo tỉ lệ mol** | $$\frac{|\Delta C_\text{A}|}{a} = \frac{|\Delta C_\text{B}|}{b} = \frac{\Delta C_\text{C}}{c} = \frac{\Delta C_\text{D}}{d}$$ | Dùng để suy nhanh nồng độ các chất còn lại từ dữ kiện một chất đã biết. |
-| **Định luật tác dụng khối lượng** | $$v = k \cdot [\text{A}]^a \cdot [\text{B}]^b = k \cdot C_\text{A}^a \cdot C_\text{B}^b$$ | $v$: tốc độ tức thời ($\text{M}\cdot\text{s}^{-1}$); $[\text{A}], [\text{B}]$: nồng độ mol tại thời điểm xét ($\text{M}$); $k$: hằng số tốc độ. |
-| **Đơn vị của $k$** | $$\text{Đơn vị}(k) = \text{M}^{1-(a+b)} \cdot \text{s}^{-1}$$ | Phụ thuộc tổng bậc phản ứng $(a + b)$. Ví dụ: $a + b = 2 \Rightarrow k$ có đơn vị $\text{M}^{-1}\cdot\text{s}^{-1}$. |
+| **Tốc độ trung bình** | $\bar{v} = -\frac{1}{a}\frac{\Delta C_\text{A}}{\Delta t} = -\frac{1}{b}\frac{\Delta C_\text{B}}{\Delta t} = \frac{1}{c}\frac{\Delta C_\text{C}}{\Delta t} = \frac{1}{d}\frac{\Delta C_\text{D}}{\Delta t}$ | $\Delta C = C_2 - C_1$ ($\text{M}$); $\Delta t = t_2 - t_1 > 0$ ($\text{s}$, $\text{min}$, $\text{h}$). Chất phản ứng có $\Delta C < 0$ nên đặt dấu trừ để $\bar{v} > 0$. |
+| **Độ biến thiên nồng độ theo tỉ lệ mol** | $\frac{\vert \Delta C_\text{A}\vert }{a} = \frac{\vert \Delta C_\text{B}\vert }{b} = \frac{\Delta C_\text{C}}{c} = \frac{\Delta C_\text{D}}{d}$ | Dùng để suy nhanh nồng độ các chất còn lại từ dữ kiện một chất đã biết. |
+| **Định luật tác dụng khối lượng** | $v = k \cdot [\text{A}]^a \cdot [\text{B}]^b = k \cdot C_\text{A}^a \cdot C_\text{B}^b$ | $v$: tốc độ tức thời ($\text{M}\cdot\text{s}^{-1}$); $[\text{A}], [\text{B}]$: nồng độ mol tại thời điểm xét ($\text{M}$); $k$: hằng số tốc độ. |
+| **Đơn vị của $k$** | $\text{Đơn vị}(k) = \text{M}^{1-(a+b)} \cdot \text{s}^{-1}$ | Phụ thuộc tổng bậc phản ứng $(a + b)$. Ví dụ: $a + b = 2 \Rightarrow k$ có đơn vị $\text{M}^{-1}\cdot\text{s}^{-1}$. |
 
 ---
 

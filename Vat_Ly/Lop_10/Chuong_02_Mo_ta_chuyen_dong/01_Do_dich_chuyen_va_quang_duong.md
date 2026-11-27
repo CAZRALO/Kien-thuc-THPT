@@ -45,11 +45,11 @@
 
 | Đại lượng / Quy tắc | Công thức | Giải thích kí hiệu & Đơn vị (SI) |
 | :--- | :--- | :--- |
-| **Độ dịch chuyển trên trục $Ox$** | $$d = x_2 - x_1 = \Delta x$$ | $x_1, x_2$: tọa độ đầu và cuối ($\text{m}$); $d$: độ dịch chuyển đại số ($\text{m}$) |
-| **Tổng hợp độ dịch chuyển (vectơ)** | $$\vec{d} = \vec{d}_1 + \vec{d}_2 + \dots + \vec{d}_n$$ | $\vec{d}_i$: các độ dịch chuyển thành phần ($\text{m}$) |
-| **Hai độ dịch chuyển cùng phương** | $$d = d_1 + d_2$$ | Chiếu lên trục $Ox$: cùng chiều lấy dấu $+$, ngược chiều lấy dấu $-$ |
-| **Hai độ dịch chuyển vuông góc** | $$d = \sqrt{d_1^2 + d_2^2}$$ | Góc lệch $\alpha$ so với $\vec{d}_1$: $\tan\alpha = \dfrac{\lvert d_2 \rvert}{\lvert d_1 \rvert}$ |
-| **Quan hệ với quãng đường** | $$s \ge \lvert \vec{d} \rvert$$ | Dấu "$=$" xảy ra khi và chỉ khi vật đi thẳng không đổi chiều |
+| **Độ dịch chuyển trên trục $Ox$** | $d = x_2 - x_1 = \Delta x$ | $x_1, x_2$: tọa độ đầu và cuối ($\text{m}$); $d$: độ dịch chuyển đại số ($\text{m}$) |
+| **Tổng hợp độ dịch chuyển (vectơ)** | $\vec{d} = \vec{d}_1 + \vec{d}_2 + \dots + \vec{d}_n$ | $\vec{d}_i$: các độ dịch chuyển thành phần ($\text{m}$) |
+| **Hai độ dịch chuyển cùng phương** | $d = d_1 + d_2$ | Chiếu lên trục $Ox$: cùng chiều lấy dấu $+$, ngược chiều lấy dấu $-$ |
+| **Hai độ dịch chuyển vuông góc** | $d = \sqrt{d_1^2 + d_2^2}$ | Góc lệch $\alpha$ so với $\vec{d}_1$: $\tan\alpha = \dfrac{\lvert d_2 \rvert}{\lvert d_1 \rvert}$ |
+| **Quan hệ với quãng đường** | $s \ge \lvert \vec{d} \rvert$ | Dấu "$=$" xảy ra khi và chỉ khi vật đi thẳng không đổi chiều |
 
 ---
 

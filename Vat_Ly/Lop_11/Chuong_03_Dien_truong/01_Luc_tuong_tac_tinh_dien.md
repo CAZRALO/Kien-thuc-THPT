@@ -43,10 +43,10 @@
 
 | Đại lượng / Định luật | Biểu thức chuẩn | Kí hiệu & Đơn vị (SI) |
 | :--- | :--- | :--- |
-| **Định luật Coulomb trong chân không** | $$F = \frac{|q_1 q_2|}{4\pi\varepsilon_0 r^2} = k\frac{|q_1 q_2|}{r^2}$$ | $F$: độ lớn lực tĩnh điện ($\text{N}$)<br>$q_1, q_2$: giá trị điện tích ($\text{C}$)<br>$r$: khoảng cách hai điện tích ($\text{m}$) |
-| **Hằng số Coulomb $k$** | $$k = \frac{1}{4\pi\varepsilon_0} \approx 9 \times 10^9\ \frac{\text{N}\cdot\text{m}^2}{\text{C}^2}$$ | $\varepsilon_0 \approx 8{,}85 \times 10^{-12}\ \frac{\text{C}^2}{\text{N}\cdot\text{m}^2}$ (hằng số điện) |
-| **Định luật Coulomb trong điện môi** | $$F = k\frac{|q_1 q_2|}{\varepsilon r^2}$$ | $\varepsilon$: hằng số điện môi (không đơn vị, $\varepsilon \ge 1$) |
-| **Tổng hợp hai lực đồng quy** | $$F = \sqrt{F_1^2 + F_2^2 + 2F_1 F_2 \cos\alpha}$$ | $\alpha = (\vec{F}_1, \vec{F}_2)$: góc hợp bởi hai vectơ lực thành phần |
+| **Định luật Coulomb trong chân không** | $F = \frac{\vert q_1 q_2\vert }{4\pi\varepsilon_0 r^2} = k\frac{\vert q_1 q_2\vert }{r^2}$ | $F$: độ lớn lực tĩnh điện ($\text{N}$)<br>$q_1, q_2$: giá trị điện tích ($\text{C}$)<br>$r$: khoảng cách hai điện tích ($\text{m}$) |
+| **Hằng số Coulomb $k$** | $k = \frac{1}{4\pi\varepsilon_0} \approx 9 \times 10^9\ \frac{\text{N}\cdot\text{m}^2}{\text{C}^2}$ | $\varepsilon_0 \approx 8{,}85 \times 10^{-12}\ \frac{\text{C}^2}{\text{N}\cdot\text{m}^2}$ (hằng số điện) |
+| **Định luật Coulomb trong điện môi** | $F = k\frac{\vert q_1 q_2\vert }{\varepsilon r^2}$ | $\varepsilon$: hằng số điện môi (không đơn vị, $\varepsilon \ge 1$) |
+| **Tổng hợp hai lực đồng quy** | $F = \sqrt{F_1^2 + F_2^2 + 2F_1 F_2 \cos\alpha}$ | $\alpha = (\vec{F}_1, \vec{F}_2)$: góc hợp bởi hai vectơ lực thành phần |
 
 ---
 
@@ -56,8 +56,8 @@
 flowchart TD
     A["Lực Tương Tác Tĩnh Điện"] --> B["Hai điện tích điểm q1, q2"]
     B --> C{"Xét dấu tích q1.q2"}
-    C -- "q1.q2 &gt; 0" --> D["Cùng dấu: Lực đẩy"]
-    C -- "q1.q2 &lt; 0" --> E["Trái dấu: Lực hút"]
+    C -- "q1.q2 > 0" --> D["Cùng dấu: Lực đẩy"]
+    C -- "q1.q2 < 0" --> E["Trái dấu: Lực hút"]
     B --> F["Độ lớn: F = k.|q1.q2| / (epsilon.r^2)"]
     A --> G["Nhiều điện tích tác dụng lên q0"]
     G --> H["Nguyên lí chồng chất: F_tong = F1 + F2 + ..."]

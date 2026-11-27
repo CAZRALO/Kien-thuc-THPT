@@ -48,10 +48,10 @@
 
 | Đại lượng / Nội dung | Công thức biểu diễn | Giải thích kí hiệu & Đơn vị |
 | :--- | :--- | :--- |
-| **Điều kiện cân bằng** | $$v_t = v_n > 0$$ | $v_t, v_n$: tốc độ phản ứng thuận và nghịch ($\text{mol}\cdot\text{L}^{-1}\cdot\text{s}^{-1}$) |
-| **Hằng số cân bằng $K_c$** | $$K_c = \frac{[\text{C}]^c \cdot [\text{D}]^d}{[\text{A}]^a \cdot [\text{B}]^b}$$ | $[\text{A}], [\text{B}], [\text{C}], [\text{D}]$: nồng độ mol tại trạng thái cân bằng ($\text{M}$ hay $\text{mol/L}$); $a,b,c,d$: hệ số tỉ lượng |
-| **Biến thiên số mol khí** | $$\Delta n_{\text{khí}} = \sum n_{\text{khí (sản phẩm)}} - \sum n_{\text{khí (tham gia)}}$$ | Dùng để xét ảnh hưởng của áp suất lên cân bằng hệ khí |
-| **Quan hệ nồng độ** | $$[\text{X}]_{cb} = [\text{X}]_0 \pm \Delta [\text{X}]$$ | $[\text{X}]_0$: nồng độ ban đầu ($\text{M}$); $\Delta [\text{X}]$: lượng nồng độ đã phản ứng hoặc tạo thành ($\text{M}$) |
+| **Điều kiện cân bằng** | $v_t = v_n > 0$ | $v_t, v_n$: tốc độ phản ứng thuận và nghịch ($\text{mol}\cdot\text{L}^{-1}\cdot\text{s}^{-1}$) |
+| **Hằng số cân bằng $K_c$** | $K_c = \frac{[\text{C}]^c \cdot [\text{D}]^d}{[\text{A}]^a \cdot [\text{B}]^b}$ | $[\text{A}], [\text{B}], [\text{C}], [\text{D}]$: nồng độ mol tại trạng thái cân bằng ($\text{M}$ hay $\text{mol/L}$); $a,b,c,d$: hệ số tỉ lượng |
+| **Biến thiên số mol khí** | $\Delta n_{\text{khí}} = \sum n_{\text{khí (sản phẩm)}} - \sum n_{\text{khí (tham gia)}}$ | Dùng để xét ảnh hưởng của áp suất lên cân bằng hệ khí |
+| **Quan hệ nồng độ** | $[\text{X}]_{cb} = [\text{X}]_0 \pm \Delta [\text{X}]$ | $[\text{X}]_0$: nồng độ ban đầu ($\text{M}$); $\Delta [\text{X}]$: lượng nồng độ đã phản ứng hoặc tạo thành ($\text{M}$) |
 
 ---
 

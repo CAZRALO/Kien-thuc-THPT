@@ -68,7 +68,7 @@ flowchart TD
     C -->|"Quy tắc 1: Hàm tổng quát"| D["Lập bảng biến thiên xét dấu f'(x)"]
     D --> E["Đổi dấu + sang - : Cực đại | - sang + : Cực tiểu"]
     C -->|"Quy tắc 2: Hàm khả vi cấp 2 tại x_0"| F["Tính f''(x_0) tại nghiệm f'(x_0)=0"]
-    F --> G["f''(x_0) &lt; 0: Cực đại | f''(x_0) &gt; 0: Cực tiểu"]
+    F --> G["f''(x_0) < 0: Cực đại | f''(x_0) > 0: Cực tiểu"]
 ```
 
 ### 2. Hình biểu diễn: Đồ thị hàm số tại điểm cực đại và điểm cực tiểu

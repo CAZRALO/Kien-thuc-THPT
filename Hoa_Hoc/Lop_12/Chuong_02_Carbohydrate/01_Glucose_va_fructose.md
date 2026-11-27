@@ -74,7 +74,7 @@ flowchart TD
     C --> G["Không làm mất màu nước Br2"]
     B --> H["Hòa tan Cu(OH)2 tạo phức xanh lam"]
     C --> H
-    B --> I["Tráng bạc Tollens (2Ag) &amp; Cu2O đỏ gạch"]
+    B --> I["Tráng bạc Tollens (2Ag) & Cu2O đỏ gạch"]
     C --> I
     B --> J["Lên men -> 2 C2H5OH + 2 CO2"]
 ```

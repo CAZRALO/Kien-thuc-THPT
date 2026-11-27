@@ -33,12 +33,12 @@
 
 | Số đặc trưng | Kí hiệu | Công thức tính | Ý nghĩa & Ghi chú |
 | :--- | :---: | :--- | :--- |
-| **Khoảng biến thiên** | $R$ | $$R = x_{\max} - x_{\min}$$ | Độ dài khoảng chứa $100\%$ số liệu |
-| **Khoảng tứ phân vị** | $\Delta_Q$ | $$\Delta_Q = Q_3 - Q_1$$ | Độ dài khoảng chứa $50\%$ số liệu giữa |
-| **Điều kiện giá trị ngoại lệ** | — | $$x < Q_1 - 1,5\Delta_Q \quad \text{hoặc} \quad x > Q_3 + 1,5\Delta_Q$$ | Dùng $Q_1, Q_3$ và $\Delta_Q$ để lọc nhiễu |
-| **Phương sai (liệt kê)** | $s^2$ | $$s^2 = \frac{1}{n}\sum_{i=1}^n (x_i - \overline{x})^2 = \left(\frac{1}{n}\sum_{i=1}^n x_i^2\right) - \overline{x}^2$$ | $s^2 \ge 0$; bằng $0$ khi mọi $x_i$ bằng nhau |
-| **Phương sai (bảng tần số)** | $s^2$ | $$s^2 = \frac{1}{n}\sum_{i=1}^k n_i(x_i - \overline{x})^2 = \left(\frac{1}{n}\sum_{i=1}^k n_i x_i^2\right) - \overline{x}^2$$ | $n = \sum_{i=1}^k n_i$ |
-| **Độ lệch chuẩn** | $s$ | $$s = \sqrt{s^2}$$ | Cùng đơn vị với dữ liệu ban đầu |
+| **Khoảng biến thiên** | $R$ | $R = x_{\max} - x_{\min}$ | Độ dài khoảng chứa $100\%$ số liệu |
+| **Khoảng tứ phân vị** | $\Delta_Q$ | $\Delta_Q = Q_3 - Q_1$ | Độ dài khoảng chứa $50\%$ số liệu giữa |
+| **Điều kiện giá trị ngoại lệ** | — | $x < Q_1 - 1,5\Delta_Q \quad \text{hoặc} \quad x > Q_3 + 1,5\Delta_Q$ | Dùng $Q_1, Q_3$ và $\Delta_Q$ để lọc nhiễu |
+| **Phương sai (liệt kê)** | $s^2$ | $s^2 = \frac{1}{n}\sum_{i=1}^n (x_i - \overline{x})^2 = \left(\frac{1}{n}\sum_{i=1}^n x_i^2\right) - \overline{x}^2$ | $s^2 \ge 0$; bằng $0$ khi mọi $x_i$ bằng nhau |
+| **Phương sai (bảng tần số)** | $s^2$ | $s^2 = \frac{1}{n}\sum_{i=1}^k n_i(x_i - \overline{x})^2 = \left(\frac{1}{n}\sum_{i=1}^k n_i x_i^2\right) - \overline{x}^2$ | $n = \sum_{i=1}^k n_i$ |
+| **Độ lệch chuẩn** | $s$ | $s = \sqrt{s^2}$ | Cùng đơn vị với dữ liệu ban đầu |
 
 ---
 

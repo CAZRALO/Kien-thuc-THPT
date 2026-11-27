@@ -49,10 +49,10 @@
 
 | Đại lượng | Công thức | Giải thích kí hiệu & đơn vị |
 | :--- | :---: | :--- |
-| Thể tích 1 nguyên tử | $$V_{\text{nt}} = \frac{4}{3}\pi r^3$$ | $r$: bán kính nguyên tử ($\text{cm}$ hoặc $\text{nm}, 1\text{ nm} = 10^{-7}\text{ cm}$) |
-| Độ đặc khít tinh thể | $$P = \frac{Z \cdot V_{\text{nt}}}{V_{\text{ô}}} \times 100\%$$ | $Z$: số nguyên tử trong 1 ô mạng cơ sở ($Z_{\text{BCC}} = 2,\ Z_{\text{FCC}} = 4$) |
-| Khối lượng riêng lý thuyết | $$D = \frac{Z \cdot M}{N_A \cdot a^3}$$ | $M$: khối lượng mol ($\text{g/mol}$); $N_A = 6{,}022 \times 10^{23}\text{ mol}^{-1}$; $a$: cạnh ô mạng ($\text{cm}$) |
-| Liên hệ $D$ và độ đặc khít | $$V_{\text{1 mol nt}} = \frac{M}{D} \cdot P = N_A \cdot \frac{4}{3}\pi r^3$$ | Dùng khi biết $D$, $M$ và phần trăm thể tích chiếm chỗ $P$ (thập phân) |
+| Thể tích 1 nguyên tử | $V_{\text{nt}} = \frac{4}{3}\pi r^3$ | $r$: bán kính nguyên tử ($\text{cm}$ hoặc $\text{nm}, 1\text{ nm} = 10^{-7}\text{ cm}$) |
+| Độ đặc khít tinh thể | $P = \frac{Z \cdot V_{\text{nt}}}{V_{\text{ô}}} \times 100\%$ | $Z$: số nguyên tử trong 1 ô mạng cơ sở ($Z_{\text{BCC}} = 2,\ Z_{\text{FCC}} = 4$) |
+| Khối lượng riêng lý thuyết | $D = \frac{Z \cdot M}{N_A \cdot a^3}$ | $M$: khối lượng mol ($\text{g/mol}$); $N_A = 6{,}022 \times 10^{23}\text{ mol}^{-1}$; $a$: cạnh ô mạng ($\text{cm}$) |
+| Liên hệ $D$ và độ đặc khít | $V_{\text{1 mol nt}} = \frac{M}{D} \cdot P = N_A \cdot \frac{4}{3}\pi r^3$ | Dùng khi biết $D$, $M$ và phần trăm thể tích chiếm chỗ $P$ (thập phân) |
 
 ---
 
@@ -64,7 +64,7 @@ flowchart TD
     B --> C["Tính chất vật lí chung"]
     B --> D["Tính chất vật lí riêng"]
     C --> C1["Tính dẻo: Au dẻo nhất"]
-    C --> C2["Dẫn điện: Ag &gt; Cu &gt; Au &gt; Al &gt; Fe"]
+    C --> C2["Dẫn điện: Ag > Cu > Au > Al > Fe"]
     C --> C3["Dẫn nhiệt: truyền động năng e tự do"]
     C --> C4["Ánh kim: phản xạ ánh sáng"]
     D --> D1["Khối lượng riêng: Li nhẹ nhất, Os nặng nhất"]

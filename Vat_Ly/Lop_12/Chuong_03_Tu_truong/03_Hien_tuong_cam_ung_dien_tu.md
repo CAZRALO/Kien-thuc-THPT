@@ -42,11 +42,11 @@
 
 | Đại lượng / Định luật | Công thức chuẩn | Kí hiệu & Đơn vị SI |
 | :--- | :--- | :--- |
-| **Từ thông qua $N$ vòng dây** | $$\Phi = NBS\cos\alpha$$ | $\Phi$: từ thông ($\text{Wb}$); $B$: cảm ứng từ ($\text{T}$); $S$: diện tích ($\text{m}^2$); $\alpha = (\vec{n}, \vec{B})$ |
-| **Định luật Faraday** | $$e_c = -\frac{\Delta\Phi}{\Delta t} = -N\frac{\Delta(BS\cos\alpha)}{\Delta t}$$ | $e_c$: suất điện động cảm ứng ($\text{V}$); $\Delta t$: thời gian biến thiên ($\text{s}$) |
-| **Độ lớn suất điện động cảm ứng** | $$\lvert e_c\rvert = \left\lvert\frac{\Delta\Phi}{\Delta t}\right\rvert$$ | Xét độ lớn tốc độ biến thiên từ thông |
-| **Cường độ dòng điện cảm ứng** | $$I_c = \frac{\lvert e_c\rvert}{R}$$ | $R$: điện trở toàn phần của mạch kín ($\Omega$); $I_c$: dòng cảm ứng ($\text{A}$) |
-| **Suất điện động trên dây chuyển động** | $$\lvert e_c\rvert = B\ell v\sin\theta$$ | $\ell$: chiều dài dây ($\text{m}$); $v$: tốc độ ($\text{m/s}$); $\theta = (\vec{v}, \vec{B})$ |
+| **Từ thông qua $N$ vòng dây** | $\Phi = NBS\cos\alpha$ | $\Phi$: từ thông ($\text{Wb}$); $B$: cảm ứng từ ($\text{T}$); $S$: diện tích ($\text{m}^2$); $\alpha = (\vec{n}, \vec{B})$ |
+| **Định luật Faraday** | $e_c = -\frac{\Delta\Phi}{\Delta t} = -N\frac{\Delta(BS\cos\alpha)}{\Delta t}$ | $e_c$: suất điện động cảm ứng ($\text{V}$); $\Delta t$: thời gian biến thiên ($\text{s}$) |
+| **Độ lớn suất điện động cảm ứng** | $\lvert e_c\rvert = \left\lvert\frac{\Delta\Phi}{\Delta t}\right\rvert$ | Xét độ lớn tốc độ biến thiên từ thông |
+| **Cường độ dòng điện cảm ứng** | $I_c = \frac{\lvert e_c\rvert}{R}$ | $R$: điện trở toàn phần của mạch kín ($\Omega$); $I_c$: dòng cảm ứng ($\text{A}$) |
+| **Suất điện động trên dây chuyển động** | $\lvert e_c\rvert = B\ell v\sin\theta$ | $\ell$: chiều dài dây ($\text{m}$); $v$: tốc độ ($\text{m/s}$); $\theta = (\vec{v}, \vec{B})$ |
 
 ---
 
@@ -58,9 +58,9 @@ flowchart TD
     BT --> CU["Hiện tượng cảm ứng điện từ"]
     CU --> LENZ["Định luật Lenz (Chiều dòng Ic)"]
     CU --> FAR["Định luật Faraday (Độ lớn ec)"]
-    LENZ --> TANG["Phi tăng =&gt; Bc ngược chiều B"]
-    LENZ --> GIAM["Phi giảm =&gt; Bc cùng chiều B"]
-    FAR --> CT["|ec| = |Delta Phi / Delta t| =&gt; Ic = |ec| / R"]
+    LENZ --> TANG["Phi tăng => Bc ngược chiều B"]
+    LENZ --> GIAM["Phi giảm => Bc cùng chiều B"]
+    FAR --> CT["|ec| = |Delta Phi / Delta t| => Ic = |ec| / R"]
 ```
 
 <div align="center">

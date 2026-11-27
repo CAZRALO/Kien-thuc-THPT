@@ -29,7 +29,7 @@
 | Loại giới hạn | Điều kiện điển hình | Kết quả |
 | :--- | :--- | :--- |
 | Dãy phân thức $\lim \frac{1}{n^k}$ | $k \in \mathbb{N}^*$ | $0$ |
-| Dãy luỹ thừa $\lim q^n$ | $|q| < 1$ | $0$ |
+| Dãy luỹ thừa $\lim q^n$ | $\vert q\vert  < 1$ | $0$ |
 | Dãy luỹ thừa $\lim q^n$ | $q > 1$ | $+\infty$ |
 | Dãy đa thức $\lim n^k$ | $k \in \mathbb{N}^*$ | $+\infty$ |
 

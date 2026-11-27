@@ -44,11 +44,11 @@
 
 | Đại lượng | Công thức | Giải thích & Đơn vị |
 | :--- | :--- | :--- |
-| **Số hạt nhân trong khối lượng $m$** | $$N = \frac{m}{M} N_A$$ | $m$ ($\text{g}$); $M$ ($\text{g/mol}$); $N_A = 6{,}022 \cdot 10^{23}\ \text{mol}^{-1}$ |
-| **Tổng năng lượng nhiệt tỏa ra** | $$Q = N_{\text{pư}} \cdot \Delta E$$ | $\Delta E$ ($\text{J}$): năng lượng 1 phản ứng ($1\ \text{MeV} = 1{,}6 \cdot 10^{-13}\ \text{J}$) |
-| **Công suất nhiệt của lò** | $$P_{\text{nhiệt}} = \frac{Q}{t} = \frac{N_{\text{pư}} \cdot \Delta E}{t}$$ | $P_{\text{nhiệt}}$ ($\text{W}$); $t$ ($\text{s}$) |
-| **Công suất điện & Hiệu suất** | $$P_{\text{điện}} = H \cdot P_{\text{nhiệt}}$$ | $H$: hiệu suất nhà máy điện ($0 < H < 1$) |
-| **Quy đổi điện năng** | $$1\ \text{kWh} = 3{,}6 \cdot 10^6\ \text{J}$$ | Dùng khi tính sản lượng điện thương phẩm |
+| **Số hạt nhân trong khối lượng $m$** | $N = \frac{m}{M} N_A$ | $m$ ($\text{g}$); $M$ ($\text{g/mol}$); $N_A = 6{,}022 \cdot 10^{23}\ \text{mol}^{-1}$ |
+| **Tổng năng lượng nhiệt tỏa ra** | $Q = N_{\text{pư}} \cdot \Delta E$ | $\Delta E$ ($\text{J}$): năng lượng 1 phản ứng ($1\ \text{MeV} = 1{,}6 \cdot 10^{-13}\ \text{J}$) |
+| **Công suất nhiệt của lò** | $P_{\text{nhiệt}} = \frac{Q}{t} = \frac{N_{\text{pư}} \cdot \Delta E}{t}$ | $P_{\text{nhiệt}}$ ($\text{W}$); $t$ ($\text{s}$) |
+| **Công suất điện & Hiệu suất** | $P_{\text{điện}} = H \cdot P_{\text{nhiệt}}$ | $H$: hiệu suất nhà máy điện ($0 < H < 1$) |
+| **Quy đổi điện năng** | $1\ \text{kWh} = 3{,}6 \cdot 10^6\ \text{J}$ | Dùng khi tính sản lượng điện thương phẩm |
 
 ---
 

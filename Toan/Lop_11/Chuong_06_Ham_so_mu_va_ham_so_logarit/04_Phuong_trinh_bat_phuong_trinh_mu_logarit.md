@@ -52,12 +52,12 @@ Với $a > 0, a \neq 1$, ta có các phép biến đổi tương đương thư�
 
 ```mermaid
 flowchart TD
-    A["PT / BPT Mũ và Lôgarit"] --> B["Bước 1: Đặt ĐK xác định (biểu thức trong log &gt; 0)"]
+    A["PT / BPT Mũ và Lôgarit"] --> B["Bước 1: Đặt ĐK xác định (biểu thức trong log > 0)"]
     B --> C{"Nhận dạng cấu trúc"}
     C -->|"Cùng cơ số / Đưa về cùng cơ số"| D["So sánh hai số mũ hoặc biểu thức"]
-    C -->|"Dạng đa thức theo a^x hoặc log_a(x)"| E["Đặt ẩn phụ t (lưu ý t &gt; 0 nếu t = a^x)"]
+    C -->|"Dạng đa thức theo a^x hoặc log_a(x)"| E["Đặt ẩn phụ t (lưu ý t > 0 nếu t = a^x)"]
     C -->|"Khác cơ số dạng a^f = b^g"| F["Lôgarit hóa hai vế"]
-    D --> G["Xét cơ số a &gt; 1 giữ chiều, 0 &lt; a &lt; 1 đảo chiều"]
+    D --> G["Xét cơ số a > 1 giữ chiều, 0 < a < 1 đảo chiều"]
     E --> G
     F --> G
     G --> H["Đối chiếu ĐK xác định và kết luận nghiệm"]

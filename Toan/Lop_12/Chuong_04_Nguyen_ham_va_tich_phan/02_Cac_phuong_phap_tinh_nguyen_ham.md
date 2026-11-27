@@ -42,7 +42,7 @@ $$\int u\,dv = u \cdot v - \int v\,du$$
 | Phương Pháp | Công Thức Cốt Lõi | Dấu Hiệu Nhận Biết Thường Gặp |
 |:---|:---|:---|
 | **Đổi biến số** | $\int f(u(x))u'(x)\,dx = \left[\int f(t)\,dt\right]_{t = u(x)}$ | Xuất hiện biểu thức chứa căn, lũy thừa bậc cao, mẫu thức hoặc góc lượng giác có đạo hàm là phần còn lại |
-| **Vi phân cơ bản** | $d(u(x)) = u'(x)\,dx$ | $x\,dx = \frac{1}{2}d(x^2+c)$; $\frac{dx}{x} = d(\ln|x|)$; $\cos x\,dx = d(\sin x)$; $e^x\,dx = d(e^x)$ |
+| **Vi phân cơ bản** | $d(u(x)) = u'(x)\,dx$ | $x\,dx = \frac{1}{2}d(x^2+c)$; $\frac{dx}{x} = d(\ln\vert x\vert )$; $\cos x\,dx = d(\sin x)$; $e^x\,dx = d(e^x)$ |
 | **Nguyên hàm từng phần** | $\int u\,dv = uv - \int v\,du$ | Tích 2 hàm khác loại: $\int P(x)\ln x\,dx$, $\int P(x)e^{ax}\,dx$, $\int P(x)\sin(ax)\,dx$ |
 | **Công thức lặp (e và lượng giác)** | $\int e^{ax}\sin(bx)\,dx$, $\int e^{ax}\cos(bx)\,dx$ | Nguyên hàm từng phần 2 lần để đưa về phương trình ẩn là nguyên hàm $I$ ban đầu |
 

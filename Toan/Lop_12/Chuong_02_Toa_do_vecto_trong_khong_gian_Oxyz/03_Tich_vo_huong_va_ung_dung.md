@@ -61,7 +61,7 @@ flowchart TD
     B --> C["Khoảng cách AB = |AB|"]
     A --> D["Vuông góc: u . v = 0"]
     A --> E["Góc giữa hai vectơ: cos(u, v) = (u . v) / (|u|.|v|)"]
-    E --> F["cos &gt; 0: Góc nhọn | cos &lt; 0: Góc tù"]
+    E --> F["cos > 0: Góc nhọn | cos < 0: Góc tù"]
 ```
 
 <div align="center">

@@ -44,11 +44,11 @@ Giả sử mẫu ghép nhóm có cỡ mẫu $n = \sum_{i=1}^k m_i$, các nhóm l
 
 | Số đặc trưng | Công thức tính | Điều kiện & Kí hiệu |
 | :--- | :---: | :--- |
-| **Số trung bình** | $$\overline{x} = \frac{m_1 c_1 + m_2 c_2 + \dots + m_k c_k}{n}$$ | $c_i = \frac{a_i + a_{i+1}}{2}$ là giá trị đại diện nhóm $i$ |
-| **Trung vị** | $$M_e = a_p + \frac{\frac{n}{2} - cf_{p-1}}{m_p} \cdot (a_{p+1} - a_p)$$ | $[a_p; a_{p+1})$ là nhóm đầu tiên có $cf_p \ge \frac{n}{2}$ |
-| **Tứ phân vị $Q_1$** | $$Q_1 = a_p + \frac{\frac{n}{4} - cf_{p-1}}{m_p} \cdot (a_{p+1} - a_p)$$ | $[a_p; a_{p+1})$ là nhóm đầu tiên có $cf_p \ge \frac{n}{4}$ |
-| **Tứ phân vị $Q_3$** | $$Q_3 = a_q + \frac{\frac{3n}{4} - cf_{q-1}}{m_q} \cdot (a_{q+1} - a_q)$$ | $[a_q; a_{q+1})$ là nhóm đầu tiên có $cf_q \ge \frac{3n}{4}$ |
-| **Mốt** | $$M_o = a_j + \frac{m_j - m_{j-1}}{(m_j - m_{j-1}) + (m_j - m_{j+1})} \cdot (a_{j+1} - a_j)$$ | $[a_j; a_{j+1})$ có $m_j$ lớn nhất; quy ước $m_0 = 0, m_{k+1} = 0$ |
+| **Số trung bình** | $\overline{x} = \frac{m_1 c_1 + m_2 c_2 + \dots + m_k c_k}{n}$ | $c_i = \frac{a_i + a_{i+1}}{2}$ là giá trị đại diện nhóm $i$ |
+| **Trung vị** | $M_e = a_p + \frac{\frac{n}{2} - cf_{p-1}}{m_p} \cdot (a_{p+1} - a_p)$ | $[a_p; a_{p+1})$ là nhóm đầu tiên có $cf_p \ge \frac{n}{2}$ |
+| **Tứ phân vị $Q_1$** | $Q_1 = a_p + \frac{\frac{n}{4} - cf_{p-1}}{m_p} \cdot (a_{p+1} - a_p)$ | $[a_p; a_{p+1})$ là nhóm đầu tiên có $cf_p \ge \frac{n}{4}$ |
+| **Tứ phân vị $Q_3$** | $Q_3 = a_q + \frac{\frac{3n}{4} - cf_{q-1}}{m_q} \cdot (a_{q+1} - a_q)$ | $[a_q; a_{q+1})$ là nhóm đầu tiên có $cf_q \ge \frac{3n}{4}$ |
+| **Mốt** | $M_o = a_j + \frac{m_j - m_{j-1}}{(m_j - m_{j-1}) + (m_j - m_{j+1})} \cdot (a_{j+1} - a_j)$ | $[a_j; a_{j+1})$ có $m_j$ lớn nhất; quy ước $m_0 = 0, m_{k+1} = 0$ |
 
 ---
 

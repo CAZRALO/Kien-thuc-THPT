@@ -46,10 +46,10 @@
 
 | Nội dung | Công thức bảo toàn nhanh | Giải thích kí hiệu |
 | :--- | :---: | :--- |
-| Bảo toàn electron | $$\sum n_{e\text{ (nhường)}} = n_{NO_2} + 3n_{NO} + 8n_{N_2O} + 10n_{N_2} + 8n_{NH_4^+}$$ | Kim loại $M \to M^{n+} + ne$ ($\text{mol}$) |
-| Bảo toàn nguyên tố N | $$n_{HNO_3\text{ (pứ)}} = n_{NO_3^-\text{ (trong muối KL)}} + n_{NO_2} + n_{NO} + 2n_{N_2O} + 2n_{N_2} + 2n_{NH_4NO_3}$$ | Tổng mol $HNO_3$ đã phản ứng ($\text{mol}$) |
-| Số mol $H^+$ tạo sản phẩm khử | $$n_{H^+\text{ (pứ)}} = 2n_{NO_2} + 4n_{NO} + 10n_{N_2O} + 12n_{N_2} + 10n_{NH_4^+}$$ | Áp dụng cả cho bài toán $H^+ + NO_3^-$ ($\text{mol}$) |
-| Khối lượng muối nitrate KL | $$m_{\text{muối KL}} = m_{\text{KL}} + 62 \cdot n_{e\text{ (nhường)}}$$ | Khi không tạo muối $NH_4NO_3$ ($\text{g}$) |
+| Bảo toàn electron | $\sum n_{e\text{ (nhường)}} = n_{NO_2} + 3n_{NO} + 8n_{N_2O} + 10n_{N_2} + 8n_{NH_4^+}$ | Kim loại $M \to M^{n+} + ne$ ($\text{mol}$) |
+| Bảo toàn nguyên tố N | $n_{HNO_3\text{ (pứ)}} = n_{NO_3^-\text{ (trong muối KL)}} + n_{NO_2} + n_{NO} + 2n_{N_2O} + 2n_{N_2} + 2n_{NH_4NO_3}$ | Tổng mol $HNO_3$ đã phản ứng ($\text{mol}$) |
+| Số mol $H^+$ tạo sản phẩm khử | $n_{H^+\text{ (pứ)}} = 2n_{NO_2} + 4n_{NO} + 10n_{N_2O} + 12n_{N_2} + 10n_{NH_4^+}$ | Áp dụng cả cho bài toán $H^+ + NO_3^-$ ($\text{mol}$) |
+| Khối lượng muối nitrate KL | $m_{\text{muối KL}} = m_{\text{KL}} + 62 \cdot n_{e\text{ (nhường)}}$ | Khi không tạo muối $NH_4NO_3$ ($\text{g}$) |
 
 ---
 

@@ -52,7 +52,7 @@
 | **Phân lớp $d$** | $5$ | $10$ | Bão hòa: $d^{10}$; bán bão hòa: $d^5$ |
 | **Phân lớp $f$** | $7$ | $14$ | Bão hòa: $f^{14}$; bán bão hòa: $f^7$ |
 | **Lớp thứ $n$ ($n \le 4$)** | $n^2$ | $2n^2$ | Lớp $K, L, M, N$ lần lượt chứa tối đa $2, 8, 18, 32\text{ e}$ |
-| **Thứ tự mức năng lượng** | — | — | $$1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p < 5s < \dots$$ |
+| **Thứ tự mức năng lượng** | — | — | $1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p < 5s < \dots$ |
 
 ---
 

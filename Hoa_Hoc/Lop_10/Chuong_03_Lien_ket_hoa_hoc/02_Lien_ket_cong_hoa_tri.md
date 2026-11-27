@@ -30,7 +30,7 @@
 
 ### 2. Phân loại liên kết theo hiệu độ âm điện ($\Delta\chi$)
 
-| Hiệu độ âm điện ($\Delta\chi = |\chi_B - \chi_A|$) | Loại liên kết | Đặc điểm & Ví dụ |
+| Hiệu độ âm điện ($\Delta\chi = \vert \chi_B - \chi_A\vert $) | Loại liên kết | Đặc điểm & Ví dụ |
 | :--- | :--- | :--- |
 | $0 \le \Delta\chi < 0{,}4$ | **Cộng hóa trị không cực** | Cặp electron dùng chung nằm chính giữa hoặc lệch rất ít ($\text{H}_2$, $\text{Cl}_2$, $\text{N}_2$, $\text{C}-\text{H}$). |
 | $0{,}4 \le \Delta\chi < 1{,}7$ | **Cộng hóa trị có cực** | Cặp electron dùng chung lệch về phía nguyên tử có độ âm điện lớn hơn ($\text{HCl}$, $\text{H}_2\text{O}$, $\text{NH}_3$). |

@@ -47,9 +47,9 @@ $$\text{M}^{n+} + ne^- \longrightarrow \text{M}$$
 
 | Phương pháp / Định luật | Công thức | Giải thích kí hiệu & đơn vị |
 | :--- | :---: | :--- |
-| Định luật Faraday | $$m = \frac{A \cdot I \cdot t}{n \cdot F}$$ | $m$: khối lượng chất giải phóng ($\text{g}$); $A$: khối lượng mol nguyên tử ($\text{g/mol}$); $n$: số electron trao đổi; $I$: cường độ dòng điện ($\text{A}$); $t$: thời gian ($\text{s}$); $F = 96500\text{ C/mol}$ |
-| Số mol electron trao đổi | $$n_e = \frac{I \cdot t}{F}$$ | Nếu hiệu suất $H\%$, dùng $n_{e\text{ thực tế}} = \frac{I \cdot t}{F} \cdot \frac{H}{100}$ |
-| Nhiệt luyện khử oxide bằng $\text{CO}$ hoặc $\text{H}_2$ | $$n_{\text{O trong oxide bị khử}} = n_{\text{CO pư}} = n_{\text{CO}_2} = n_{\text{H}_2\text{ pư}}$$ | $$m_{\text{rắn sau}} = m_{\text{oxide ban đầu}} - 16 \cdot n_{\text{CO}_2}$$ |
+| Định luật Faraday | $m = \frac{A \cdot I \cdot t}{n \cdot F}$ | $m$: khối lượng chất giải phóng ($\text{g}$); $A$: khối lượng mol nguyên tử ($\text{g/mol}$); $n$: số electron trao đổi; $I$: cường độ dòng điện ($\text{A}$); $t$: thời gian ($\text{s}$); $F = 96500\text{ C/mol}$ |
+| Số mol electron trao đổi | $n_e = \frac{I \cdot t}{F}$ | Nếu hiệu suất $H\%$, dùng $n_{e\text{ thực tế}} = \frac{I \cdot t}{F} \cdot \frac{H}{100}$ |
+| Nhiệt luyện khử oxide bằng $\text{CO}$ hoặc $\text{H}_2$ | $n_{\text{O trong oxide bị khử}} = n_{\text{CO pư}} = n_{\text{CO}_2} = n_{\text{H}_2\text{ pư}}$ | $m_{\text{rắn sau}} = m_{\text{oxide ban đầu}} - 16 \cdot n_{\text{CO}_2}$ |
 
 ---
 

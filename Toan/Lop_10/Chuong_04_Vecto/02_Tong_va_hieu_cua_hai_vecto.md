@@ -49,7 +49,7 @@
 | **Quy tắc hình bình hành** | $\vec{AB} + \vec{AD} = \vec{AC}$ | $ABCD$ là hình bình hành ($AC$ là đường chéo chung gốc $A$) |
 | **Hai vectơ đối nhau** | $\vec{AB} + \vec{BA} = \vec{0} \iff \vec{AB} = -\vec{BA}$ | Đổi chiều vectơ cần đặt dấu trừ phía trước |
 | **Quy tắc hiệu** | $\vec{OA} - \vec{OB} = \vec{BA}$ | Chung gốc $O$: lấy ngọn sau làm đầu, ngọn trước làm cuối |
-| **Bất đẳng thức độ dài** | $\big|\,|\vec{a}| - |\vec{b}|\,\big| \le |\vec{a} + \vec{b}| \le |\vec{a}| + |\vec{b}|$ | Dấu $=$ bên phải khi cùng hướng; bên trái khi ngược hướng |
+| **Bất đẳng thức độ dài** | $\big\vert \,\vert \vec{a}\vert  - \vert \vec{b}\vert \,\big\vert  \le \vert \vec{a} + \vec{b}\vert  \le \vert \vec{a}\vert  + \vert \vec{b}\vert $ | Dấu $=$ bên phải khi cùng hướng; bên trái khi ngược hướng |
 
 ---
 

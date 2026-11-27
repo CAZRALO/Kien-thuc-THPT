@@ -44,11 +44,11 @@
 
 | Đại lượng / Định luật | Biểu thức toán học | Chú thích kí hiệu và đơn vị (SI) |
 | :--- | :---: | :--- |
-| **Điều kiện cân bằng (ĐL I)** | $$\vec{F}_{\text{hl}} = \sum \vec{F}_i = \vec{0} \Leftrightarrow \vec{a} = \vec{0}$$ | $\vec{F}_{\text{hl}}$: hợp lực ($\text{N}$); $\vec{a}$: gia tốc ($\text{m/s}^2$) |
-| **Định luật II Newton (vectơ)** | $$\vec{a} = \frac{\vec{F}_{\text{hl}}}{m} \quad \text{hay} \quad \vec{F}_{\text{hl}} = m\vec{a}$$ | $m$: khối lượng ($\text{kg}$); $1\text{ N} = 1\text{ kg}\cdot\text{m/s}^2$ |
-| **Định luật II theo độ lớn** | $$a = \frac{F_{\text{hl}}}{m}$$ | $F_{\text{hl}}$: độ lớn hợp lực ($\text{N}$) |
-| **Định luật III Newton** | $$\vec{F}_{AB} = -\vec{F}_{BA}$$ | $\vec{F}_{AB}$: lực do $A$ tác dụng lên $B$; $\vec{F}_{BA}$: phản lực từ $B$ lên $A$ |
-| **Liên hệ động học thẳng BĐĐ** | $$v = v_0 + at; \quad s = v_0 t + \frac{1}{2}at^2; \quad v^2 - v_0^2 = 2as$$ | $v_0, v$: vận tốc ($\text{m/s}$); $t$: thời gian ($\text{s}$); $s$: quãng đường ($\text{m}$) |
+| **Điều kiện cân bằng (ĐL I)** | $\vec{F}_{\text{hl}} = \sum \vec{F}_i = \vec{0} \Leftrightarrow \vec{a} = \vec{0}$ | $\vec{F}_{\text{hl}}$: hợp lực ($\text{N}$); $\vec{a}$: gia tốc ($\text{m/s}^2$) |
+| **Định luật II Newton (vectơ)** | $\vec{a} = \frac{\vec{F}_{\text{hl}}}{m} \quad \text{hay} \quad \vec{F}_{\text{hl}} = m\vec{a}$ | $m$: khối lượng ($\text{kg}$); $1\text{ N} = 1\text{ kg}\cdot\text{m/s}^2$ |
+| **Định luật II theo độ lớn** | $a = \frac{F_{\text{hl}}}{m}$ | $F_{\text{hl}}$: độ lớn hợp lực ($\text{N}$) |
+| **Định luật III Newton** | $\vec{F}_{AB} = -\vec{F}_{BA}$ | $\vec{F}_{AB}$: lực do $A$ tác dụng lên $B$; $\vec{F}_{BA}$: phản lực từ $B$ lên $A$ |
+| **Liên hệ động học thẳng BĐĐ** | $v = v_0 + at; \quad s = v_0 t + \frac{1}{2}at^2; \quad v^2 - v_0^2 = 2as$ | $v_0, v$: vận tốc ($\text{m/s}$); $t$: thời gian ($\text{s}$); $s$: quãng đường ($\text{m}$) |
 
 ---
 

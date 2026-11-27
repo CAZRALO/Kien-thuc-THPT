@@ -45,12 +45,12 @@
 
 | Đại lượng | Biểu thức chuẩn | Kí hiệu & Đơn vị (SI) |
 | :--- | :--- | :--- |
-| **Công của lực điện (điện trường đều)** | $$A_{MN} = qEd = qE \cdot MN\cos\alpha$$ | $A$: công ($\text{J}$); $q$: điện tích ($\text{C}$)<br>$d$: hình chiếu đại số lên chiều $\vec{E}$ ($\text{m}$) |
-| **Công và độ giảm thế năng điện** | $$A_{MN} = W_M - W_N = q(V_M - V_N)$$ | $W_M, W_N$: thế năng điện tại $M, N$ ($\text{J}$) |
-| **Điện thế tại điểm $M$** | $$V_M = \frac{A_{M\infty}}{q} = \frac{W_M}{q}$$ | $V_M$: điện thế ($\text{V}$); $1\ \text{V} = 1\ \text{J/C}$ |
-| **Hiệu điện thế** | $$U_{MN} = V_M - V_N = \frac{A_{MN}}{q}$$ | $U_{MN}$: hiệu điện thế giữa $M$ và $N$ ($\text{V}$) |
-| **Liên hệ $U$ và $E$ (điện trường đều)** | $$U = E \cdot d \iff E = \frac{U}{d}$$ | $E$: cường độ điện trường ($\text{V/m}$)<br>$d$: khoảng cách theo phương đường sức ($\text{m}$) |
-| **Định lí động năng cho điện tích** | $$\Delta W_{\text{đ}} = W_{\text{đ}N} - W_{\text{đ}M} = A_{MN} = qU_{MN}$$ | $W_{\text{đ}} = \frac{1}{2}mv^2$ ($\text{J}$) |
+| **Công của lực điện (điện trường đều)** | $A_{MN} = qEd = qE \cdot MN\cos\alpha$ | $A$: công ($\text{J}$); $q$: điện tích ($\text{C}$)<br>$d$: hình chiếu đại số lên chiều $\vec{E}$ ($\text{m}$) |
+| **Công và độ giảm thế năng điện** | $A_{MN} = W_M - W_N = q(V_M - V_N)$ | $W_M, W_N$: thế năng điện tại $M, N$ ($\text{J}$) |
+| **Điện thế tại điểm $M$** | $V_M = \frac{A_{M\infty}}{q} = \frac{W_M}{q}$ | $V_M$: điện thế ($\text{V}$); $1\ \text{V} = 1\ \text{J/C}$ |
+| **Hiệu điện thế** | $U_{MN} = V_M - V_N = \frac{A_{MN}}{q}$ | $U_{MN}$: hiệu điện thế giữa $M$ và $N$ ($\text{V}$) |
+| **Liên hệ $U$ và $E$ (điện trường đều)** | $U = E \cdot d \iff E = \frac{U}{d}$ | $E$: cường độ điện trường ($\text{V/m}$)<br>$d$: khoảng cách theo phương đường sức ($\text{m}$) |
+| **Định lí động năng cho điện tích** | $\Delta W_{\text{đ}} = W_{\text{đ}N} - W_{\text{đ}M} = A_{MN} = qU_{MN}$ | $W_{\text{đ}} = \frac{1}{2}mv^2$ ($\text{J}$) |
 
 ---
 

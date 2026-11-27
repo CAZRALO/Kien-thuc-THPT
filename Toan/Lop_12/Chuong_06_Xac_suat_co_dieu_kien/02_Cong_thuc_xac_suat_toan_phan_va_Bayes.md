@@ -47,10 +47,10 @@ Xét biến cố $D$: *"Người được kiểm tra mắc bệnh"*, $\overline{
 
 | Tên công thức | Biểu thức toán học | Ghi chú sử dụng |
 | :--- | :--- | :--- |
-| **Xác suất toàn phần (2 nhánh)** | $$P(B) = P(A)P(B \mid A) + P(\overline{A})P(B \mid \overline{A})$$ | Dùng khi tính xác suất kết quả $B$ qua 2 trường hợp $A, \overline{A}$ |
-| **Xác suất toàn phần ($n$ nhánh)** | $$P(B) = \sum_{i=1}^{n} P(A_i)P(B \mid A_i)$$ | $\{A_1, \dots, A_n\}$ là hệ biến cố đầy đủ |
-| **Công thức Bayes (2 nhánh)** | $$P(A \mid B) = \frac{P(A)P(B \mid A)}{P(A)P(B \mid A) + P(\overline{A})P(B \mid \overline{A})}$$ | Tử số là tích nhánh $A \to B$; mẫu số là $P(B)$ |
-| **Công thức Bayes ($n$ nhánh)** | $$P(A_k \mid B) = \frac{P(A_k)P(B \mid A_k)}{\sum_{i=1}^{n} P(A_i)P(B \mid A_i)}$$ | Dùng khi có $n$ nguồn/nguyên nhân khác nhau |
+| **Xác suất toàn phần (2 nhánh)** | $P(B) = P(A)P(B \mid A) + P(\overline{A})P(B \mid \overline{A})$ | Dùng khi tính xác suất kết quả $B$ qua 2 trường hợp $A, \overline{A}$ |
+| **Xác suất toàn phần ($n$ nhánh)** | $P(B) = \sum_{i=1}^{n} P(A_i)P(B \mid A_i)$ | $\{A_1, \dots, A_n\}$ là hệ biến cố đầy đủ |
+| **Công thức Bayes (2 nhánh)** | $P(A \mid B) = \frac{P(A)P(B \mid A)}{P(A)P(B \mid A) + P(\overline{A})P(B \mid \overline{A})}$ | Tử số là tích nhánh $A \to B$; mẫu số là $P(B)$ |
+| **Công thức Bayes ($n$ nhánh)** | $P(A_k \mid B) = \frac{P(A_k)P(B \mid A_k)}{\sum_{i=1}^{n} P(A_i)P(B \mid A_i)}$ | Dùng khi có $n$ nguồn/nguyên nhân khác nhau |
 
 ---
 

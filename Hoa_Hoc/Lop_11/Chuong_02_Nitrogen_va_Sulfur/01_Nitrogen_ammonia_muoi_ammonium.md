@@ -51,10 +51,10 @@
 
 | Đại lượng / Nội dung | Công thức chuẩn | Ghi chú & Đơn vị |
 | :--- | :---: | :--- |
-| Bảo toàn số mol N trong tổng hợp $NH_3$ | $$H = \frac{n_{NH_3\text{ (thực tế)}}}{n_{NH_3\text{ (lí thuyết)}}} \cdot 100\%$$ | Hiệu suất phản ứng tổng hợp $NH_3$ ($\%$) |
-| Độ giảm số mol khí (phản ứng $N_2 + 3H_2$) | $$\Delta n = n_{\text{đầu}} - n_{\text{sau}} = n_{NH_3}$$ | Áp dụng cho hỗn hợp chỉ chứa $N_2, H_2, NH_3$ ($\text{mol}$) |
-| Tỉ lệ áp suất (bình kín, $T$ không đổi) | $$\frac{p_1}{p_2} = \frac{n_1}{n_2} = \frac{\overline{M}_2}{\overline{M}_1}$$ | Bảo toàn khối lượng $m_1 = m_2$ ($\text{atm}$ hoặc $\text{bar}$) |
-| Số mol $NH_3$ khi tác dụng kiềm dư | $$n_{NH_3} = n_{NH_4^+} = n_{OH^-\text{ (pứ)}}$$ | Phản ứng: $NH_4^+ + OH^- \xrightarrow{t^\circ} NH_3 + H_2O$ ($\text{mol}$) |
+| Bảo toàn số mol N trong tổng hợp $NH_3$ | $H = \frac{n_{NH_3\text{ (thực tế)}}}{n_{NH_3\text{ (lí thuyết)}}} \cdot 100\%$ | Hiệu suất phản ứng tổng hợp $NH_3$ ($\%$) |
+| Độ giảm số mol khí (phản ứng $N_2 + 3H_2$) | $\Delta n = n_{\text{đầu}} - n_{\text{sau}} = n_{NH_3}$ | Áp dụng cho hỗn hợp chỉ chứa $N_2, H_2, NH_3$ ($\text{mol}$) |
+| Tỉ lệ áp suất (bình kín, $T$ không đổi) | $\frac{p_1}{p_2} = \frac{n_1}{n_2} = \frac{\overline{M}_2}{\overline{M}_1}$ | Bảo toàn khối lượng $m_1 = m_2$ ($\text{atm}$ hoặc $\text{bar}$) |
+| Số mol $NH_3$ khi tác dụng kiềm dư | $n_{NH_3} = n_{NH_4^+} = n_{OH^-\text{ (pứ)}}$ | Phản ứng: $NH_4^+ + OH^- \xrightarrow{t^\circ} NH_3 + H_2O$ ($\text{mol}$) |
 
 ---
 

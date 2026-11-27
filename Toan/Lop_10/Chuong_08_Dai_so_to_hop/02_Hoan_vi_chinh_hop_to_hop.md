@@ -45,11 +45,11 @@
 
 | Tên công thức | Biểu thức toán học | Điều kiện áp dụng |
 | :--- | :--- | :--- |
-| **Số các hoán vị** | $$P_n = n! = n(n-1)(n-2)\cdots 2 \cdot 1$$ | $n \in \mathbb{N}^*$; quy ước $0! = 1$ |
-| **Số các chỉnh hợp** | $$A_n^k = \frac{n!}{(n-k)!} = n(n-1)\cdots(n-k+1)$$ | $n, k \in \mathbb{N}$; $1 \le k \le n$ (quy ước $A_n^0 = 1$) |
-| **Số các tổ hợp** | $$C_n^k = \frac{n!}{k!(n-k)!} = \frac{A_n^k}{k!}$$ | $n, k \in \mathbb{N}$; $0 \le k \le n$ |
-| **Tính chất đối xứng của tổ hợp** | $$C_n^k = C_n^{n-k}$$ | $0 \le k \le n$ |
-| **Công thức Pascal** | $$C_{n-1}^{k-1} + C_{n-1}^k = C_n^k$$ | $1 \le k \le n - 1$ |
+| **Số các hoán vị** | $P_n = n! = n(n-1)(n-2)\cdots 2 \cdot 1$ | $n \in \mathbb{N}^*$; quy ước $0! = 1$ |
+| **Số các chỉnh hợp** | $A_n^k = \frac{n!}{(n-k)!} = n(n-1)\cdots(n-k+1)$ | $n, k \in \mathbb{N}$; $1 \le k \le n$ (quy ước $A_n^0 = 1$) |
+| **Số các tổ hợp** | $C_n^k = \frac{n!}{k!(n-k)!} = \frac{A_n^k}{k!}$ | $n, k \in \mathbb{N}$; $0 \le k \le n$ |
+| **Tính chất đối xứng của tổ hợp** | $C_n^k = C_n^{n-k}$ | $0 \le k \le n$ |
+| **Công thức Pascal** | $C_{n-1}^{k-1} + C_{n-1}^k = C_n^k$ | $1 \le k \le n - 1$ |
 
 ---
 

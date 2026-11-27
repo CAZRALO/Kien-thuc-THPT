@@ -41,11 +41,11 @@ Công là đại lượng **vô hướng**, có thể dương, âm hoặc bằng
 
 | Tên đại lượng | Công thức | Kí hiệu & Đơn vị chuẩn SI |
 | :--- | :--- | :--- |
-| **Công cơ học của lực không đổi** | $$A = F \cdot s \cdot \cos\alpha$$ | $A$: công ($\text{J}$); $F$: độ lớn lực ($\text{N}$); $s$: độ dịch chuyển thẳng ($\text{m}$); $\alpha$: góc giữa $\vec{F}$ và $\vec{d}$ |
-| **Công của lực cùng hướng chuyển động** | $$A = F \cdot s$$ | Khi $\alpha = 0^\circ \Rightarrow \cos 0^\circ = 1$ |
-| **Công của lực ngược hướng chuyển động** | $$A = -F \cdot s$$ | Khi $\alpha = 180^\circ \Rightarrow \cos 180^\circ = -1$ (thường dùng cho lực ma sát) |
-| **Công suất trung bình** | $$P = \frac{A}{t}$$ | $P$: công suất ($\text{W}$); $A$: công thực hiện ($\text{J}$); $t$: thời gian thực hiện ($\text{s}$) |
-| **Công suất tức thời** | $$P = F \cdot v \cdot \cos\alpha$$ | $v$: tốc độ của vật ($\text{m/s}$); nếu $\vec{F} \uparrow\uparrow \vec{v}$ thì $P = F \cdot v$ |
+| **Công cơ học của lực không đổi** | $A = F \cdot s \cdot \cos\alpha$ | $A$: công ($\text{J}$); $F$: độ lớn lực ($\text{N}$); $s$: độ dịch chuyển thẳng ($\text{m}$); $\alpha$: góc giữa $\vec{F}$ và $\vec{d}$ |
+| **Công của lực cùng hướng chuyển động** | $A = F \cdot s$ | Khi $\alpha = 0^\circ \Rightarrow \cos 0^\circ = 1$ |
+| **Công của lực ngược hướng chuyển động** | $A = -F \cdot s$ | Khi $\alpha = 180^\circ \Rightarrow \cos 180^\circ = -1$ (thường dùng cho lực ma sát) |
+| **Công suất trung bình** | $P = \frac{A}{t}$ | $P$: công suất ($\text{W}$); $A$: công thực hiện ($\text{J}$); $t$: thời gian thực hiện ($\text{s}$) |
+| **Công suất tức thời** | $P = F \cdot v \cdot \cos\alpha$ | $v$: tốc độ của vật ($\text{m/s}$); nếu $\vec{F} \uparrow\uparrow \vec{v}$ thì $P = F \cdot v$ |
 
 ---
 

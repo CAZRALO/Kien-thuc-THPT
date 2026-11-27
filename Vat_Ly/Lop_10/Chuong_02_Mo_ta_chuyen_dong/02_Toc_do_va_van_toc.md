@@ -38,11 +38,11 @@
 
 | Đại lượng / Nội dung | Công thức | Giải thích kí hiệu & Đơn vị (SI) |
 | :--- | :--- | :--- |
-| **Tốc độ trung bình** | $$v_{\text{tb}} = \frac{s}{t}$$ | $s$: quãng đường ($\text{m}$); $t$: thời gian ($\text{s}$); $v_{\text{tb}}$ ($\text{m/s}$) |
-| **Vận tốc trung bình (vectơ)** | $$\vec{v} = \frac{\Delta \vec{d}}{\Delta t}$$ | $\Delta \vec{d}$: độ dịch chuyển ($\text{m}$); $\Delta t$: khoảng thời gian ($\text{s}$) |
-| **Vận tốc trên trục $Ox$** | $$v = \frac{d_2 - d_1}{t_2 - t_1} = \tan\alpha$$ | $v$ là độ dốc của đồ thị $d - t$ ($\text{m/s}$) |
-| **Quy đổi đơn vị tốc độ** | $$1\text{ m/s} = 3{,}6\text{ km/h}$$ | Chia $3{,}6$ để đổi $\text{km/h} \to \text{m/s}$; nhân $3{,}6$ để đổi $\text{m/s} \to \text{km/h}$ |
-| **Công thức cộng vận tốc** | $$\vec{v}_{13} = \vec{v}_{12} + \vec{v}_{23}$$ | (1): vật; (2): hệ quy chiếu động; (3): hệ quy chiếu đứng yên |
+| **Tốc độ trung bình** | $v_{\text{tb}} = \frac{s}{t}$ | $s$: quãng đường ($\text{m}$); $t$: thời gian ($\text{s}$); $v_{\text{tb}}$ ($\text{m/s}$) |
+| **Vận tốc trung bình (vectơ)** | $\vec{v} = \frac{\Delta \vec{d}}{\Delta t}$ | $\Delta \vec{d}$: độ dịch chuyển ($\text{m}$); $\Delta t$: khoảng thời gian ($\text{s}$) |
+| **Vận tốc trên trục $Ox$** | $v = \frac{d_2 - d_1}{t_2 - t_1} = \tan\alpha$ | $v$ là độ dốc của đồ thị $d - t$ ($\text{m/s}$) |
+| **Quy đổi đơn vị tốc độ** | $1\text{ m/s} = 3{,}6\text{ km/h}$ | Chia $3{,}6$ để đổi $\text{km/h} \to \text{m/s}$; nhân $3{,}6$ để đổi $\text{m/s} \to \text{km/h}$ |
+| **Công thức cộng vận tốc** | $\vec{v}_{13} = \vec{v}_{12} + \vec{v}_{23}$ | (1): vật; (2): hệ quy chiếu động; (3): hệ quy chiếu đứng yên |
 
 ---
 

@@ -55,13 +55,13 @@ Giả sử tất cả các biểu thức lôgarit đều có nghĩa ($a, c > 0; 
 
 ```mermaid
 flowchart LR
-    A["a^α = b (0 &lt; a khác 1, b &gt; 0)"] <-->|"Định nghĩa tương đương"| B["α = log_a(b)"]
+    A["a^α = b (0 < a khác 1, b > 0)"] <-->|"Định nghĩa tương đương"| B["α = log_a(b)"]
     B --> C["Cơ số 10: log(b)"]
     B --> D["Cơ số e: ln(b)"]
     B --> E["Quy tắc tính"]
-    E --> E1["Tích -&gt; Tổng"]
-    E --> E2["Thương -&gt; Hiệu"]
-    E --> E3["Lũy thừa -&gt; Nhân"]
+    E --> E1["Tích -> Tổng"]
+    E --> E2["Thương -> Hiệu"]
+    E --> E3["Lũy thừa -> Nhân"]
     E --> E4["Đổi cơ số: log_c(b) / log_c(a)"]
 ```
 

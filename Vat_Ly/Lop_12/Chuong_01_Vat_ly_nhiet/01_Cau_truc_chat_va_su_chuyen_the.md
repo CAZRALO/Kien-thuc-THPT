@@ -49,10 +49,10 @@
 
 | Đại lượng / Quy luật | Biểu thức | Ý nghĩa & Đơn vị chuẩn (SI) |
 |:---|:---:|:---|
-| **Số mol chất** | $$n = \frac{m}{M} = \frac{N}{N_A}$$ | $m$: khối lượng ($\text{kg}$ hoặc $\text{g}$); $M$: khối lượng mol; $N$: số phân tử; $N_A \approx 6{,}02 \times 10^{23}\text{ mol}^{-1}$ |
-| **Khối lượng riêng** | $$\rho = \frac{m}{V}$$ | $m$: khối lượng ($\text{kg}$); $V$: thể tích ($\text{m}^3$); $\rho$: khối lượng riêng ($\text{kg/m}^3$) |
-| **Bảo toàn khối lượng khi chuyển thể** | $$m_{\text{trước}} = m_{\text{sau}} \implies \rho_1 V_1 = \rho_2 V_2$$ | Khi một lượng chất chuyển thể hoàn toàn, số phân tử và khối lượng không đổi (thể tích có thể thay đổi) |
-| **Liên hệ nhiệt độ và động năng phân tử** | $$T \uparrow \implies \overline{E}_{\text{đ}} \uparrow$$ | Nhiệt độ tuyệt đối $T$ ($\text{K}$) tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử |
+| **Số mol chất** | $n = \frac{m}{M} = \frac{N}{N_A}$ | $m$: khối lượng ($\text{kg}$ hoặc $\text{g}$); $M$: khối lượng mol; $N$: số phân tử; $N_A \approx 6{,}02 \times 10^{23}\text{ mol}^{-1}$ |
+| **Khối lượng riêng** | $\rho = \frac{m}{V}$ | $m$: khối lượng ($\text{kg}$); $V$: thể tích ($\text{m}^3$); $\rho$: khối lượng riêng ($\text{kg/m}^3$) |
+| **Bảo toàn khối lượng khi chuyển thể** | $m_{\text{trước}} = m_{\text{sau}} \implies \rho_1 V_1 = \rho_2 V_2$ | Khi một lượng chất chuyển thể hoàn toàn, số phân tử và khối lượng không đổi (thể tích có thể thay đổi) |
+| **Liên hệ nhiệt độ và động năng phân tử** | $T \uparrow \implies \overline{E}_{\text{đ}} \uparrow$ | Nhiệt độ tuyệt đối $T$ ($\text{K}$) tỉ lệ thuận với động năng tịnh tiến trung bình của phân tử |
 
 ---
 

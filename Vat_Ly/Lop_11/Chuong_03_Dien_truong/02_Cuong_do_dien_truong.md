@@ -48,10 +48,10 @@
 
 | Đại lượng | Biểu thức chuẩn | Kí hiệu & Đơn vị (SI) |
 | :--- | :--- | :--- |
-| **Định nghĩa cường độ điện trường** | $$\vec{E} = \frac{\vec{F}}{q} \implies E = \frac{F}{|q|}$$ | $E$: cường độ điện trường ($\text{V/m}$ hoặc $\text{N/C}$)<br>$F$: độ lớn lực điện ($\text{N}$); $q$: điện tích thử ($\text{C}$) |
-| **Cường độ điện trường của điện tích điểm $Q$** | $$E = k\frac{|Q|}{\varepsilon r^2} = \frac{|Q|}{4\pi\varepsilon_0 \varepsilon r^2}$$ | $k = 9 \times 10^9\ \text{N}\cdot\text{m}^2/\text{C}^2$<br>$r$: khoảng cách từ $Q$ đến điểm xét ($\text{m}$) |
-| **Tổng hợp hai cường độ điện trường** | $$E = \sqrt{E_1^2 + E_2^2 + 2E_1 E_2 \cos\alpha}$$ | $\alpha = (\vec{E}_1, \vec{E}_2)$: góc giữa hai vectơ thành phần |
-| **Điện trường đều giữa hai bản phẳng** | $$E = \frac{U}{d}$$ | $U$: hiệu điện thế giữa hai bản ($\text{V}$)<br>$d$: khoảng cách giữa hai bản ($\text{m}$) |
+| **Định nghĩa cường độ điện trường** | $\vec{E} = \frac{\vec{F}}{q} \implies E = \frac{F}{\vert q\vert }$ | $E$: cường độ điện trường ($\text{V/m}$ hoặc $\text{N/C}$)<br>$F$: độ lớn lực điện ($\text{N}$); $q$: điện tích thử ($\text{C}$) |
+| **Cường độ điện trường của điện tích điểm $Q$** | $E = k\frac{\vert Q\vert }{\varepsilon r^2} = \frac{\vert Q\vert }{4\pi\varepsilon_0 \varepsilon r^2}$ | $k = 9 \times 10^9\ \text{N}\cdot\text{m}^2/\text{C}^2$<br>$r$: khoảng cách từ $Q$ đến điểm xét ($\text{m}$) |
+| **Tổng hợp hai cường độ điện trường** | $E = \sqrt{E_1^2 + E_2^2 + 2E_1 E_2 \cos\alpha}$ | $\alpha = (\vec{E}_1, \vec{E}_2)$: góc giữa hai vectơ thành phần |
+| **Điện trường đều giữa hai bản phẳng** | $E = \frac{U}{d}$ | $U$: hiệu điện thế giữa hai bản ($\text{V}$)<br>$d$: khoảng cách giữa hai bản ($\text{m}$) |
 
 ---
 
@@ -60,11 +60,11 @@
 ```mermaid
 flowchart LR
     A["Cường Độ Điện Trường E"] --> B["Định nghĩa: E = F / q"]
-    B --> C["q &gt; 0: F cùng chiều E"]
-    B --> D["q &lt; 0: F ngược chiều E"]
+    B --> C["q > 0: F cùng chiều E"]
+    B --> D["q < 0: F ngược chiều E"]
     A --> E["Điện tích điểm Q"]
     E --> F["Độ lớn: E = k.|Q| / (epsilon.r^2)"]
-    E --> G["Q &gt; 0: Hướng ra xa; Q &lt; 0: Hướng vào"]
+    E --> G["Q > 0: Hướng ra xa; Q < 0: Hướng vào"]
     A --> H["Tổng hợp: E = E1 + E2 + ..."]
     A --> I["Đường sức điện"]
     I --> J["Không cắt nhau, không khép kín"]

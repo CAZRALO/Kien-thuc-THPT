@@ -37,11 +37,11 @@ Trong đo đạc và tính toán thực tế, nhiều khi ta không biết đư�
 
 | Khái niệm | Công thức | Ý nghĩa kí hiệu & Ghi chú |
 | :--- | :---: | :--- |
-| **Sai số tuyệt đối** | $$\Delta_a = \lvert \overline{a} - a \rvert$$ | $\overline{a}$: số đúng; $a$: số gần đúng |
-| **Độ chính xác $d$** | $$\Delta_a \le d \Leftrightarrow a - d \le \overline{a} \le a + d$$ | Viết gọn: $\overline{a} = a \pm d$ ($d > 0$) |
-| **Sai số tương đối** | $$\delta_a = \frac{\Delta_a}{\lvert a \rvert} \le \frac{d}{\lvert a \rvert}$$ | Thường biểu diễn dưới dạng phần trăm ($\%$) |
-| **Điều kiện chữ số chắc hàng $10^k$** | $$d \le 0,5 \cdot 10^k$$ | $k \in \mathbb{Z}$ là bậc của hàng đang xét |
-| **Sai số khi quy tròn** | $$\Delta_{a'} \le \Delta_a + \lvert a' - a \rvert$$ | $a'$ là số thu được sau khi quy tròn $a$ |
+| **Sai số tuyệt đối** | $\Delta_a = \lvert \overline{a} - a \rvert$ | $\overline{a}$: số đúng; $a$: số gần đúng |
+| **Độ chính xác $d$** | $\Delta_a \le d \Leftrightarrow a - d \le \overline{a} \le a + d$ | Viết gọn: $\overline{a} = a \pm d$ ($d > 0$) |
+| **Sai số tương đối** | $\delta_a = \frac{\Delta_a}{\lvert a \rvert} \le \frac{d}{\lvert a \rvert}$ | Thường biểu diễn dưới dạng phần trăm ($\%$) |
+| **Điều kiện chữ số chắc hàng $10^k$** | $d \le 0,5 \cdot 10^k$ | $k \in \mathbb{Z}$ là bậc của hàng đang xét |
+| **Sai số khi quy tròn** | $\Delta_{a'} \le \Delta_a + \lvert a' - a \rvert$ | $a'$ là số thu được sau khi quy tròn $a$ |
 
 ---
 

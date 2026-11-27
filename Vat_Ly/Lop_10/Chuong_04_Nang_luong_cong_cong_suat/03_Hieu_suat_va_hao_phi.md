@@ -36,11 +36,11 @@
 
 | Đại lượng | Công thức chuẩn | Giải thích & Lưu ý |
 | :--- | :--- | :--- |
-| **Bảo toàn năng lượng toàn phần** | $$W_{\text{tp}} = W_{\text{ci}} + W_{\text{hp}}$$ | Đơn vị chuẩn SI là jun ($\text{J}$); tương tự với công: $A_{\text{tp}} = A_{\text{ci}} + A_{\text{hp}}$ |
-| **Hiệu suất theo năng lượng / công** | $$H = \frac{W_{\text{ci}}}{W_{\text{tp}}} \cdot 100\% = \frac{A_{\text{ci}}}{A_{\text{tp}}} \cdot 100\%$$ | $H$ là đại lượng không thứ nguyên, biểu diễn theo số thập phân ($0 < H < 1$) hoặc phần trăm ($\%$) |
-| **Hiệu suất theo công suất** | $$H = \frac{P_{\text{ci}}}{P_{\text{tp}}} \cdot 100\%$$ | $P_{\text{ci}}$: công suất có ích ($\text{W}$); $P_{\text{tp}}$: công suất toàn phần tiêu thụ ($\text{W}$) |
-| **Hiệu suất theo phần hao phí** | $$H = \frac{W_{\text{tp}} - W_{\text{hp}}}{W_{\text{tp}}} \cdot 100\% = \left(1 - \frac{W_{\text{hp}}}{W_{\text{tp}}}\right) \cdot 100\%$$ | Dùng khi biết trước phần năng lượng hoặc công suất hao phí |
-| **Hiệu suất hệ nối tiếp** | $$H = H_1 \cdot H_2 \cdots H_n$$ | Với các máy móc truyền năng lượng nối tiếp nhau ($H_i$ tính theo số thập phân) |
+| **Bảo toàn năng lượng toàn phần** | $W_{\text{tp}} = W_{\text{ci}} + W_{\text{hp}}$ | Đơn vị chuẩn SI là jun ($\text{J}$); tương tự với công: $A_{\text{tp}} = A_{\text{ci}} + A_{\text{hp}}$ |
+| **Hiệu suất theo năng lượng / công** | $H = \frac{W_{\text{ci}}}{W_{\text{tp}}} \cdot 100\% = \frac{A_{\text{ci}}}{A_{\text{tp}}} \cdot 100\%$ | $H$ là đại lượng không thứ nguyên, biểu diễn theo số thập phân ($0 < H < 1$) hoặc phần trăm ($\%$) |
+| **Hiệu suất theo công suất** | $H = \frac{P_{\text{ci}}}{P_{\text{tp}}} \cdot 100\%$ | $P_{\text{ci}}$: công suất có ích ($\text{W}$); $P_{\text{tp}}$: công suất toàn phần tiêu thụ ($\text{W}$) |
+| **Hiệu suất theo phần hao phí** | $H = \frac{W_{\text{tp}} - W_{\text{hp}}}{W_{\text{tp}}} \cdot 100\% = \left(1 - \frac{W_{\text{hp}}}{W_{\text{tp}}}\right) \cdot 100\%$ | Dùng khi biết trước phần năng lượng hoặc công suất hao phí |
+| **Hiệu suất hệ nối tiếp** | $H = H_1 \cdot H_2 \cdots H_n$ | Với các máy móc truyền năng lượng nối tiếp nhau ($H_i$ tính theo số thập phân) |
 
 ---
 

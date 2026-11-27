@@ -45,12 +45,12 @@
 
 | Nội Dung | Công Thức Chuẩn | Giải Thích Kí Hiệu |
 |:---|:---|:---|
-| **Tích vô hướng (hình học)** | $\vec{a} \cdot \vec{b} = |\vec{a}| \cdot |\vec{b}| \cdot \cos(\vec{a}, \vec{b})$ | $0^\circ \le (\vec{a}, \vec{b}) \le 180^\circ$ |
-| **Bình phương vô hướng** | $\vec{a}^2 = |\vec{a}|^2 \iff |\vec{a}| = \sqrt{\vec{a}^2}$ | Dùng để tính độ dài vectơ tổng/hiệu |
-| **Hằng đẳng thức vectơ** | $(\vec{a} \pm \vec{b})^2 = |\vec{a}|^2 \pm 2\vec{a} \cdot \vec{b} + |\vec{b}|^2$ | $(\vec{a} + \vec{b})(\vec{a} - \vec{b}) = |\vec{a}|^2 - |\vec{b}|^2$ |
+| **Tích vô hướng (hình học)** | $\vec{a} \cdot \vec{b} = \vert \vec{a}\vert  \cdot \vert \vec{b}\vert  \cdot \cos(\vec{a}, \vec{b})$ | $0^\circ \le (\vec{a}, \vec{b}) \le 180^\circ$ |
+| **Bình phương vô hướng** | $\vec{a}^2 = \vert \vec{a}\vert ^2 \iff \vert \vec{a}\vert  = \sqrt{\vec{a}^2}$ | Dùng để tính độ dài vectơ tổng/hiệu |
+| **Hằng đẳng thức vectơ** | $(\vec{a} \pm \vec{b})^2 = \vert \vec{a}\vert ^2 \pm 2\vec{a} \cdot \vec{b} + \vert \vec{b}\vert ^2$ | $(\vec{a} + \vec{b})(\vec{a} - \vec{b}) = \vert \vec{a}\vert ^2 - \vert \vec{b}\vert ^2$ |
 | **Biểu thức toạ độ** | $\vec{a} \cdot \vec{b} = x_1x_2 + y_1y_2$ | Với $\vec{a} = (x_1; y_1)$, $\vec{b} = (x_2; y_2)$ |
 | **Điều kiện vuông góc** | $\vec{a} \perp \vec{b} \iff x_1x_2 + y_1y_2 = 0$ | Áp dụng cho hai vectơ khác $\vec{0}$ |
-| **Cosin góc giữa hai vectơ** | $\cos(\vec{a}, \vec{b}) = \dfrac{\vec{a} \cdot \vec{b}}{|\vec{a}| \cdot |\vec{b}|} = \dfrac{x_1x_2 + y_1y_2}{\sqrt{x_1^2 + y_1^2}\sqrt{x_2^2 + y_2^2}}$ | Mẫu số luôn dương với $\vec{a}, \vec{b} \ne \vec{0}$ |
+| **Cosin góc giữa hai vectơ** | $\cos(\vec{a}, \vec{b}) = \dfrac{\vec{a} \cdot \vec{b}}{\vert \vec{a}\vert  \cdot \vert \vec{b}\vert } = \dfrac{x_1x_2 + y_1y_2}{\sqrt{x_1^2 + y_1^2}\sqrt{x_2^2 + y_2^2}}$ | Mẫu số luôn dương với $\vec{a}, \vec{b} \ne \vec{0}$ |
 
 ---
 

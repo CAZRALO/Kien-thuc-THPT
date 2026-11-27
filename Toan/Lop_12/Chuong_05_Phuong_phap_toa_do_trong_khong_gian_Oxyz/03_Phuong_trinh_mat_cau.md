@@ -56,7 +56,7 @@ Cho mặt cầu $(S)$ tâm $I$, bán kính $R$ và mặt phẳng $(P)$. Đặt $
 flowchart LR
     A["PT bậc hai: x^2 + y^2 + z^2 - 2ax - 2by - 2cz + d = 0"] --> B["Xác định a, b, c bằng cách chia hệ số x, y, z cho -2"]
     B --> C["Tính delta = a^2 + b^2 + c^2 - d"]
-    C --> D{"delta &gt; 0?"}
+    C --> D{"delta > 0?"}
     D -- "Đúng" --> E["Là mặt cầu tâm I(a; b; c), R = căn(delta)"]
     D -- "Sai" --> F["Không phải phương trình mặt cầu"]
 ```

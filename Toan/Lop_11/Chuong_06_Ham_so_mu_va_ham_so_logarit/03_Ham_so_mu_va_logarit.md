@@ -55,15 +55,15 @@ Với cùng một cơ số $a$ ($0 < a \neq 1$), đồ thị hàm số $y = a^x$
 
 ```mermaid
 flowchart TD
-    A["Hàm số Mũ &amp; Lôgarit (0 &lt; a khác 1)"] --> B["y = a^x"]
+    A["Hàm số Mũ & Lôgarit (0 < a khác 1)"] --> B["y = a^x"]
     A --> C["y = log_a(x)"]
     B --> B1["TXĐ: R | TGT: (0; +∞)"]
     B --> B2["Qua (0; 1), (1; a) | TCN: y = 0"]
     C --> C1["TXĐ: (0; +∞) | TGT: R"]
     C --> C2["Qua (1; 0), (a; 1) | TCĐ: x = 0"]
-    B1 --> D["Nếu a &gt; 1: Đồng biến (đi lên)"]
+    B1 --> D["Nếu a > 1: Đồng biến (đi lên)"]
     C1 --> D
-    B1 --> E["Nếu 0 &lt; a &lt; 1: Nghịch biến (đi xuống)"]
+    B1 --> E["Nếu 0 < a < 1: Nghịch biến (đi xuống)"]
     C1 --> E
 ```
 

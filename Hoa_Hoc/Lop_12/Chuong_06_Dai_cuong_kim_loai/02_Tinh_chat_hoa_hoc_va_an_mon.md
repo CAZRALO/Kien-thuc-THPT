@@ -52,10 +52,10 @@ $$\text{M} \longrightarrow \text{M}^{n+} + ne^-$$
 
 | Quy luật / Công thức | Biểu thức | Ý nghĩa & Lưu ý áp dụng |
 | :--- | :---: | :--- |
-| Quy tắc bảo toàn electron | $$\sum n_{e\text{ nhường}} = \sum n_{e\text{ nhận}}$$ | $n_{e\text{ nhường}} = \sum n_{\text{M}} \cdot n_{\text{hóa trị}}$ |
-| Phản ứng với $\text{HCl}, \text{H}_2\text{SO}_4$ loãng | $$n_{\text{H}^+\text{ pư}} = 2n_{\text{H}_2}$$ | $m_{\text{muối chloride}} = m_{\text{kim loại}} + 71 \cdot n_{\text{H}_2}$ |
-| Phản ứng với $\text{HNO}_3$ | $$n_{\text{HNO}_3\text{ pư}} = n_{e\text{ nhận}} + n_{\text{N trong sp khử}}$$ | Nếu chỉ tạo $\text{NO}$: $n_{\text{HNO}_3} = 4n_{\text{NO}}$; $\text{NO}_2$: $n_{\text{HNO}_3} = 2n_{\text{NO}_2}$ |
-| Quy tắc alpha ($\alpha$) theo $E^\circ$ | $$E^\circ_{\text{chất oxi hóa}} > E^\circ_{\text{chất khử}}$$ | Chất oxi hóa mạnh hơn tác dụng với chất khử mạnh hơn tạo dạng yếu hơn |
+| Quy tắc bảo toàn electron | $\sum n_{e\text{ nhường}} = \sum n_{e\text{ nhận}}$ | $n_{e\text{ nhường}} = \sum n_{\text{M}} \cdot n_{\text{hóa trị}}$ |
+| Phản ứng với $\text{HCl}, \text{H}_2\text{SO}_4$ loãng | $n_{\text{H}^+\text{ pư}} = 2n_{\text{H}_2}$ | $m_{\text{muối chloride}} = m_{\text{kim loại}} + 71 \cdot n_{\text{H}_2}$ |
+| Phản ứng với $\text{HNO}_3$ | $n_{\text{HNO}_3\text{ pư}} = n_{e\text{ nhận}} + n_{\text{N trong sp khử}}$ | Nếu chỉ tạo $\text{NO}$: $n_{\text{HNO}_3} = 4n_{\text{NO}}$; $\text{NO}_2$: $n_{\text{HNO}_3} = 2n_{\text{NO}_2}$ |
+| Quy tắc alpha ($\alpha$) theo $E^\circ$ | $E^\circ_{\text{chất oxi hóa}} > E^\circ_{\text{chất khử}}$ | Chất oxi hóa mạnh hơn tác dụng với chất khử mạnh hơn tạo dạng yếu hơn |
 
 ---
 

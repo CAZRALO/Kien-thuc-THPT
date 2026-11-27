@@ -62,7 +62,7 @@ $$\text{CH}_3-\text{CO}-\text{R} + 3\text{I}_2 + 4\text{NaOH} \longrightarrow \t
 
 ```mermaid
 flowchart TD
-    A["Hợp chất Carbonyl (&gt;C=O)"] --> B["Aldehyde (R-CHO)"]
+    A["Hợp chất Carbonyl (>C=O)"] --> B["Aldehyde (R-CHO)"]
     A --> C["Ketone (R-CO-R')"]
     B --> B1["Khử bằng NaBH4 -> Alcohol bậc I"]
     B --> B2["Tollens (t°) -> Kết tủa Ag trắng sáng"]

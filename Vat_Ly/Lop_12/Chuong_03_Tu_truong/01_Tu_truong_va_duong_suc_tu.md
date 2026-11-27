@@ -46,11 +46,11 @@
 
 | Đại lượng / Nội dung | Công thức chuẩn | Kí hiệu & Đơn vị SI |
 | :--- | :--- | :--- |
-| **Độ lớn cảm ứng từ** | $$B = \frac{F}{I\ell\sin\alpha}$$ | $B$: cảm ứng từ ($\text{T}$); $F$: lực từ ($\text{N}$); $I$: cường độ dòng điện ($\text{A}$); $\ell$: chiều dài đoạn dây ($\text{m}$) |
-| **Từ trường dây dẫn thẳng dài** | $$B = 2\cdot 10^{-7}\frac{I}{r}$$ | $r$: khoảng cách từ điểm xét đến dây dẫn ($\text{m}$) |
-| **Từ trường tại tâm vòng dây tròn** | $$B = 2\pi\cdot 10^{-7}\frac{NI}{R}$$ | $N$: số vòng dây; $R$: bán kính vòng dây ($\text{m}$) |
-| **Từ trường trong lòng ống dây** | $$B = 4\pi\cdot 10^{-7}\frac{NI}{\ell} = 4\pi\cdot 10^{-7}nI$$ | $\ell$: chiều dài ống dây ($\text{m}$); $n = \frac{N}{\ell}$: mật độ vòng dây ($\text{vòng/m}$) |
-| **Nguyên lí chồng chất từ trường** | $$\vec{B} = \vec{B}_1 + \vec{B}_2 + \dots + \vec{B}_k$$ | Tổng hợp vectơ bằng quy tắc hình bình hành |
+| **Độ lớn cảm ứng từ** | $B = \frac{F}{I\ell\sin\alpha}$ | $B$: cảm ứng từ ($\text{T}$); $F$: lực từ ($\text{N}$); $I$: cường độ dòng điện ($\text{A}$); $\ell$: chiều dài đoạn dây ($\text{m}$) |
+| **Từ trường dây dẫn thẳng dài** | $B = 2\cdot 10^{-7}\frac{I}{r}$ | $r$: khoảng cách từ điểm xét đến dây dẫn ($\text{m}$) |
+| **Từ trường tại tâm vòng dây tròn** | $B = 2\pi\cdot 10^{-7}\frac{NI}{R}$ | $N$: số vòng dây; $R$: bán kính vòng dây ($\text{m}$) |
+| **Từ trường trong lòng ống dây** | $B = 4\pi\cdot 10^{-7}\frac{NI}{\ell} = 4\pi\cdot 10^{-7}nI$ | $\ell$: chiều dài ống dây ($\text{m}$); $n = \frac{N}{\ell}$: mật độ vòng dây ($\text{vòng/m}$) |
+| **Nguyên lí chồng chất từ trường** | $\vec{B} = \vec{B}_1 + \vec{B}_2 + \dots + \vec{B}_k$ | Tổng hợp vectơ bằng quy tắc hình bình hành |
 
 ---
 

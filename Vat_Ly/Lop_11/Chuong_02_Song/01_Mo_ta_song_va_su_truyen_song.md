@@ -41,11 +41,11 @@
 
 | Đại lượng | Công thức | Giải thích & Đơn vị |
 | :--- | :--- | :--- |
-| **Bước sóng** | $$\lambda = v \cdot T = \frac{v}{f}$$ | $\lambda$ ($\text{m}$), $v$ ($\text{m/s}$), $T$ ($\text{s}$), $f$ ($\text{Hz}$) |
-| **Cường độ sóng** | $$I = \frac{E}{S \cdot \Delta t} = \frac{\mathcal{P}}{S}$$ | $I$ ($\text{W/m}^2$), $E$ ($\text{J}$), $\mathcal{P}$ ($\text{W}$), $S$ ($\text{m}^2$) |
-| **Phương trình sóng tại nguồn $O$** | $$u_O = A \cos(\omega t + \varphi_0)$$ | $\omega = 2\pi f = \frac{2\pi}{T}$ ($\text{rad/s}$), $A$ ($\text{m}$) |
-| **Phương trình sóng tại $M$ cách $O$ đoạn $x$** | $$u_M = A \cos\left(\omega t + \varphi_0 - \frac{2\pi x}{\lambda}\right)$$ | Sóng truyền từ $O$ đến $M$ theo chiều dương trục $Ox$ |
-| **Độ lệch pha hai điểm cách nhau $d$** | $$\Delta \varphi = \frac{2\pi d}{\lambda}$$ | $\Delta \varphi$ ($\text{rad}$), $d$ ($\text{m}$) trên cùng phương truyền |
+| **Bước sóng** | $\lambda = v \cdot T = \frac{v}{f}$ | $\lambda$ ($\text{m}$), $v$ ($\text{m/s}$), $T$ ($\text{s}$), $f$ ($\text{Hz}$) |
+| **Cường độ sóng** | $I = \frac{E}{S \cdot \Delta t} = \frac{\mathcal{P}}{S}$ | $I$ ($\text{W/m}^2$), $E$ ($\text{J}$), $\mathcal{P}$ ($\text{W}$), $S$ ($\text{m}^2$) |
+| **Phương trình sóng tại nguồn $O$** | $u_O = A \cos(\omega t + \varphi_0)$ | $\omega = 2\pi f = \frac{2\pi}{T}$ ($\text{rad/s}$), $A$ ($\text{m}$) |
+| **Phương trình sóng tại $M$ cách $O$ đoạn $x$** | $u_M = A \cos\left(\omega t + \varphi_0 - \frac{2\pi x}{\lambda}\right)$ | Sóng truyền từ $O$ đến $M$ theo chiều dương trục $Ox$ |
+| **Độ lệch pha hai điểm cách nhau $d$** | $\Delta \varphi = \frac{2\pi d}{\lambda}$ | $\Delta \varphi$ ($\text{rad}$), $d$ ($\text{m}$) trên cùng phương truyền |
 
 **Các trường hợp pha đặc biệt trên cùng phương truyền sóng ($k \in \mathbb{N}$):**
 - **Cùng pha:** $\Delta \varphi = 2k\pi \Rightarrow d = k\lambda$.

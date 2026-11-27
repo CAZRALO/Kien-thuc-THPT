@@ -40,11 +40,11 @@
 
 | Dạng chuyển động | Công thức trọng tâm | Giải thích kí hiệu & Lưu ý |
 | :--- | :--- | :--- |
-| **Rơi tự do** ($v_0 = 0, a = g$) | $$v = gt ; \quad h = \frac{1}{2}gt^2 ; \quad v^2 = 2gh$$ | $h$: độ cao rơi ($\text{m}$); $t_{\text{rơi}} = \sqrt{\dfrac{2h}{g}}$ ($\text{s}$) |
-| **Ném ngang (theo $Ox, Oy$)** | $$x = v_0 t ; \quad y = \frac{1}{2}gt^2 ; \quad y = \frac{g}{2v_0^2}x^2$$ | $v = \sqrt{v_x^2 + v_y^2} = \sqrt{v_0^2 + (gt)^2}$ |
-| **Tầm xa ném ngang** | $$L = v_0 \cdot t_{\text{bay}} = v_0\sqrt{\frac{2h}{g}}$$ | $h$: độ cao ban đầu nơi ném vật ($\text{m}$) |
-| **Ném xiên (từ mặt đất)** | $$x = (v_0\cos\alpha)t ; \quad y = (v_0\sin\alpha)t - \frac{1}{2}gt^2$$ | $\alpha$: góc ném so với phương ngang |
-| **Tầm cao & Tầm xa ném xiên** | $$H_{\max} = \frac{v_0^2\sin^2\alpha}{2g} ; \quad L = \frac{v_0^2\sin(2\alpha)}{g}$$ | Thời gian bay lên-xuống: $t_{\text{bay}} = \dfrac{2v_0\sin\alpha}{g}$ |
+| **Rơi tự do** ($v_0 = 0, a = g$) | $v = gt ; \quad h = \frac{1}{2}gt^2 ; \quad v^2 = 2gh$ | $h$: độ cao rơi ($\text{m}$); $t_{\text{rơi}} = \sqrt{\dfrac{2h}{g}}$ ($\text{s}$) |
+| **Ném ngang (theo $Ox, Oy$)** | $x = v_0 t ; \quad y = \frac{1}{2}gt^2 ; \quad y = \frac{g}{2v_0^2}x^2$ | $v = \sqrt{v_x^2 + v_y^2} = \sqrt{v_0^2 + (gt)^2}$ |
+| **Tầm xa ném ngang** | $L = v_0 \cdot t_{\text{bay}} = v_0\sqrt{\frac{2h}{g}}$ | $h$: độ cao ban đầu nơi ném vật ($\text{m}$) |
+| **Ném xiên (từ mặt đất)** | $x = (v_0\cos\alpha)t ; \quad y = (v_0\sin\alpha)t - \frac{1}{2}gt^2$ | $\alpha$: góc ném so với phương ngang |
+| **Tầm cao & Tầm xa ném xiên** | $H_{\max} = \frac{v_0^2\sin^2\alpha}{2g} ; \quad L = \frac{v_0^2\sin(2\alpha)}{g}$ | Thời gian bay lên-xuống: $t_{\text{bay}} = \dfrac{2v_0\sin\alpha}{g}$ |
 
 ---
 

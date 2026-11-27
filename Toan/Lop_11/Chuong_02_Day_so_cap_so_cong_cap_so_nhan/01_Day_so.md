@@ -44,7 +44,7 @@
 | :--- | :--- | :--- |
 | **Xét hiệu (tổng quát)** | $u_{n+1} - u_n > 0 \Rightarrow$ tăng; $\; u_{n+1} - u_n < 0 \Rightarrow$ giảm | Mọi $n \in \mathbb{N}^*$ |
 | **Xét thương (dãy dương)** | $\frac{u_{n+1}}{u_n} > 1 \Rightarrow$ tăng; $\; \frac{u_{n+1}}{u_n} < 1 \Rightarrow$ giảm | $u_n > 0, \; \forall n \in \mathbb{N}^*$ |
-| **Điều kiện bị chặn** | $\exists K > 0 : |u_n| \le K \Leftrightarrow -K \le u_n \le K$ | Mọi $n \in \mathbb{N}^*$ |
+| **Điều kiện bị chặn** | $\exists K > 0 : \vert u_n\vert  \le K \Leftrightarrow -K \le u_n \le K$ | Mọi $n \in \mathbb{N}^*$ |
 | **Chặn từ hàm số** | $u_n = f(n)$ với $f(x)$ đồng biến/nghịch biến trên $[1; +\infty)$ | $n \ge 1$ |
 
 ---

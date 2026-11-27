@@ -51,10 +51,10 @@
 
 | Nội dung | Công thức chuẩn | Giải thích kí hiệu |
 | :--- | :---: | :--- |
-| Bảo toàn e ($H_2SO_4$ đặc sinh $SO_2$) | $$\sum n_{e\text{ (nhường)}} = 2n_{SO_2}$$ | Nếu sinh $S$ ($+6e$), $H_2S$ ($+8e$) ($\text{mol}$) |
-| Số mol $H_2SO_4$ đặc đã phản ứng | $$n_{H_2SO_4\text{ (pứ)}} = n_{SO_4^{2-}\text{ (muối)}} + n_{SO_2} = 2n_{SO_2}$$ | Khi sản phẩm khử duy nhất là $SO_2$ ($\text{mol}$) |
-| Khối lượng muối sulfate KL | $$m_{\text{muối}} = m_{\text{KL}} + 96 \cdot \frac{n_{e\text{ (nhường)}}}{2}$$ | Cộng thêm $48 \cdot n_{e\text{ (nhường)}}$ ($\text{g}$) |
-| Thủy phân oleum $H_2SO_4 \cdot nSO_3$ | $$M_{\text{oleum}} = 98 + 80n$$ | $1\text{ mol}$ oleum $+ n\text{ mol } H_2O \rightarrow (n+1)\text{ mol } H_2SO_4$ |
+| Bảo toàn e ($H_2SO_4$ đặc sinh $SO_2$) | $\sum n_{e\text{ (nhường)}} = 2n_{SO_2}$ | Nếu sinh $S$ ($+6e$), $H_2S$ ($+8e$) ($\text{mol}$) |
+| Số mol $H_2SO_4$ đặc đã phản ứng | $n_{H_2SO_4\text{ (pứ)}} = n_{SO_4^{2-}\text{ (muối)}} + n_{SO_2} = 2n_{SO_2}$ | Khi sản phẩm khử duy nhất là $SO_2$ ($\text{mol}$) |
+| Khối lượng muối sulfate KL | $m_{\text{muối}} = m_{\text{KL}} + 96 \cdot \frac{n_{e\text{ (nhường)}}}{2}$ | Cộng thêm $48 \cdot n_{e\text{ (nhường)}}$ ($\text{g}$) |
+| Thủy phân oleum $H_2SO_4 \cdot nSO_3$ | $M_{\text{oleum}} = 98 + 80n$ | $1\text{ mol}$ oleum $+ n\text{ mol } H_2O \rightarrow (n+1)\text{ mol } H_2SO_4$ |
 
 ---
 

@@ -40,7 +40,7 @@ Nếu $F(x)$ là một nguyên hàm của $f(x)$ trên $K$ thì:
 | $\int 0 \, dx = C$ | |
 | $\int dx = x + C$ | $\int dx = x + C$ |
 | $\int x^\alpha \, dx = \frac{x^{\alpha + 1}}{\alpha + 1} + C$ $(\alpha \ne -1)$ | $\int (ax + b)^\alpha \, dx = \frac{1}{a} \cdot \frac{(ax + b)^{\alpha + 1}}{\alpha + 1} + C$ |
-| $\int \frac{1}{x} \, dx = \ln|x| + C$ | $\int \frac{1}{ax + b} \, dx = \frac{1}{a} \ln|ax + b| + C$ |
+| $\int \frac{1}{x} \, dx = \ln\vert x\vert  + C$ | $\int \frac{1}{ax + b} \, dx = \frac{1}{a} \ln\vert ax + b\vert  + C$ |
 | $\int e^x \, dx = e^x + C$ | $\int e^{ax + b} \, dx = \frac{1}{a} e^{ax + b} + C$ |
 | $\int a^x \, dx = \frac{a^x}{\ln a} + C$ $(0 < a \ne 1)$ | $\int a^{mx + n} \, dx = \frac{1}{m} \cdot \frac{a^{mx + n}}{\ln a} + C$ |
 | $\int \cos x \, dx = \sin x + C$ | $\int \cos(ax + b) \, dx = \frac{1}{a} \sin(ax + b) + C$ |
@@ -54,12 +54,12 @@ Nếu $F(x)$ là một nguyên hàm của $f(x)$ trên $K$ thì:
 
 ```mermaid
 graph TD
-    Start[Tìm Nguyên Hàm I = ∫ f x dx] --> Check1{Có trong Bảng Nguyên hàm?}
-    Check1 -- Có --> Formula[Áp dụng trực tiếp công thức]
-    Check1 -- Không --> Check2{Có dạng u'(x) . g(u(x)) ?}
-    Check2 -- Đúng --> Sub[Đổi biến số: Đặt t = u x]
-    Check2 -- Sai --> Check3{Có tích hai hàm khác loại: đa thức, lượng giác, mũ, ln?}
-    Check3 -- Đúng --> Parts[Nguyên hàm từng phần: ∫ u dv = u.v - ∫ v du]
+    Start["Tìm Nguyên Hàm I = ∫ f(x) dx"] --> Check1{"Có trong Bảng Nguyên hàm?"}
+    Check1 -- Có --> Formula["Áp dụng trực tiếp công thức"]
+    Check1 -- Không --> Check2{"Có dạng u'(x) . g(u(x)) ?"}
+    Check2 -- Đúng --> Sub["Đổi biến số: Đặt t = u(x)"]
+    Check2 -- Sai --> Check3{"Có tích hai hàm khác loại: đa thức, lượng giác, mũ, ln?"}
+    Check3 -- Đúng --> Parts["Nguyên hàm từng phần: ∫ u dv = u.v - ∫ v du"]
     
     style Start fill:#e0f2fe,stroke:#0284c7,stroke-width:2px
     style Formula fill:#dcfce7,stroke:#16a34a,stroke-width:2px

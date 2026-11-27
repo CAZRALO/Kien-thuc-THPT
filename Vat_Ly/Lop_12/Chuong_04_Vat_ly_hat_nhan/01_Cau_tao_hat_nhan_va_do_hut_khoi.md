@@ -47,12 +47,12 @@
 
 | Đại lượng | Công thức | Giải thích kí hiệu & Đơn vị |
 | :--- | :--- | :--- |
-| **Số neutron** | $$N = A - Z$$ | $A$: số khối; $Z$: số proton |
-| **Bán kính hạt nhân** | $$R \approx 1{,}2 \cdot 10^{-15} A^{1/3}$$ | $R$: bán kính hạt nhân ($\text{m}$) |
-| **Hệ thức Einstein** | $$E = mc^2$$ | $m$ ($\text{kg}$); $c = 3 \cdot 10^8\ \text{m/s}$; $E$ ($\text{J}$) |
-| **Độ hụt khối** | $$\Delta m = Z m_p + (A - Z)m_n - m_X$$ | $m_p, m_n, m_X$: khối lượng $p$, $n$, hạt nhân $X$ ($\text{amu}$ hoặc $\text{kg}$) |
-| **Năng lượng liên kết** | $$E_{\text{lk}} = \Delta m \cdot c^2$$ | Nếu $\Delta m$ tính theo $\text{amu}$ thì $E_{\text{lk}} = \Delta m \cdot 931{,}5\ (\text{MeV})$ |
-| **Năng lượng liên kết riêng** | $$E_{\text{lkr}} = \frac{E_{\text{lk}}}{A} = \frac{\Delta m \cdot c^2}{A}$$ | Đơn vị: $\text{MeV/nucleon}$ hoặc $\text{J/nucleon}$ |
+| **Số neutron** | $N = A - Z$ | $A$: số khối; $Z$: số proton |
+| **Bán kính hạt nhân** | $R \approx 1{,}2 \cdot 10^{-15} A^{1/3}$ | $R$: bán kính hạt nhân ($\text{m}$) |
+| **Hệ thức Einstein** | $E = mc^2$ | $m$ ($\text{kg}$); $c = 3 \cdot 10^8\ \text{m/s}$; $E$ ($\text{J}$) |
+| **Độ hụt khối** | $\Delta m = Z m_p + (A - Z)m_n - m_X$ | $m_p, m_n, m_X$: khối lượng $p$, $n$, hạt nhân $X$ ($\text{amu}$ hoặc $\text{kg}$) |
+| **Năng lượng liên kết** | $E_{\text{lk}} = \Delta m \cdot c^2$ | Nếu $\Delta m$ tính theo $\text{amu}$ thì $E_{\text{lk}} = \Delta m \cdot 931{,}5\ (\text{MeV})$ |
+| **Năng lượng liên kết riêng** | $E_{\text{lkr}} = \frac{E_{\text{lk}}}{A} = \frac{\Delta m \cdot c^2}{A}$ | Đơn vị: $\text{MeV/nucleon}$ hoặc $\text{J/nucleon}$ |
 
 > **Lưu ý quy đổi:** $1\ \text{eV} = 1{,}6 \cdot 10^{-19}\ \text{J}$; $1\ \text{MeV} = 10^6\ \text{eV} = 1{,}6 \cdot 10^{-13}\ \text{J}$.
 

@@ -39,10 +39,10 @@
 
 | Nội dung | Công thức chuẩn | Kí hiệu & Đơn vị SI |
 | :--- | :--- | :--- |
-| **Độ lớn lực từ (dây dẫn)** | $$F = BI\ell\sin\alpha$$ | $F$: lực từ ($\text{N}$); $B$: cảm ứng từ ($\text{T}$); $I$: dòng điện ($\text{A}$); $\ell$: chiều dài dây ($\text{m}$); $\alpha = (\vec{B}, \vec{I})$ |
-| **Độ lớn lực Lorentz** | $$f = \lvert q\rvert vB\sin\alpha$$ | $f$: lực Lorentz ($\text{N}$); $q$: điện tích ($\text{C}$); $v$: tốc độ ($\text{m/s}$); $\alpha = (\vec{v}, \vec{B})$ |
-| **Bán kính quỹ đạo tròn ($\vec{v}\perp\vec{B}$)** | $$R = \frac{mv}{\lvert q\rvert B}$$ | $R$: bán kính quỹ đạo ($\text{m}$); $m$: khối lượng hạt ($\text{kg}$) |
-| **Chu kì quay ($\vec{v}\perp\vec{B}$)** | $$T = \frac{2\pi R}{v} = \frac{2\pi m}{\lvert q\rvert B}$$ | $T$: chu kì chuyển động tròn ($\text{s}$), không phụ thuộc vào $v$ |
+| **Độ lớn lực từ (dây dẫn)** | $F = BI\ell\sin\alpha$ | $F$: lực từ ($\text{N}$); $B$: cảm ứng từ ($\text{T}$); $I$: dòng điện ($\text{A}$); $\ell$: chiều dài dây ($\text{m}$); $\alpha = (\vec{B}, \vec{I})$ |
+| **Độ lớn lực Lorentz** | $f = \lvert q\rvert vB\sin\alpha$ | $f$: lực Lorentz ($\text{N}$); $q$: điện tích ($\text{C}$); $v$: tốc độ ($\text{m/s}$); $\alpha = (\vec{v}, \vec{B})$ |
+| **Bán kính quỹ đạo tròn ($\vec{v}\perp\vec{B}$)** | $R = \frac{mv}{\lvert q\rvert B}$ | $R$: bán kính quỹ đạo ($\text{m}$); $m$: khối lượng hạt ($\text{kg}$) |
+| **Chu kì quay ($\vec{v}\perp\vec{B}$)** | $T = \frac{2\pi R}{v} = \frac{2\pi m}{\lvert q\rvert B}$ | $T$: chu kì chuyển động tròn ($\text{s}$), không phụ thuộc vào $v$ |
 
 ---
 
@@ -53,7 +53,7 @@ flowchart LR
     TT["Từ trường B"] --> LT["Lực từ lên dây dẫn: F = B.I.l.sin(alpha)"]
     TT --> LL["Lực Lorentz lên hạt q: f = |q|.v.B.sin(alpha)"]
     LT --> BTT1["Quy tắc bàn tay trái (Ngón cái = F)"]
-    LL --> BTT2["Bàn tay trái: q &gt; 0 cùng ngón cái, q &lt; 0 ngược lại"]
+    LL --> BTT2["Bàn tay trái: q > 0 cùng ngón cái, q < 0 ngược lại"]
     LL --> CD["Khi v vuông góc B: Chuyển động tròn đều R = m.v / |q|.B"]
 ```
 

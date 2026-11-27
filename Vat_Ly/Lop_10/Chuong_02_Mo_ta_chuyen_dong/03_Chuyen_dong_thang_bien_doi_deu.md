@@ -38,12 +38,12 @@
 
 | Đại lượng / Phương trình | Công thức | Điều kiện & Giải thích kí hiệu |
 | :--- | :--- | :--- |
-| **Gia tốc trung bình / tức thời** | $$\vec{a} = \frac{\Delta \vec{v}}{\Delta t} \Rightarrow a = \frac{v - v_0}{t - t_0}$$ | $v_0$: vận tốc đầu ($\text{m/s}$); $v$: vận tốc tại $t$ ($\text{m/s}$); $a$ ($\text{m/s}^2$) |
-| **Phương trình vận tốc** | $$v = v_0 + a t$$ | Chọn mốc thời gian $t_0 = 0$ |
-| **Phương trình độ dịch chuyển** | $$d = v_0 t + \frac{1}{2} a t^2$$ | $d$: độ dịch chuyển ($\text{m}$); nếu không đổi chiều thì $s = |d|$ |
-| **Phương trình tọa độ** | $$x = x_0 + v_0 t + \frac{1}{2} a t^2$$ | $x_0$: tọa độ ban đầu ($\text{m}$) tại $t = 0$ |
-| **Công thức độc lập thời gian** | $$v^2 - v_0^2 = 2 a d$$ | Không chứa biến thời gian $t$ |
-| **Vận tốc trung bình (khi $a = \text{const}$)** | $$v_{\text{tb}} = \frac{v_0 + v}{2}$$ | Chỉ đúng cho chuyển động biến đổi đều trên một đoạn không đổi chiều |
+| **Gia tốc trung bình / tức thời** | $\vec{a} = \frac{\Delta \vec{v}}{\Delta t} \Rightarrow a = \frac{v - v_0}{t - t_0}$ | $v_0$: vận tốc đầu ($\text{m/s}$); $v$: vận tốc tại $t$ ($\text{m/s}$); $a$ ($\text{m/s}^2$) |
+| **Phương trình vận tốc** | $v = v_0 + a t$ | Chọn mốc thời gian $t_0 = 0$ |
+| **Phương trình độ dịch chuyển** | $d = v_0 t + \frac{1}{2} a t^2$ | $d$: độ dịch chuyển ($\text{m}$); nếu không đổi chiều thì $s = \vert d\vert $ |
+| **Phương trình tọa độ** | $x = x_0 + v_0 t + \frac{1}{2} a t^2$ | $x_0$: tọa độ ban đầu ($\text{m}$) tại $t = 0$ |
+| **Công thức độc lập thời gian** | $v^2 - v_0^2 = 2 a d$ | Không chứa biến thời gian $t$ |
+| **Vận tốc trung bình (khi $a = \text{const}$)** | $v_{\text{tb}} = \frac{v_0 + v}{2}$ | Chỉ đúng cho chuyển động biến đổi đều trên một đoạn không đổi chiều |
 
 ---
 

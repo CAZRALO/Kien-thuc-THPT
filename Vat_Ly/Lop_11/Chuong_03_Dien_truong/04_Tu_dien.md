@@ -41,11 +41,11 @@
 
 | Đại lượng / Nội dung | Biểu thức chuẩn | Kí hiệu & Đơn vị (SI) |
 | :--- | :--- | :--- |
-| **Điện dung của tụ điện** | $$C = \frac{Q}{U} \implies Q = C \cdot U$$ | $C$: điện dung ($\text{F}$)<br>$Q$: điện tích ($\text{C}$); $U$: hiệu điện thế ($\text{V}$) |
-| **Điện dung tụ điện phẳng** | $$C = \frac{\varepsilon S}{4\pi k d} = \frac{\varepsilon \varepsilon_0 S}{d}$$ | $S$: diện tích phần đối diện hai bản ($\text{m}^2$)<br>$d$: khoảng cách hai bản ($\text{m}$); $\varepsilon$: hằng số điện môi |
-| **Ghép nối tiếp ($n$ tụ)** | $$Q_b = Q_1 = Q_2 = \dots$$<br>$$U_b = U_1 + U_2 + \dots$$<br>$$\frac{1}{C_b} = \frac{1}{C_1} + \frac{1}{C_2} + \dots$$ | $C_b = \frac{C_1 C_2}{C_1 + C_2}$ (với 2 tụ)<br>Khi mắc nối tiếp, $U_i$ tỉ lệ nghịch với $C_i$ |
-| **Ghép song song ($n$ tụ)** | $$U_b = U_1 = U_2 = \dots$$<br>$$Q_b = Q_1 + Q_2 + \dots$$<br>$$C_b = C_1 + C_2 + \dots$$ | Khi mắc song song, $Q_i$ tỉ lệ thuận với $C_i$ |
-| **Năng lượng điện trường trong tụ** | $$W = \frac{1}{2}QU = \frac{1}{2}CU^2 = \frac{Q^2}{2C}$$ | $W$: năng lượng của tụ điện ($\text{J}$) |
+| **Điện dung của tụ điện** | $C = \frac{Q}{U} \implies Q = C \cdot U$ | $C$: điện dung ($\text{F}$)<br>$Q$: điện tích ($\text{C}$); $U$: hiệu điện thế ($\text{V}$) |
+| **Điện dung tụ điện phẳng** | $C = \frac{\varepsilon S}{4\pi k d} = \frac{\varepsilon \varepsilon_0 S}{d}$ | $S$: diện tích phần đối diện hai bản ($\text{m}^2$)<br>$d$: khoảng cách hai bản ($\text{m}$); $\varepsilon$: hằng số điện môi |
+| **Ghép nối tiếp ($n$ tụ)** | $Q_b = Q_1 = Q_2 = \dots$<br>$U_b = U_1 + U_2 + \dots$<br>$\frac{1}{C_b} = \frac{1}{C_1} + \frac{1}{C_2} + \dots$ | $C_b = \frac{C_1 C_2}{C_1 + C_2}$ (với 2 tụ)<br>Khi mắc nối tiếp, $U_i$ tỉ lệ nghịch với $C_i$ |
+| **Ghép song song ($n$ tụ)** | $U_b = U_1 = U_2 = \dots$<br>$Q_b = Q_1 + Q_2 + \dots$<br>$C_b = C_1 + C_2 + \dots$ | Khi mắc song song, $Q_i$ tỉ lệ thuận với $C_i$ |
+| **Năng lượng điện trường trong tụ** | $W = \frac{1}{2}QU = \frac{1}{2}CU^2 = \frac{Q^2}{2C}$ | $W$: năng lượng của tụ điện ($\text{J}$) |
 
 ---
 

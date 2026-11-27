@@ -58,10 +58,10 @@ Từ $F$ đến $I$, bán kính nguyên tử tăng, độ âm điện giảm ($F
 
 | Đại lượng / Định luật | Công thức | Giải thích kí hiệu & Đơn vị |
 | :--- | :--- | :--- |
-| Số mol khí ở đkc ($25^\circ\text{C}, 1\text{ bar}$) | $$n = \dfrac{V}{24{,}79}$$ | $n$: số mol ($\text{mol}$); $V$: thể tích khí ($\text{L}$) |
-| Bảo toàn electron | $$\sum n_{e\text{ (nhường)}} = \sum n_{e\text{ (nhận)}}$$ | Với halogen: $X_2 + 2e \rightarrow 2X^-$ nên $n_{e\text{ nhận}} = 2n_{X_2}$ |
-| Tăng giảm khối lượng (phản ứng thế) | $$\Delta m_{\text{muối}} = \sum (M_{X^-} - M_{Y^-}) \cdot n_{\text{phản ứng}}$$ | $M_{X^-}, M_{Y^-}$: khối lượng mol các ion halide ($\text{g/mol}$) |
-| Bảo toàn khối lượng | $$m_{\text{chất tham gia}} = m_{\text{sản phẩm}}$$ | Áp dụng cho phản ứng halogen + kim loại hoặc dung dịch muối |
+| Số mol khí ở đkc ($25^\circ\text{C}, 1\text{ bar}$) | $n = \dfrac{V}{24{,}79}$ | $n$: số mol ($\text{mol}$); $V$: thể tích khí ($\text{L}$) |
+| Bảo toàn electron | $\sum n_{e\text{ (nhường)}} = \sum n_{e\text{ (nhận)}}$ | Với halogen: $X_2 + 2e \rightarrow 2X^-$ nên $n_{e\text{ nhận}} = 2n_{X_2}$ |
+| Tăng giảm khối lượng (phản ứng thế) | $\Delta m_{\text{muối}} = \sum (M_{X^-} - M_{Y^-}) \cdot n_{\text{phản ứng}}$ | $M_{X^-}, M_{Y^-}$: khối lượng mol các ion halide ($\text{g/mol}$) |
+| Bảo toàn khối lượng | $m_{\text{chất tham gia}} = m_{\text{sản phẩm}}$ | Áp dụng cho phản ứng halogen + kim loại hoặc dung dịch muối |
 
 ---
 

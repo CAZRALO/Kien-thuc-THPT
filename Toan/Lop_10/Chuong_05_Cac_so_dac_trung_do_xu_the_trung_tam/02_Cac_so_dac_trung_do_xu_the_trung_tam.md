@@ -42,10 +42,10 @@ Tứ phân vị gồm $3$ giá trị $Q_1, Q_2, Q_3$ chia mẫu số liệu đã
 
 | Số đặc trưng | Kí hiệu | Công thức tính (mẫu đã sắp xếp $x_1 \le \dots \le x_n$) | Ghi chú |
 | :--- | :---: | :--- | :--- |
-| **Số trung bình (dạng liệt kê)** | $\overline{x}$ | $$\overline{x} = \frac{x_1 + x_2 + \dots + x_n}{n}$$ | $n$: cỡ mẫu |
-| **Số trung bình (bảng tần số)** | $\overline{x}$ | $$\overline{x} = \frac{n_1 x_1 + n_2 x_2 + \dots + n_k x_k}{n} = \sum_{i=1}^k f_i x_i$$ | $n_i$: tần số; $f_i = \frac{n_i}{n}$: tần suất |
-| **Trung vị ($n$ lẻ)** | $M_e$ | $$M_e = x_{\frac{n+1}{2}}$$ | Vị trí chính giữa |
-| **Trung vị ($n$ chẵn)** | $M_e$ | $$M_e = \frac{x_{\frac{n}{2}} + x_{\frac{n}{2}+1}}{2}$$ | Trung bình hai số giữa |
+| **Số trung bình (dạng liệt kê)** | $\overline{x}$ | $\overline{x} = \frac{x_1 + x_2 + \dots + x_n}{n}$ | $n$: cỡ mẫu |
+| **Số trung bình (bảng tần số)** | $\overline{x}$ | $\overline{x} = \frac{n_1 x_1 + n_2 x_2 + \dots + n_k x_k}{n} = \sum_{i=1}^k f_i x_i$ | $n_i$: tần số; $f_i = \frac{n_i}{n}$: tần suất |
+| **Trung vị ($n$ lẻ)** | $M_e$ | $M_e = x_{\frac{n+1}{2}}$ | Vị trí chính giữa |
+| **Trung vị ($n$ chẵn)** | $M_e$ | $M_e = \frac{x_{\frac{n}{2}} + x_{\frac{n}{2}+1}}{2}$ | Trung bình hai số giữa |
 | **Tứ phân vị** | $Q_1, Q_2, Q_3$ | $Q_2 = M_e$; $Q_1 = M_e(\text{nửa trái})$; $Q_3 = M_e(\text{nửa phải})$ | Không tính $Q_2$ vào 2 nửa khi $n$ lẻ |
 | **Mốt** | $M_o$ | Giá trị $x_i$ có tần số $n_i = \max$ | Có thể không duy nhất |
 

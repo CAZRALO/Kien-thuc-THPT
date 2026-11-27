@@ -43,11 +43,11 @@
 
 | Đại lượng / Nội dung | Công thức chuẩn | Kí hiệu & Đơn vị SI |
 | :--- | :--- | :--- |
-| **Từ thông riêng** | $$\Phi = Li$$ | $\Phi$: từ thông riêng ($\text{Wb}$); $L$: độ tự cảm ($\text{H}$); $i$: dòng điện ($\text{A}$) |
-| **Độ tự cảm ống dây** | $$L = 4\pi\cdot 10^{-7}\mu\frac{N^2 S}{\ell} = 4\pi\cdot 10^{-7}\mu n^2 V$$ | $N$: số vòng; $S$: tiết diện ($\text{m}^2$); $\ell$: chiều dài ($\text{m}$); $V = S\ell$ ($\text{m}^3$) |
-| **Suất điện động tự cảm** | $$e_{tc} = -L\frac{\Delta i}{\Delta t}$$ | $e_{tc}$: suất điện động tự cảm ($\text{V}$); $\Delta i$: độ biến thiên dòng điện ($\text{A}$); $\Delta t$: thời gian ($\text{s}$) |
-| **Độ lớn $e_{tc}$** | $$\lvert e_{tc}\rvert = L\left\lvert\frac{\Delta i}{\Delta t}\right\rvert$$ | Xét độ lớn tốc độ biến thiên cường độ dòng điện |
-| **Năng lượng từ trường** | $$W = \frac{1}{2}Li^2$$ | $W$: năng lượng từ trường ($\text{J}$) |
+| **Từ thông riêng** | $\Phi = Li$ | $\Phi$: từ thông riêng ($\text{Wb}$); $L$: độ tự cảm ($\text{H}$); $i$: dòng điện ($\text{A}$) |
+| **Độ tự cảm ống dây** | $L = 4\pi\cdot 10^{-7}\mu\frac{N^2 S}{\ell} = 4\pi\cdot 10^{-7}\mu n^2 V$ | $N$: số vòng; $S$: tiết diện ($\text{m}^2$); $\ell$: chiều dài ($\text{m}$); $V = S\ell$ ($\text{m}^3$) |
+| **Suất điện động tự cảm** | $e_{tc} = -L\frac{\Delta i}{\Delta t}$ | $e_{tc}$: suất điện động tự cảm ($\text{V}$); $\Delta i$: độ biến thiên dòng điện ($\text{A}$); $\Delta t$: thời gian ($\text{s}$) |
+| **Độ lớn $e_{tc}$** | $\lvert e_{tc}\rvert = L\left\lvert\frac{\Delta i}{\Delta t}\right\rvert$ | Xét độ lớn tốc độ biến thiên cường độ dòng điện |
+| **Năng lượng từ trường** | $W = \frac{1}{2}Li^2$ | $W$: năng lượng từ trường ($\text{J}$) |
 
 ---
 

@@ -53,10 +53,10 @@
 
 | Nội dung | Công thức / Tỉ lệ | Ghi chú & Đơn vị |
 | :--- | :---: | :--- |
-| Tỉ lệ mol $SO_2$ và kiềm đơn chức $OH^-$ | $$T = \frac{n_{OH^-}}{n_{SO_2}}$$ | $T \le 1$: chỉ tạo $HSO_3^-$; $T \ge 2$: chỉ tạo $SO_3^{2-}$; $1 < T < 2$: tạo cả 2 muối |
-| Bảo toàn điện tích / nguyên tố S | $$n_{SO_2} = n_{HSO_3^-} + n_{SO_3^{2-}}$$ | Khi $SO_2$ phản ứng hết với dung dịch kiềm ($\text{mol}$) |
-| Tính nhanh khi $1 < T < 2$ | $$n_{SO_3^{2-}} = n_{OH^-} - n_{SO_2}$$ | Suy ra $n_{HSO_3^-} = 2n_{SO_2} - n_{OH^-}$ ($\text{mol}$) |
-| Bảo toàn e phản ứng $SO_2$ mất màu $Br_2/KMnO_4$ | $$2n_{SO_2} = 2n_{Br_2} = 5n_{KMnO_4}$$ | S tăng từ $+4$ lên $+6$ (nhường $2e$) ($\text{mol}$) |
+| Tỉ lệ mol $SO_2$ và kiềm đơn chức $OH^-$ | $T = \frac{n_{OH^-}}{n_{SO_2}}$ | $T \le 1$: chỉ tạo $HSO_3^-$; $T \ge 2$: chỉ tạo $SO_3^{2-}$; $1 < T < 2$: tạo cả 2 muối |
+| Bảo toàn điện tích / nguyên tố S | $n_{SO_2} = n_{HSO_3^-} + n_{SO_3^{2-}}$ | Khi $SO_2$ phản ứng hết với dung dịch kiềm ($\text{mol}$) |
+| Tính nhanh khi $1 < T < 2$ | $n_{SO_3^{2-}} = n_{OH^-} - n_{SO_2}$ | Suy ra $n_{HSO_3^-} = 2n_{SO_2} - n_{OH^-}$ ($\text{mol}$) |
+| Bảo toàn e phản ứng $SO_2$ mất màu $Br_2/KMnO_4$ | $2n_{SO_2} = 2n_{Br_2} = 5n_{KMnO_4}$ | S tăng từ $+4$ lên $+6$ (nhường $2e$) ($\text{mol}$) |
 
 ---
 

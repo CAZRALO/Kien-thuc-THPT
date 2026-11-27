@@ -53,10 +53,10 @@
 
 | Đại lượng | Công thức tính | Điều kiện / Đơn vị |
 | :--- | :--- | :--- |
-| **Tích số ion của nước** | $$K_w = [\text{H}^+] \cdot [\text{OH}^-] = 10^{-14}$$ | Đúng cho mọi dung dịch nước loãng ở $25\,^\circ\text{C}$; nồng độ tính theo $\text{M}$ |
-| **Độ $\text{pH}$ và $\text{pOH}$** | $$\text{pH} = -\log[\text{H}^+], \quad \text{pOH} = -\log[\text{OH}^-]$$ | Không có đơn vị; $[\text{H}^+] = 10^{-\text{pH}}\text{ (M)}$ |
-| **Liên hệ $\text{pH}$ và $\text{pOH}$** | $$\text{pH} + \text{pOH} = 14$$ | Áp dụng ở $25\,^\circ\text{C}$ |
-| **Điểm tương đương chuẩn độ** | $$n_{\text{H}^+} = n_{\text{OH}^-} \iff C_a \cdot V_a \cdot k_a = C_b \cdot V_b \cdot k_b$$ | $k_a, k_b$: số $\text{H}^+$ hoặc $\text{OH}^-$ phân li hoàn toàn trên 1 phân tử acid/base |
+| **Tích số ion của nước** | $K_w = [\text{H}^+] \cdot [\text{OH}^-] = 10^{-14}$ | Đúng cho mọi dung dịch nước loãng ở $25\,^\circ\text{C}$; nồng độ tính theo $\text{M}$ |
+| **Độ $\text{pH}$ và $\text{pOH}$** | $\text{pH} = -\log[\text{H}^+], \quad \text{pOH} = -\log[\text{OH}^-]$ | Không có đơn vị; $[\text{H}^+] = 10^{-\text{pH}}\text{ (M)}$ |
+| **Liên hệ $\text{pH}$ và $\text{pOH}$** | $\text{pH} + \text{pOH} = 14$ | Áp dụng ở $25\,^\circ\text{C}$ |
+| **Điểm tương đương chuẩn độ** | $n_{\text{H}^+} = n_{\text{OH}^-} \iff C_a \cdot V_a \cdot k_a = C_b \cdot V_b \cdot k_b$ | $k_a, k_b$: số $\text{H}^+$ hoặc $\text{OH}^-$ phân li hoàn toàn trên 1 phân tử acid/base |
 
 ---
 

@@ -40,12 +40,12 @@
 
 | Đại lượng / Định luật | Công thức chuẩn | Ý nghĩa & Đơn vị chuẩn SI |
 | :--- | :--- | :--- |
-| **Động năng** | $$W_{\text{đ}} = \frac{1}{2}mv^2$$ | $W_{\text{đ}}$: động năng ($\text{J}$); $m$: khối lượng ($\text{kg}$); $v$: tốc độ ($\text{m/s}$) |
-| **Thế năng trọng trường** | $$W_t = mgh$$ | $W_t$: thế năng ($\text{J}$); $g$: gia tốc trọng trường ($\text{m/s}^2$); $h$: độ cao so với gốc thế năng ($\text{m}$) |
-| **Định lí động năng** | $$\frac{1}{2}mv_2^2 - \frac{1}{2}mv_1^2 = A_{\text{ngoại lực}}$$ | Liên hệ trực tiếp công toàn phần của ngoại lực với sự thay đổi tốc độ |
-| **Cơ năng trong trọng trường** | $$W = W_{\text{đ}} + W_t = \frac{1}{2}mv^2 + mgh$$ | Tổng năng lượng cơ học của vật tại một vị trí ($\text{J}$) |
-| **Bảo toàn cơ năng** | $$\frac{1}{2}mv_1^2 + mgh_1 = \frac{1}{2}mv_2^2 + mgh_2$$ | Áp dụng khi bỏ qua ma sát, lực cản (chỉ có trọng lực sinh công) |
-| **Biến thiên cơ năng khi có ma sát** | $$W_2 - W_1 = A_{\text{ms}} = -F_{\text{ms}} \cdot s$$ | Phần cơ năng bị hao hụt chuyển hóa thành nhiệt năng do lực ma sát |
+| **Động năng** | $W_{\text{đ}} = \frac{1}{2}mv^2$ | $W_{\text{đ}}$: động năng ($\text{J}$); $m$: khối lượng ($\text{kg}$); $v$: tốc độ ($\text{m/s}$) |
+| **Thế năng trọng trường** | $W_t = mgh$ | $W_t$: thế năng ($\text{J}$); $g$: gia tốc trọng trường ($\text{m/s}^2$); $h$: độ cao so với gốc thế năng ($\text{m}$) |
+| **Định lí động năng** | $\frac{1}{2}mv_2^2 - \frac{1}{2}mv_1^2 = A_{\text{ngoại lực}}$ | Liên hệ trực tiếp công toàn phần của ngoại lực với sự thay đổi tốc độ |
+| **Cơ năng trong trọng trường** | $W = W_{\text{đ}} + W_t = \frac{1}{2}mv^2 + mgh$ | Tổng năng lượng cơ học của vật tại một vị trí ($\text{J}$) |
+| **Bảo toàn cơ năng** | $\frac{1}{2}mv_1^2 + mgh_1 = \frac{1}{2}mv_2^2 + mgh_2$ | Áp dụng khi bỏ qua ma sát, lực cản (chỉ có trọng lực sinh công) |
+| **Biến thiên cơ năng khi có ma sát** | $W_2 - W_1 = A_{\text{ms}} = -F_{\text{ms}} \cdot s$ | Phần cơ năng bị hao hụt chuyển hóa thành nhiệt năng do lực ma sát |
 
 ---
 

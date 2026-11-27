@@ -54,10 +54,10 @@ Dùng thuốc thử là dung dịch **silver nitrate ($AgNO_3$)**:
 
 | Phương pháp / Quy luật | Công thức | Giải thích kí hiệu & Đơn vị |
 | :--- | :--- | :--- |
-| Bảo toàn nguyên tố halide ($X$) | $$n_{X^-\text{ (muối)}} = n_{AgX\downarrow}$$ | $n$: số mol ($\text{mol}$); đúng khi $AgNO_3$ dư |
-| Tăng giảm khối lượng ($NaX \rightarrow AgX$) | $$m_{AgX} - m_{NaX} = (108 - 23) \cdot n_{\text{hỗn hợp}} = 85 \cdot n_{\text{hỗn hợp}}$$ | $m$: khối lượng ($\text{g}$); $M_{Ag} - M_{Na} = 85\text{ g/mol}$ |
-| Bảo toàn điện tích trong dung dịch | $$\sum (n_{\text{cation}} \cdot q_+) = \sum (n_{\text{anion}} \cdot |q_-|)$$ | $q_+, q_-$: điện tích ion |
-| Nồng độ phần trăm / mol dung dịch | $$C\% = \dfrac{m_{ct}}{m_{dd}} \cdot 100\% \quad ; \quad C_M = \dfrac{n}{V_{dd}}$$ | $V_{dd}$: thể tích dung dịch ($\text{L}$); $m$: khối lượng ($\text{g}$) |
+| Bảo toàn nguyên tố halide ($X$) | $n_{X^-\text{ (muối)}} = n_{AgX\downarrow}$ | $n$: số mol ($\text{mol}$); đúng khi $AgNO_3$ dư |
+| Tăng giảm khối lượng ($NaX \rightarrow AgX$) | $m_{AgX} - m_{NaX} = (108 - 23) \cdot n_{\text{hỗn hợp}} = 85 \cdot n_{\text{hỗn hợp}}$ | $m$: khối lượng ($\text{g}$); $M_{Ag} - M_{Na} = 85\text{ g/mol}$ |
+| Bảo toàn điện tích trong dung dịch | $\sum (n_{\text{cation}} \cdot q_+) = \sum (n_{\text{anion}} \cdot \vert q_-\vert )$ | $q_+, q_-$: điện tích ion |
+| Nồng độ phần trăm / mol dung dịch | $C\% = \dfrac{m_{ct}}{m_{dd}} \cdot 100\% \quad ; \quad C_M = \dfrac{n}{V_{dd}}$ | $V_{dd}$: thể tích dung dịch ($\text{L}$); $m$: khối lượng ($\text{g}$) |
 
 ---
 

@@ -37,8 +37,8 @@ Khi sóng truyền tới gặp vật cản sẽ xảy ra hiện tượng phản 
 
 | Trường hợp | Điều kiện chiều dài dây $l$ | Số bụng & Số nút | Tần số tạo sóng dừng |
 | :--- | :--- | :--- | :--- |
-| **Hai đầu cố định** | $$l = k \frac{\lambda}{2} \quad (k \in \mathbb{N}^*)$$ | Số bụng $= k$ <br> Số nút $= k + 1$ | $$f = k \frac{v}{2l} = k f_{\min}$$ |
-| **Một đầu cố định, một đầu tự do** | $$l = (2k + 1) \frac{\lambda}{4} \quad (k \in \mathbb{N})$$ | Số bụng $= k + 1$ <br> Số nút $= k + 1$ | $$f = (2k + 1) \frac{v}{4l} = (2k + 1) f_{\min}$$ |
+| **Hai đầu cố định** | $l = k \frac{\lambda}{2} \quad (k \in \mathbb{N}^*)$ | Số bụng $= k$ <br> Số nút $= k + 1$ | $f = k \frac{v}{2l} = k f_{\min}$ |
+| **Một đầu cố định, một đầu tự do** | $l = (2k + 1) \frac{\lambda}{4} \quad (k \in \mathbb{N})$ | Số bụng $= k + 1$ <br> Số nút $= k + 1$ | $f = (2k + 1) \frac{v}{4l} = (2k + 1) f_{\min}$ |
 
 **Công thức bổ trợ:**
 - **Biên độ sóng dừng tại điểm $M$ cách nút gần nhất đoạn $d$:**

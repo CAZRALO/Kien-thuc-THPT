@@ -40,7 +40,7 @@
 
 | Nội Dung | Công Thức / Hệ Thức | Ghi Chú Quan Trọng |
 |:---|:---|:---|
-| **Độ dài vectơ $k\vec{a}$** | $|k\vec{a}| = |k| \cdot |\vec{a}|$ | Luôn lấy giá trị tuyệt đối $|k|$ |
+| **Độ dài vectơ $k\vec{a}$** | $\vert k\vec{a}\vert  = \vert k\vert  \cdot \vert \vec{a}\vert $ | Luôn lấy giá trị tuyệt đối $\vert k\vert $ |
 | **Điều kiện cùng phương** | $\vec{b} \parallel \vec{a} \iff \vec{b} = k\vec{a} \quad (\vec{a} \ne \vec{0})$ | $k > 0$: cùng hướng; $k < 0$: ngược hướng |
 | **Ba điểm thẳng hàng** | $A, B, C \text{ thẳng hàng} \iff \vec{AB} = k\vec{AC}$ | Có thể thay bằng cặp vectơ chung gốc khác như $\vec{BA} = k\vec{BC}$ |
 | **Trung điểm $I$ của $AB$** | $\vec{MA} + \vec{MB} = 2\vec{MI}$ | Đúng với mọi điểm $M$ bất kì trong mặt phẳng |

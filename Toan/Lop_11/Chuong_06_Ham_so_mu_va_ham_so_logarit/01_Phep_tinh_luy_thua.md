@@ -67,7 +67,7 @@ flowchart TD
     A --> D["α không nguyên (hữu tỉ, vô tỉ)"]
     B --> B1["Điều kiện: a thuộc R"]
     C --> C1["Điều kiện: a khác 0"]
-    D --> D1["Điều kiện: a &gt; 0"]
+    D --> D1["Điều kiện: a > 0"]
     D1 --> E["Áp dụng đầy đủ 5 quy tắc tính và so sánh theo cơ số"]
 ```
 

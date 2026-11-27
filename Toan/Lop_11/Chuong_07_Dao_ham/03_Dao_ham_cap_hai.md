@@ -45,11 +45,11 @@ Xét một chất điểm chuyển động thẳng có phương trình tọa đ�
 
 | Nội dung | Công thức chuẩn | Lưu ý áp dụng |
 | :--- | :--- | :--- |
-| **Định nghĩa đạo hàm cấp hai** | $$y'' = f''(x) = \big(f'(x)\big)'$$ | Lấy đạo hàm liên tiếp 2 lần |
-| **Hàm hợp bậc hai** | $$\big(f(ax + b)\big)'' = a^2 f''(ax + b)$$ | $a, b$ là hằng số, $a \neq 0$ |
-| **Hàm $\sin(\omega t + \varphi)$** | $$\big(\sin(\omega t + \varphi)\big)'' = -\omega^2 \sin(\omega t + \varphi)$$ | Đặc trưng của dao động điều hòa |
-| **Hàm $\cos(\omega t + \varphi)$** | $$\big(\cos(\omega t + \varphi)\big)'' = -\omega^2 \cos(\omega t + \varphi)$$ | Phương trình $x'' + \omega^2 x = 0$ |
-| **Gia tốc tức thời** | $$a(t) = v'(t) = s''(t)$$ | $t$ tính bằng $\text{s}$, $s$ tính bằng $\text{m}$, $a$ bằng $\text{m/s}^2$ |
+| **Định nghĩa đạo hàm cấp hai** | $y'' = f''(x) = \big(f'(x)\big)'$ | Lấy đạo hàm liên tiếp 2 lần |
+| **Hàm hợp bậc hai** | $\big(f(ax + b)\big)'' = a^2 f''(ax + b)$ | $a, b$ là hằng số, $a \neq 0$ |
+| **Hàm $\sin(\omega t + \varphi)$** | $\big(\sin(\omega t + \varphi)\big)'' = -\omega^2 \sin(\omega t + \varphi)$ | Đặc trưng của dao động điều hòa |
+| **Hàm $\cos(\omega t + \varphi)$** | $\big(\cos(\omega t + \varphi)\big)'' = -\omega^2 \cos(\omega t + \varphi)$ | Phương trình $x'' + \omega^2 x = 0$ |
+| **Gia tốc tức thời** | $a(t) = v'(t) = s''(t)$ | $t$ tính bằng $\text{s}$, $s$ tính bằng $\text{m}$, $a$ bằng $\text{m/s}^2$ |
 
 ---
 

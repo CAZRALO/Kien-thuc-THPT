@@ -40,11 +40,11 @@
 
 | Loại lực | Công thức độ lớn | Kí hiệu & Đơn vị chuẩn SI |
 | :--- | :---: | :--- |
-| **Trọng lực** | $$P = mg$$ | $m$: khối lượng ($\text{kg}$); $g$: gia tốc trọng trường ($\text{m/s}^2$) |
-| **Lực ma sát trượt** | $$F_{\text{mst}} = \mu_t N$$ | $\mu_t$: hệ số ma sát trượt (không đơn vị); $N$: phản lực pháp tuyến ($\text{N}$) |
-| **Lực ma sát nghỉ** | $$0 \le F_{\text{msn}} \le \mu_n N$$ | $\mu_n$: hệ số ma sát nghỉ cực đại ($\mu_n \ge \mu_t$) |
-| **Lực đẩy Archimedes** | $$F_A = \rho g V_{\text{chìm}}$$ | $\rho$: khối lượng riêng chất lưu ($\text{kg/m}^3$); $V_{\text{chìm}}$: thể tích phần chìm ($\text{m}^3$) |
-| **Áp lực trên mặt nghiêng góc $\alpha$** | $$N = mg\cos\alpha$$ | (Khi không có lực khác tác dụng theo phương vuông góc mặt nghiêng) |
+| **Trọng lực** | $P = mg$ | $m$: khối lượng ($\text{kg}$); $g$: gia tốc trọng trường ($\text{m/s}^2$) |
+| **Lực ma sát trượt** | $F_{\text{mst}} = \mu_t N$ | $\mu_t$: hệ số ma sát trượt (không đơn vị); $N$: phản lực pháp tuyến ($\text{N}$) |
+| **Lực ma sát nghỉ** | $0 \le F_{\text{msn}} \le \mu_n N$ | $\mu_n$: hệ số ma sát nghỉ cực đại ($\mu_n \ge \mu_t$) |
+| **Lực đẩy Archimedes** | $F_A = \rho g V_{\text{chìm}}$ | $\rho$: khối lượng riêng chất lưu ($\text{kg/m}^3$); $V_{\text{chìm}}$: thể tích phần chìm ($\text{m}^3$) |
+| **Áp lực trên mặt nghiêng góc $\alpha$** | $N = mg\cos\alpha$ | (Khi không có lực khác tác dụng theo phương vuông góc mặt nghiêng) |
 
 ---
 

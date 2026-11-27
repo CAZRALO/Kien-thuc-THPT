@@ -42,13 +42,13 @@ Xét phản ứng hạt nhân: $^{A_1}_{Z_1}X_1 + ^{A_2}_{Z_2}X_2 \to ^{A_3}_{Z_
 
 | Nội dung | Công thức chuẩn | Ghi chú |
 | :--- | :--- | :--- |
-| **Bảo toàn điện tích** | $$Z_1 + Z_2 = Z_3 + Z_4$$ | Tính cả điện tích của hạt sơ cấp ($e^-, e^+, p, n$) |
-| **Bảo toàn số khối** | $$A_1 + A_2 = A_3 + A_4$$ | $A = 0$ đối với $e^-, e^+, \gamma, \nu$ |
-| **Bảo toàn động lượng** | $$\vec{p}_1 + \vec{p}_2 = \vec{p}_3 + \vec{p}_4$$ | Liên hệ động năng: $p^2 = 2mK$ |
-| **Bảo toàn năng lượng toàn phần** | $$m_{\text{trước}}c^2 + K_{\text{trước}} = m_{\text{sau}}c^2 + K_{\text{sau}}$$ | $K_{\text{trước}} = K_1 + K_2$; $K_{\text{sau}} = K_3 + K_4$ |
-| **Năng lượng phản ứng (theo khối lượng)** | $$\Delta E = (m_{\text{trước}} - m_{\text{sau}})c^2$$ | $m_{\text{trước}} = m_1 + m_2$; $m_{\text{sau}} = m_3 + m_4$ |
-| **Năng lượng phản ứng (theo $\Delta m, E_{\text{lk}}$)** | $$\Delta E = (\Delta m_{\text{sau}} - \Delta m_{\text{trước}})c^2 = E_{\text{lk sau}} - E_{\text{lk trước}}$$ | Lấy tổng của các hạt sau trừ các hạt trước |
-| **Năng lượng phản ứng (theo động năng)** | $$\Delta E = K_{\text{sau}} - K_{\text{trước}}$$ | $\Delta E > 0$: tỏa năng lượng; $\Delta E < 0$: thu |
+| **Bảo toàn điện tích** | $Z_1 + Z_2 = Z_3 + Z_4$ | Tính cả điện tích của hạt sơ cấp ($e^-, e^+, p, n$) |
+| **Bảo toàn số khối** | $A_1 + A_2 = A_3 + A_4$ | $A = 0$ đối với $e^-, e^+, \gamma, \nu$ |
+| **Bảo toàn động lượng** | $\vec{p}_1 + \vec{p}_2 = \vec{p}_3 + \vec{p}_4$ | Liên hệ động năng: $p^2 = 2mK$ |
+| **Bảo toàn năng lượng toàn phần** | $m_{\text{trước}}c^2 + K_{\text{trước}} = m_{\text{sau}}c^2 + K_{\text{sau}}$ | $K_{\text{trước}} = K_1 + K_2$; $K_{\text{sau}} = K_3 + K_4$ |
+| **Năng lượng phản ứng (theo khối lượng)** | $\Delta E = (m_{\text{trước}} - m_{\text{sau}})c^2$ | $m_{\text{trước}} = m_1 + m_2$; $m_{\text{sau}} = m_3 + m_4$ |
+| **Năng lượng phản ứng (theo $\Delta m, E_{\text{lk}}$)** | $\Delta E = (\Delta m_{\text{sau}} - \Delta m_{\text{trước}})c^2 = E_{\text{lk sau}} - E_{\text{lk trước}}$ | Lấy tổng của các hạt sau trừ các hạt trước |
+| **Năng lượng phản ứng (theo động năng)** | $\Delta E = K_{\text{sau}} - K_{\text{trước}}$ | $\Delta E > 0$: tỏa năng lượng; $\Delta E < 0$: thu |
 
 ---
 

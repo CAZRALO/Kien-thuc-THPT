@@ -37,11 +37,11 @@
 
 | Khái niệm / Quy tắc | Công thức chuẩn | Chú thích kí hiệu và đơn vị (SI) |
 | :--- | :---: | :--- |
-| **Momen lực** | $$M = F \cdot d$$ | $M$: momen lực ($\text{N}\cdot\text{m}$); $F$: độ lớn lực ($\text{N}$); $d$: cánh tay đòn ($\text{m}$) |
-| **Cánh tay đòn khi lực nghiêng góc $\alpha$** | $$d = OA \cdot \sin\alpha$$ | $OA$: khoảng cách từ trục quay $O$ đến điểm đặt lực ($\text{m}$); $\alpha = (\widehat{OA, \vec{F}})$ |
-| **Momen của ngẫu lực** | $$M = F \cdot d$$ | $F$: độ lớn mỗi lực ($\text{N}$); $d$: khoảng cách giữa hai giá của hai lực ($\text{m}$) |
-| **Quy tắc momen lực** | $$\sum M_{\text{cùng chiều KĐH}} = \sum M_{\text{ngược chiều KĐH}}$$ | KĐH: chiều kim đồng hồ |
-| **Điều kiện cân bằng tổng quát** | $$\sum \vec{F} = \vec{0} \quad \text{và} \quad \sum M = 0$$ | Đảm bảo vật đứng yên cả về tịnh tiến lẫn quay |
+| **Momen lực** | $M = F \cdot d$ | $M$: momen lực ($\text{N}\cdot\text{m}$); $F$: độ lớn lực ($\text{N}$); $d$: cánh tay đòn ($\text{m}$) |
+| **Cánh tay đòn khi lực nghiêng góc $\alpha$** | $d = OA \cdot \sin\alpha$ | $OA$: khoảng cách từ trục quay $O$ đến điểm đặt lực ($\text{m}$); $\alpha = (\widehat{OA, \vec{F}})$ |
+| **Momen của ngẫu lực** | $M = F \cdot d$ | $F$: độ lớn mỗi lực ($\text{N}$); $d$: khoảng cách giữa hai giá của hai lực ($\text{m}$) |
+| **Quy tắc momen lực** | $\sum M_{\text{cùng chiều KĐH}} = \sum M_{\text{ngược chiều KĐH}}$ | KĐH: chiều kim đồng hồ |
+| **Điều kiện cân bằng tổng quát** | $\sum \vec{F} = \vec{0} \quad \text{và} \quad \sum M = 0$ | Đảm bảo vật đứng yên cả về tịnh tiến lẫn quay |
 
 ---
 

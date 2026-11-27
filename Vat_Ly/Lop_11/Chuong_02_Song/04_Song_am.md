@@ -44,10 +44,10 @@
 
 | Đại lượng | Công thức | Giải thích & Đơn vị |
 | :--- | :--- | :--- |
-| **Cường độ âm (nguồn điểm đẳng hướng)** | $$I = \frac{\mathcal{P}}{S} = \frac{\mathcal{P}}{4\pi r^2}$$ | $\mathcal{P}$ ($\text{W}$) là công suất nguồn âm; $r$ ($\text{m}$) là khoảng cách tới nguồn; $I$ ($\text{W/m}^2$) |
-| **Mức cường độ âm (đơn vị $\text{dB}$)** | $$L = 10 \lg\left(\frac{I}{I_0}\right)$$ | $I_0 = 10^{-12}\text{ W/m}^2$ là cường độ âm chuẩn; $1\text{ B} = 10\text{ dB}$ |
-| **Tìm $I$ khi biết $L$ ($\text{dB}$)** | $$I = I_0 \cdot 10^{\frac{L}{10}}$$ | Đổi đơn vị $\text{B} \rightarrow \text{dB}$ bằng cách nhân $10$ trước khi thay vào |
-| **Hiệu mức cường độ âm tại 2 vị trí** | $$L_2 - L_1 = 10 \lg\left(\frac{I_2}{I_1}\right) = 20 \lg\left(\frac{r_1}{r_2}\right)$$ | Áp dụng khi nguồn có công suất $\mathcal{P}$ không đổi trong môi trường đẳng hướng |
+| **Cường độ âm (nguồn điểm đẳng hướng)** | $I = \frac{\mathcal{P}}{S} = \frac{\mathcal{P}}{4\pi r^2}$ | $\mathcal{P}$ ($\text{W}$) là công suất nguồn âm; $r$ ($\text{m}$) là khoảng cách tới nguồn; $I$ ($\text{W/m}^2$) |
+| **Mức cường độ âm (đơn vị $\text{dB}$)** | $L = 10 \lg\left(\frac{I}{I_0}\right)$ | $I_0 = 10^{-12}\text{ W/m}^2$ là cường độ âm chuẩn; $1\text{ B} = 10\text{ dB}$ |
+| **Tìm $I$ khi biết $L$ ($\text{dB}$)** | $I = I_0 \cdot 10^{\frac{L}{10}}$ | Đổi đơn vị $\text{B} \rightarrow \text{dB}$ bằng cách nhân $10$ trước khi thay vào |
+| **Hiệu mức cường độ âm tại 2 vị trí** | $L_2 - L_1 = 10 \lg\left(\frac{I_2}{I_1}\right) = 20 \lg\left(\frac{r_1}{r_2}\right)$ | Áp dụng khi nguồn có công suất $\mathcal{P}$ không đổi trong môi trường đẳng hướng |
 
 ---
 

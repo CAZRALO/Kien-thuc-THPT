@@ -43,11 +43,11 @@
 
 | Đại lượng / Định luật | Công thức | Giải thích kí hiệu & Đơn vị (SI) |
 |:---|:---:|:---|
-| **Nhiệt lượng thu/tỏa khi đổi nhiệt độ** | $$Q = m \cdot c \cdot \Delta T = m \cdot c \cdot \Delta t$$ | $m$: khối lượng ($\text{kg}$); $c$: nhiệt dung riêng ($\text{J/(kg}\cdot\text{K)}$); $\Delta T = T_2 - T_1$ ($\text{K}$) |
-| **Nhiệt lượng nóng chảy / đông đặc** | $$Q = \lambda \cdot m$$ | $\lambda$: nhiệt nóng chảy riêng ($\text{J/kg}$); $m$: khối lượng phần chất chuyển thể ($\text{kg}$) |
-| **Nhiệt lượng hóa hơi / ngưng tụ** | $$Q = L \cdot m$$ | $L$: nhiệt hóa hơi riêng ($\text{J/kg}$); $m$: khối lượng chất lỏng hóa hơi ($\text{kg}$) |
-| **Nhiệt lượng nguồn điện & Hiệu suất** | $$Q_{\text{ích}} = H \cdot P \cdot \tau = H \cdot U I \tau$$ | $P$: công suất ($\text{W}$); $\tau$: thời gian ($\text{s}$); $H$: hiệu suất truyền nhiệt ($0 < H \le 1$) |
-| **Phương trình cân bằng nhiệt** | $$\sum Q_{\text{tỏa}} = \sum Q_{\text{thu}}$$ | Áp dụng cho hệ cô lập nhiệt (tổng nhiệt lượng vật nóng tỏa ra bằng vật lạnh thu vào) |
+| **Nhiệt lượng thu/tỏa khi đổi nhiệt độ** | $Q = m \cdot c \cdot \Delta T = m \cdot c \cdot \Delta t$ | $m$: khối lượng ($\text{kg}$); $c$: nhiệt dung riêng ($\text{J/(kg}\cdot\text{K)}$); $\Delta T = T_2 - T_1$ ($\text{K}$) |
+| **Nhiệt lượng nóng chảy / đông đặc** | $Q = \lambda \cdot m$ | $\lambda$: nhiệt nóng chảy riêng ($\text{J/kg}$); $m$: khối lượng phần chất chuyển thể ($\text{kg}$) |
+| **Nhiệt lượng hóa hơi / ngưng tụ** | $Q = L \cdot m$ | $L$: nhiệt hóa hơi riêng ($\text{J/kg}$); $m$: khối lượng chất lỏng hóa hơi ($\text{kg}$) |
+| **Nhiệt lượng nguồn điện & Hiệu suất** | $Q_{\text{ích}} = H \cdot P \cdot \tau = H \cdot U I \tau$ | $P$: công suất ($\text{W}$); $\tau$: thời gian ($\text{s}$); $H$: hiệu suất truyền nhiệt ($0 < H \le 1$) |
+| **Phương trình cân bằng nhiệt** | $\sum Q_{\text{tỏa}} = \sum Q_{\text{thu}}$ | Áp dụng cho hệ cô lập nhiệt (tổng nhiệt lượng vật nóng tỏa ra bằng vật lạnh thu vào) |
 
 ---
 

@@ -50,10 +50,10 @@ Giả sử hàm số $y = f(x)$ có đạo hàm trên khoảng $K$:
 
 ```mermaid
 graph TD
-    A[Bước 1: Tìm tập xác định D của hàm số] --> B[Bước 2: Tính đạo hàm y' = f' x]
-    B --> C[Bước 3: Tìm nghiệm x_i của y' = 0 hoặc điểm y' không xác định]
-    C --> D[Bước 4: Sắp xếp các nghiệm và lập Bảng Biến Thiên]
-    D --> E[Bước 5: Xét dấu y' và Kết luận các khoảng đồng biến / nghịch biến]
+    A["Bước 1: Tìm tập xác định D của hàm số"] --> B["Bước 2: Tính đạo hàm y' = f'(x)"]
+    B --> C["Bước 3: Tìm nghiệm x_i của y' = 0 hoặc điểm y' không xác định"]
+    C --> D["Bước 4: Sắp xếp các nghiệm và lập Bảng Biến Thiên"]
+    D --> E["Bước 5: Xét dấu y' và Kết luận các khoảng đồng biến / nghịch biến"]
     
     style A fill:#e0f2fe,stroke:#0284c7,stroke-width:2px
     style B fill:#fef3c7,stroke:#d97706,stroke-width:2px

@@ -60,7 +60,7 @@ flowchart TD
     A --> D["Parabol: MF = d(M, Delta)"]
     B --> B1["x^2/a^2 + y^2/b^2 = 1 (a lớn nhất: a^2 = b^2 + c^2)"]
     C --> C1["x^2/a^2 - y^2/b^2 = 1 (c lớn nhất: c^2 = a^2 + b^2)"]
-    D --> D1["y^2 = 2px (p &gt; 0, F(p/2; 0), Delta: x = -p/2)"]
+    D --> D1["y^2 = 2px (p > 0, F(p/2; 0), Delta: x = -p/2)"]
 ```
 
 <div align="center">

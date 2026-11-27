@@ -41,11 +41,11 @@ $$P(A \cap B) = P(B) \cdot P(A \mid B) = P(A) \cdot P(B \mid A)$$
 
 | Tên công thức | Biểu thức toán học | Điều kiện & Kí hiệu |
 | :--- | :--- | :--- |
-| **Định nghĩa xác suất có điều kiện** | $$P(A \mid B) = \frac{P(A \cap B)}{P(B)}$$ | $P(B) > 0$; $A \cap B$ là biến cố giao |
-| **Công thức đếm (đồng khả năng)** | $$P(A \mid B) = \frac{n(A \cap B)}{n(B)}$$ | $n(B)$: số kết quả thuận lợi của $B$ |
-| **Công thức nhân xác suất** | $$P(A \cap B) = P(B) \cdot P(A \mid B)$$ | $P(B) > 0$ (tương tự đổi vai trò $A, B$) |
-| **Xác suất biến cố đối có điều kiện** | $$P(\overline{A} \mid B) = 1 - P(A \mid B)$$ | $P(B) > 0$; $\overline{A}$ là biến cố đối của $A$ |
-| **Nhân xác suất khi độc lập** | $$P(A \cap B) = P(A) \cdot P(B)$$ | $A, B$ là hai biến cố độc lập |
+| **Định nghĩa xác suất có điều kiện** | $P(A \mid B) = \frac{P(A \cap B)}{P(B)}$ | $P(B) > 0$; $A \cap B$ là biến cố giao |
+| **Công thức đếm (đồng khả năng)** | $P(A \mid B) = \frac{n(A \cap B)}{n(B)}$ | $n(B)$: số kết quả thuận lợi của $B$ |
+| **Công thức nhân xác suất** | $P(A \cap B) = P(B) \cdot P(A \mid B)$ | $P(B) > 0$ (tương tự đổi vai trò $A, B$) |
+| **Xác suất biến cố đối có điều kiện** | $P(\overline{A} \mid B) = 1 - P(A \mid B)$ | $P(B) > 0$; $\overline{A}$ là biến cố đối của $A$ |
+| **Nhân xác suất khi độc lập** | $P(A \cap B) = P(A) \cdot P(B)$ | $A, B$ là hai biến cố độc lập |
 
 ---
 

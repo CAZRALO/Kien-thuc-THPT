@@ -33,8 +33,8 @@
 ### 1. Công thức nghiệm của 4 phương trình lượng giác cơ bản ($k \in \mathbb{Z}$)
 | Phương trình | Điều kiện có nghiệm | Nếu $m$ là giá trị đặc biệt | Tổng quát (dùng $\arcsin, \arccos, \arctan, \operatorname{arccot}$) |
 | :--- | :---: | :--- | :--- |
-| $\sin x = m$ | $|m| \le 1$ | $\sin x = \sin\alpha \iff \left[\begin{array}{l}x = \alpha + k2\pi \\ x = \pi - \alpha + k2\pi\end{array}\right.$ | $\left[\begin{array}{l}x = \arcsin m + k2\pi \\ x = \pi - \arcsin m + k2\pi\end{array}\right.$ |
-| $\cos x = m$ | $|m| \le 1$ | $\cos x = \cos\alpha \iff x = \pm\alpha + k2\pi$ | $x = \pm\arccos m + k2\pi$ |
+| $\sin x = m$ | $\vert m\vert  \le 1$ | $\sin x = \sin\alpha \iff \left[\begin{array}{l}x = \alpha + k2\pi \\ x = \pi - \alpha + k2\pi\end{array}\right.$ | $\left[\begin{array}{l}x = \arcsin m + k2\pi \\ x = \pi - \arcsin m + k2\pi\end{array}\right.$ |
+| $\cos x = m$ | $\vert m\vert  \le 1$ | $\cos x = \cos\alpha \iff x = \pm\alpha + k2\pi$ | $x = \pm\arccos m + k2\pi$ |
 | $\tan x = m$ | $\forall m \in \mathbb{R}$ | $\tan x = \tan\alpha \iff x = \alpha + k\pi$ | $x = \arctan m + k\pi$ |
 | $\cot x = m$ | $\forall m \in \mathbb{R}$ | $\cot x = \cot\alpha \iff x = \alpha + k\pi$ | $x = \operatorname{arccot} m + k\pi$ |
 
@@ -52,8 +52,8 @@ $$\cos x = 0 \iff x = \frac{\pi}{2} + k\pi, \qquad \cos x = 1 \iff x = k2\pi, \q
 flowchart TD
     A["Phương trình lượng giác cơ bản"] --> B["sin x = m hoặc cos x = m"]
     A --> C["tan x = m hoặc cot x = m"]
-    B --> B1["Kiểm tra |m| &gt; 1: Vô nghiệm"]
-    B --> B2["Kiểm tra |m| &lt;= 1: Đổi về sin u = sin v hoặc cos u = cos v"]
+    B --> B1["Kiểm tra |m| > 1: Vô nghiệm"]
+    B --> B2["Kiểm tra |m| <= 1: Đổi về sin u = sin v hoặc cos u = cos v"]
     C --> C1["Luôn có nghiệm với mọi m thuộc R"]
     C --> C2["Đưa về tan u = tan v hoặc cot u = cot v"]
     B2 --> D["Kết hợp điều kiện và lọc nghiệm trên khoảng"]

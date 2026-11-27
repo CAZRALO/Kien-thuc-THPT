@@ -48,11 +48,11 @@ Cho đồ thị $(C)$ của hàm số $y = f(x)$ có đạo hàm tại $x_0$. Đ
 
 | Tên công thức | Biểu thức toán học | Giải thích kí hiệu |
 | :--- | :--- | :--- |
-| **Định nghĩa đạo hàm (dạng 1)** | $$f'(x_0) = \lim_{x \to x_0} \frac{f(x) - f(x_0)}{x - x_0}$$ | $x_0 \in (a; b)$ là điểm xét đạo hàm |
-| **Định nghĩa đạo hàm (dạng 2)** | $$f'(x_0) = \lim_{\Delta x \to 0} \frac{f(x_0 + \Delta x) - f(x_0)}{\Delta x}$$ | $\Delta x$: số gia đối số; $\Delta y$: số gia hàm số |
-| **Hệ số góc tiếp tuyến** | $$k = f'(x_0)$$ | $k$: hệ số góc tiếp tuyến tại $M_0(x_0; y_0)$ |
-| **Phương trình tiếp tuyến tại $M_0$** | $$y - y_0 = f'(x_0)(x - x_0)$$ | $y_0 = f(x_0)$ là tung độ tiếp điểm |
-| **Vận tốc tức thời** | $$v(t_0) = s'(t_0) = \lim_{\Delta t \to 0} \frac{s(t_0 + \Delta t) - s(t_0)}{\Delta t}$$ | $s$: mét ($\text{m}$), $t$: giây ($\text{s}$), $v$: $\text{m/s}$ |
+| **Định nghĩa đạo hàm (dạng 1)** | $f'(x_0) = \lim_{x \to x_0} \frac{f(x) - f(x_0)}{x - x_0}$ | $x_0 \in (a; b)$ là điểm xét đạo hàm |
+| **Định nghĩa đạo hàm (dạng 2)** | $f'(x_0) = \lim_{\Delta x \to 0} \frac{f(x_0 + \Delta x) - f(x_0)}{\Delta x}$ | $\Delta x$: số gia đối số; $\Delta y$: số gia hàm số |
+| **Hệ số góc tiếp tuyến** | $k = f'(x_0)$ | $k$: hệ số góc tiếp tuyến tại $M_0(x_0; y_0)$ |
+| **Phương trình tiếp tuyến tại $M_0$** | $y - y_0 = f'(x_0)(x - x_0)$ | $y_0 = f(x_0)$ là tung độ tiếp điểm |
+| **Vận tốc tức thời** | $v(t_0) = s'(t_0) = \lim_{\Delta t \to 0} \frac{s(t_0 + \Delta t) - s(t_0)}{\Delta t}$ | $s$: mét ($\text{m}$), $t$: giây ($\text{s}$), $v$: $\text{m/s}$ |
 
 ---
 

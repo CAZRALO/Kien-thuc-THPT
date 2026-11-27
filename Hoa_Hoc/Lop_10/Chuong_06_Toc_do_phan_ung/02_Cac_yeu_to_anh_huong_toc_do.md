@@ -36,9 +36,9 @@ Theo thuyết va chạm, phản ứng hóa học chỉ xảy ra khi các hạt c
 
 | Nội dung | Công thức chuẩn | Giải thích kí hiệu & Lưu ý |
 | :--- | :--- | :--- |
-| **Quy tắc Van't Hoff** | $$\frac{v_{T_2}}{v_{T_1}} = \gamma^{\frac{T_2 - T_1}{10}}$$ | $v_{T_1}, v_{T_2}$: tốc độ phản ứng ở $T_1, T_2$ ($^\circ\text{C}$ hoặc $\text{K}$); $\gamma$: hệ số nhiệt độ Van't Hoff ($\gamma \approx 2 \div 4$). |
-| **Liên hệ tốc độ và thời gian** | $$\frac{v_{T_2}}{v_{T_1}} = \frac{t_1}{t_2} = \gamma^{\frac{T_2 - T_1}{10}}$$ | Với cùng một lượng chất phản ứng, thời gian phản ứng $t$ **tỉ lệ nghịch** với tốc độ phản ứng $v$. |
-| **Liên hệ nồng độ khí và áp suất** | $$C = \frac{n}{V} = \frac{p}{R \cdot T}$$ | Ở $T$ không đổi, tăng áp suất lên $k$ lần (nén khí) làm nồng độ khí tăng $k$ lần. |
+| **Quy tắc Van't Hoff** | $\frac{v_{T_2}}{v_{T_1}} = \gamma^{\frac{T_2 - T_1}{10}}$ | $v_{T_1}, v_{T_2}$: tốc độ phản ứng ở $T_1, T_2$ ($^\circ\text{C}$ hoặc $\text{K}$); $\gamma$: hệ số nhiệt độ Van't Hoff ($\gamma \approx 2 \div 4$). |
+| **Liên hệ tốc độ và thời gian** | $\frac{v_{T_2}}{v_{T_1}} = \frac{t_1}{t_2} = \gamma^{\frac{T_2 - T_1}{10}}$ | Với cùng một lượng chất phản ứng, thời gian phản ứng $t$ **tỉ lệ nghịch** với tốc độ phản ứng $v$. |
+| **Liên hệ nồng độ khí và áp suất** | $C = \frac{n}{V} = \frac{p}{R \cdot T}$ | Ở $T$ không đổi, tăng áp suất lên $k$ lần (nén khí) làm nồng độ khí tăng $k$ lần. |
 
 ---
 

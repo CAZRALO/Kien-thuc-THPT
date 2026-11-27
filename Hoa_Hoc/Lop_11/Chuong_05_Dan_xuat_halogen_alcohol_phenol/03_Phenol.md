@@ -52,10 +52,10 @@
 
 | Nội dung | Biểu thức / Tỉ lệ mol | Giải thích & Lưu ý |
 | :--- | :--- | :--- |
-| Dãy so sánh tính acid | $$HCl > CH_3COOH > H_2CO_3 > C_6H_5OH > HCO_3^- > H_2O > C_2H_5OH$$ | Phenol không làm đỏ quỳ tím |
-| Tỉ lệ mol phản ứng của $C_6H_5OH$ | $$n_{C_6H_5OH} = n_{NaOH} = n_{Na} = 2n_{H_2}$$ | $M_{C_6H_5OH} = 94\text{ g/mol}$ |
-| Phản ứng thế bromine tạo kết tủa | $$n_{Br_2} = 3n_{C_6H_5OH}; \quad n_{C_6H_2Br_3OH\downarrow} = n_{C_6H_5OH}$$ | $M_{C_6H_2Br_3OH} = 331\text{ g/mol}$ |
-| Phản ứng tạo picric acid | $$n_{HNO_3} = 3n_{C_6H_5OH}; \quad n_{C_6H_2(NO_2)_3OH} = n_{C_6H_5OH}$$ | $M_{C_6H_2(NO_2)_3OH} = 229\text{ g/mol}$ |
+| Dãy so sánh tính acid | $HCl > CH_3COOH > H_2CO_3 > C_6H_5OH > HCO_3^- > H_2O > C_2H_5OH$ | Phenol không làm đỏ quỳ tím |
+| Tỉ lệ mol phản ứng của $C_6H_5OH$ | $n_{C_6H_5OH} = n_{NaOH} = n_{Na} = 2n_{H_2}$ | $M_{C_6H_5OH} = 94\text{ g/mol}$ |
+| Phản ứng thế bromine tạo kết tủa | $n_{Br_2} = 3n_{C_6H_5OH}; \quad n_{C_6H_2Br_3OH\downarrow} = n_{C_6H_5OH}$ | $M_{C_6H_2Br_3OH} = 331\text{ g/mol}$ |
+| Phản ứng tạo picric acid | $n_{HNO_3} = 3n_{C_6H_5OH}; \quad n_{C_6H_2(NO_2)_3OH} = n_{C_6H_5OH}$ | $M_{C_6H_2(NO_2)_3OH} = 229\text{ g/mol}$ |
 
 ---
 
