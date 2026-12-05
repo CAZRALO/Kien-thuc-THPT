@@ -26,11 +26,16 @@
 - **Tổng hợp vận tốc:** Khi vật chuyển động trong hệ quy chiếu chuyển động (như thuyền trên dòng nước, người đi trên toa tàu), vận tốc tuyệt đối bằng tổng vectơ của vận tốc tương đối và vận tốc kéo theo: $\vec{v}_{13} = \vec{v}_{12} + \vec{v}_{23}$.
 
 ### 3. Đồ thị độ dịch chuyển – thời gian ($d - t$)
-- Trong **chuyển động thẳng đều** ($v = \text{const}$), phương trình độ dịch chuyển có dạng $d = v \cdot t$, nên đồ thị $d - t$ là một **đường thẳng xiên góc** đi qua gốc tọa độ (hoặc xuất phát từ $(0; d_0)$).
+- Trong **chuyển động thẳng đều** ($v = \text{const}$), phương trình độ dịch chuyển có dạng $d = v \cdot t$ (hoặc $x = x_0 + vt$ nếu xét tọa độ ban đầu $x_0 \ne 0$), nên đồ thị $d - t$ là một **đường thẳng xiên góc**.
 - **Ý nghĩa độ dốc (hệ số góc):** Hệ số góc của đồ thị $d - t$ chính bằng **vận tốc** của vật:
-  - Đồ thị đi lên ($v > 0$): vật chuyển động theo chiều dương.
+  - Đồ thị đi lên ($v > 0$): vật chuyển động theo chiều dương. Độ dốc càng lớn $\Rightarrow$ tốc độ càng lớn.
   - Đồ thị nằm ngang ($v = 0$): vật đứng yên.
   - Đồ thị đi xuống ($v < 0$): vật chuyển động ngược chiều dương.
+  - **Giao điểm của hai đồ thị $d - t$** (cùng gốc quy chiếu) cho biết **thời điểm và vị trí hai vật gặp nhau**.
+- **Đọc quãng đường $s$ và độ dịch chuyển $d$ trên đồ thị $d - t$:**
+  - Nếu đồ thị chỉ đi lên đơn điệu từ $(0; 0)$ (vật đi thẳng không đổi chiều theo chiều dương) thì giá trị tung độ bằng đúng quãng đường ($s = d$).
+  - Nếu đồ thị có đổi hướng (lên rồi xuống như *Hình 2a*) thì $d = d_{\text{cuối}} - d_{\text{đầu}}$, còn quãng đường phải cộng độ dài từng đoạn: $s = \sum \lvert \Delta d_i \rvert$.
+  - Khi đồ thị $d - t$ là **đường cong** (không phải đường thẳng), vận tốc đang thay đổi theo thời gian (chuyển động biến đổi, học kĩ ở bài sau).
 
 ---
 
@@ -92,7 +97,59 @@ flowchart LR
   <text x="270" y="74" fill="#f59e0b" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">v2 = 0</text>
   <text x="408" y="148" fill="#ef4444" font-family="Arial, sans-serif" font-size="11" font-weight="bold">v3 &lt; 0</text>
 </svg>
-<br><em>Hình 2: Đồ thị độ dịch chuyển - thời gian gồm ba giai đoạn: đi tới (v1 &gt; 0), đứng yên (v2 = 0) và đi lùi (v3 &lt; 0).</em>
+<br><em>Hình 2a: Đồ thị độ dịch chuyển - thời gian gồm ba giai đoạn: đi tới (v1 &gt; 0), đứng yên (v2 = 0) và đi lùi (v3 &lt; 0).</em>
+</div>
+
+<div align="center">
+<svg width="680" height="240" viewBox="0 0 680 240" xmlns="http://www.w3.org/2000/svg">
+  <rect width="680" height="240" rx="12" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="340" y="25" fill="#f8fafc" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle">CÁC DẠNG ĐỒ THỊ ĐỘ DỊCH CHUYỂN - THỜI GIAN (d - t) THƯỜNG GẶP</text>
+
+  <!-- Panel 1: So sanh do doc -->
+  <line x1="35" y1="190" x2="205" y2="190" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="210,190 202,186 202,194" fill="#94a3b8"/>
+  <text x="212" y="194" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10">t</text>
+  <line x1="35" y1="200" x2="35" y2="55" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="35,49 31,57 39,57" fill="#94a3b8"/>
+  <text x="35" y="45" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">d</text>
+  <line x1="35" y1="190" x2="125" y2="68" stroke="#22c55e" stroke-width="2.8"/>
+  <line x1="35" y1="190" x2="190" y2="125" stroke="#38bdf8" stroke-width="2.8"/>
+  <text x="132" y="75" fill="#22c55e" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold">Xe A (vA lớn)</text>
+  <text x="155" y="118" fill="#38bdf8" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold">Xe B (vB nhỏ)</text>
+  <text x="115" y="218" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10.5" text-anchor="middle">1. Độ dốc càng lớn, v càng lớn (s = d)</text>
+
+  <!-- Panel 2: Hai vat gap nhau -->
+  <line x1="255" y1="190" x2="425" y2="190" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="430,190 422,186 422,194" fill="#94a3b8"/>
+  <text x="432" y="194" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10">t</text>
+  <line x1="255" y1="200" x2="255" y2="55" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="255,49 251,57 259,57" fill="#94a3b8"/>
+  <text x="255" y="45" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">x</text>
+  <line x1="255" y1="190" x2="415" y2="75" stroke="#22c55e" stroke-width="2.6"/>
+  <line x1="255" y1="70" x2="415" y2="175" stroke="#f59e0b" stroke-width="2.6"/>
+  <circle cx="342" cy="127" r="4.5" fill="#ef4444"/>
+  <line x1="342" y1="127" x2="342" y2="190" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="255" y1="127" x2="342" y2="127" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="342" y="203" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="9.5" text-anchor="middle">t_gặp</text>
+  <text x="250" y="131" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="9.5" text-anchor="end">x_gặp</text>
+  <text x="249" y="74" fill="#f59e0b" font-family="Arial, sans-serif" font-size="9.5" text-anchor="end">x0</text>
+  <text x="347" y="118" fill="#ef4444" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Gặp nhau</text>
+  <text x="340" y="218" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10.5" text-anchor="middle">2. Giao điểm = Vị trí &amp; lúc gặp nhau</text>
+
+  <!-- Panel 3: Thang deu vs Bien doi -->
+  <line x1="475" y1="190" x2="645" y2="190" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="650,190 642,186 642,194" fill="#94a3b8"/>
+  <text x="652" y="194" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10">t</text>
+  <line x1="475" y1="200" x2="475" y2="55" stroke="#94a3b8" stroke-width="1.5"/>
+  <polygon points="475,49 471,57 479,57" fill="#94a3b8"/>
+  <text x="475" y="45" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">d</text>
+  <line x1="475" y1="190" x2="630" y2="95" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <path d="M 475 190 Q 565 182 625 65" fill="none" stroke="#a855f7" stroke-width="2.8"/>
+  <text x="595" y="138" fill="#38bdf8" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Thẳng đều</text>
+  <text x="565" y="80" fill="#c084fc" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Nhanh dần</text>
+  <text x="560" y="218" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10.5" text-anchor="middle">3. Đường thẳng (v const) vs Cong (v đổi)</text>
+</svg>
+<br><em>Hình 2b: So sánh độ dốc, điểm gặp nhau trên đồ thị x - t / d - t và nhận biết chuyển động thẳng đều với biến đổi.</em>
 </div>
 
 ---
@@ -129,7 +186,7 @@ Một người chạy bộ trên một đường thẳng: trong $40\text{ s}$ đ
 - **Kết luận:** Tốc độ trung bình là $5{,}33\text{ m/s}$; vận tốc trung bình là $2{,}67\text{ m/s}$ theo chiều dương.
 
 ### Ví dụ 2 (Vận dụng)
-Cho đồ thị độ dịch chuyển – thời gian của một chất điểm chuyển động trên đường thẳng như *Hình 2*: từ $0\text{ s}$ đến $4\text{ s}$ vật đi từ $d = 0$ đến $d = 12\text{ m}$; từ $4\text{ s}$ đến $6\text{ s}$ giữ nguyên $d = 12\text{ m}$; từ $6\text{ s}$ đến $10\text{ s}$ vật đi thẳng đều từ $d = 12\text{ m}$ về $d = -4\text{ m}$. Tính vận tốc trong từng giai đoạn, tốc độ trung bình và vận tốc trung bình từ $t = 0$ đến $t = 10\text{ s}$.
+Cho đồ thị độ dịch chuyển – thời gian của một chất điểm chuyển động trên đường thẳng như *Hình 2a*: từ $0\text{ s}$ đến $4\text{ s}$ vật đi từ $d = 0$ đến $d = 12\text{ m}$; từ $4\text{ s}$ đến $6\text{ s}$ giữ nguyên $d = 12\text{ m}$; từ $6\text{ s}$ đến $10\text{ s}$ vật đi thẳng đều từ $d = 12\text{ m}$ về $d = -4\text{ m}$. Tính vận tốc trong từng giai đoạn, tốc độ trung bình và vận tốc trung bình từ $t = 0$ đến $t = 10\text{ s}$.
 
 **Lời giải:**
 - **Vận tốc từng giai đoạn:**

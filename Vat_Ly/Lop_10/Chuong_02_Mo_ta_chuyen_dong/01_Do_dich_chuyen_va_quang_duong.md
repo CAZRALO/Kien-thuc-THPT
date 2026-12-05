@@ -37,7 +37,21 @@
 | **Dấu giá trị (trên trục $Ox$)** | Luôn không âm ($s \ge 0$) | Có thể dương, âm hoặc bằng $0$ |
 | **Phụ thuộc quỹ đạo** | Phụ thuộc toàn bộ hình dạng quỹ đạo | Chỉ phụ thuộc vị trí đầu và vị trí cuối |
 | **Khi vật đi rồi quay lại vị trí đầu** | $s > 0$ | $\vec{d} = \vec{0}$ ($d = 0$) |
-| **Trường hợp $s = \lvert d \rvert$** | Khi vật chuyển động thẳng **không đổi chiều** | Khi vật chuyển động thẳng **không đổi chiều** |
+| **Trường hợp $s = \lvert d \rvert$** | Khi vật chuyển động thẳng **không đổi chiều** (dù theo chiều dương hay chiều âm) | Khi vật chuyển động thẳng **không đổi chiều** (dù theo chiều dương hay chiều âm) |
+| **Trường hợp $s = d$** | Khi vật chuyển động thẳng **không đổi chiều và theo chiều dương** ($d \ge 0$) | Khi vật chuyển động thẳng **không đổi chiều và theo chiều dương** ($d \ge 0$) |
+
+### 5. Giải thích chi tiết: Khi nào quãng đường bằng độ dịch chuyển ($s = d$)?
+Trong các bài tập Động học, học sinh thường gặp cả hai cách viết: dùng độ dịch chuyển $d$ và dùng quãng đường $s$. Cần phân biệt rõ:
+- **Trường hợp $s = \lvert d \rvert$:** Xảy ra khi vật **chuyển động thẳng không đổi chiều** (đi theo một chiều duy nhất trên đường thẳng).
+- **Trường hợp $s = d$ (bằng nhau hoàn toàn cả về giá trị đại số):** Chỉ xảy ra khi thỏa mãn **đồng thời 2 điều kiện**:
+  1. Vật **chuyển động thẳng, không đổi chiều** (không quay đầu lại trong suốt thời gian khảo sát).
+  2. Vật **chuyển động theo chiều dương** của trục tọa độ $Ox$ (nên $d \ge 0$).
+- **Vì sao trong nhiều bài toán ta hay viết $s = d$?**  
+  Khi giải bài toán chuyển động thẳng một chiều (như ô tô tăng tốc, tàu hãm phanh đến khi dừng hẳn, vật rơi tự do...), ta thường **chủ động chọn chiều dương $Ox$ là chiều chuyển động** và vật không đổi chiều trong giai đoạn đó $\Rightarrow d = s \ge 0$. Nhờ vậy có thể thay trực tiếp $d$ bằng $s$ vào các công thức như $d = v_0 t + \frac{1}{2}at^2$ hay $v^2 - v_0^2 = 2ad \Rightarrow v^2 - v_0^2 = 2as$.
+- **Các trường hợp $s \ne d$ (tuyệt đối không thay $d$ bằng $s$):**
+  - *Đi thẳng không đổi chiều nhưng ngược chiều dương:* $d = -s < 0$ (ví dụ $s = 50\text{ m}$ nhưng $d = -50\text{ m}$).
+  - *Đi thẳng nhưng có đổi chiều:* ví dụ đi tới $100\text{ m}$ rồi lùi lại $40\text{ m}$ thì $s = 140\text{ m}$ còn $d = +60\text{ m}$ ($s > \lvert d \rvert$).
+  - *Chuyển động theo quỹ đạo cong* (chuyển động tròn, ném ngang, ném xiên): đường đi thực tế dài hơn đoạn thẳng nối đầu–cuối nên luôn có $s > \lvert d \rvert$.
 
 ---
 
@@ -49,7 +63,7 @@
 | **Tổng hợp độ dịch chuyển (vectơ)** | $\vec{d} = \vec{d}_1 + \vec{d}_2 + \dots + \vec{d}_n$ | $\vec{d}_i$: các độ dịch chuyển thành phần ($\text{m}$) |
 | **Hai độ dịch chuyển cùng phương** | $d = d_1 + d_2$ | Chiếu lên trục $Ox$: cùng chiều lấy dấu $+$, ngược chiều lấy dấu $-$ |
 | **Hai độ dịch chuyển vuông góc** | $d = \sqrt{d_1^2 + d_2^2}$ | Góc lệch $\alpha$ so với $\vec{d}_1$: $\tan\alpha = \dfrac{\lvert d_2 \rvert}{\lvert d_1 \rvert}$ |
-| **Quan hệ với quãng đường** | $s \ge \lvert \vec{d} \rvert$ | Dấu "$=$" xảy ra khi và chỉ khi vật đi thẳng không đổi chiều |
+| **Quan hệ với quãng đường** | $s \ge \lvert \vec{d} \rvert$ | Dấu "$=$" ($s = \lvert d \rvert$) xảy ra khi đi thẳng không đổi chiều; $s = d$ khi đi thẳng không đổi chiều **theo chiều dương** |
 
 ---
 
@@ -140,6 +154,7 @@ Một ca nô chạy trên mặt hồ phẳng lặng từ bến $A$ hướng th�
 > **Công thức vàng & Lưu ý tránh sai sót:**
 > - **Quãng đường ($s$):** Cộng dồn mọi đoạn đường đi được, **luôn dương**, không phụ thuộc chiều chuyển động.
 > - **Độ dịch chuyển ($\vec{d}$):** Chỉ quan tâm **điểm đầu và điểm cuối**. Khi vật chuyển động khép kín về lại vị trí ban đầu thì $d = 0$, nhưng $s > 0$.
+> - **Khi nào $s = d$?** Chỉ khi vật đi **thẳng, không đổi chiều và theo chiều dương** (thường đạt được bằng cách chọn chiều dương trùng chiều chuyển động). Nếu vật quay đầu hoặc đi ngược chiều dương thì $s \ne d$.
 > - **Lỗi sai thường gặp:** Quên đổi dấu âm cho đoạn chuyển động ngược chiều dương khi tính $d = d_1 + d_2$, hoặc nhầm lẫn cộng đại số trực tiếp $d_1 + d_2$ khi hai chuyển động vuông góc (phải dùng Pythagore $\sqrt{d_1^2 + d_2^2}$).
 
 ---
