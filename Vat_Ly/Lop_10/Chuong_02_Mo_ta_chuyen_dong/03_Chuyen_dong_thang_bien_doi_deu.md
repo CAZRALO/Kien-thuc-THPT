@@ -87,141 +87,23 @@ flowchart TD
 ```
 
 <div align="center">
-<svg width="540" height="280" viewBox="0 0 540 280" xmlns="http://www.w3.org/2000/svg">
-  <rect width="540" height="280" rx="12" fill="#0f172a" stroke="#334155" stroke-width="2"/>
-  <text x="270" y="26" fill="#f8fafc" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">ĐỒ THỊ VẬN TỐC - THỜI GIAN (v - t) &amp; Ý NGHĨA DIỆN TÍCH</text>
-  <polygon points="80,225 80,155 340,65 340,225" fill="#38bdf8" fill-opacity="0.2"/>
-  <line x1="80" y1="225" x2="490" y2="225" stroke="#94a3b8" stroke-width="2"/>
-  <polygon points="496,225 486,220 486,230" fill="#94a3b8"/>
-  <text x="502" y="229" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="12">t (s)</text>
-  <line x1="80" y1="250" x2="80" y2="42" stroke="#94a3b8" stroke-width="2"/>
-  <polygon points="80,36 75,46 85,46" fill="#94a3b8"/>
-  <text x="80" y="30" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">v (m/s)</text>
-  <line x1="80" y1="155" x2="340" y2="155" stroke="#475569" stroke-width="1.2" stroke-dasharray="4,4"/>
-  <line x1="80" y1="65" x2="340" y2="65" stroke="#475569" stroke-width="1.2" stroke-dasharray="4,4"/>
-  <line x1="340" y1="65" x2="340" y2="225" stroke="#475569" stroke-width="1.2" stroke-dasharray="4,4"/>
-  <line x1="80" y1="155" x2="340" y2="65" stroke="#22c55e" stroke-width="3.5"/>
-  <line x1="340" y1="65" x2="455" y2="135" stroke="#ef4444" stroke-width="3" stroke-dasharray="6,4"/>
-  <circle cx="80" cy="155" r="4.5" fill="#22c55e"/>
-  <circle cx="340" cy="65" r="4.5" fill="#22c55e"/>
-  <text x="66" y="229" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="11" text-anchor="end">0</text>
-  <text x="66" y="159" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="11" text-anchor="end">v0</text>
-  <text x="66" y="69" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="11" text-anchor="end">v</text>
-  <text x="340" y="242" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="11" text-anchor="middle">t</text>
-  <text x="210" y="188" fill="#38bdf8" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Diện tích S = d = (v0 + v)*t / 2</text>
-  <text x="200" y="95" fill="#22c55e" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">a &gt; 0 (Nhanh dần đều)</text>
-  <text x="420" y="92" fill="#ef4444" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">a &lt; 0 (Chậm dần đều)</text>
-</svg>
+
+![Đồ thị v - t biểu diễn gia tốc và độ dịch chuyển](./images/hinh_3a_do_thi_v_t_dien_tich.svg)
+
 <br><em>Hình 3a: Đồ thị v - t biểu diễn gia tốc qua độ dốc và độ dịch chuyển qua diện tích hình thang.</em>
 </div>
 
 <div align="center">
-<svg width="680" height="260" viewBox="0 0 680 260" xmlns="http://www.w3.org/2000/svg">
-  <rect width="680" height="260" rx="12" fill="#0f172a" stroke="#334155" stroke-width="2"/>
-  <text x="340" y="25" fill="#f8fafc" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle">CÁC DẠNG ĐỒ THỊ VẬN TỐC - THỜI GIAN (v - t) ĐẶC TRƯNG</text>
 
-  <!-- Panel 1: Thang deu a = 0 -->
-  <line x1="30" y1="165" x2="170" y2="165" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="175,165 167,161 167,169" fill="#94a3b8"/>
-  <text x="177" y="169" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10">t</text>
-  <line x1="30" y1="205" x2="30" y2="55" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="30,49 26,57 34,57" fill="#94a3b8"/>
-  <text x="30" y="45" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">v</text>
-  <rect x="30" y="100" width="120" height="65" fill="#38bdf8" fill-opacity="0.18"/>
-  <line x1="30" y1="100" x2="150" y2="100" stroke="#38bdf8" stroke-width="2.8"/>
-  <text x="24" y="104" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="9.5" text-anchor="end">v0</text>
-  <text x="90" y="138" fill="#38bdf8" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">s = d = v0*t</text>
-  <text x="98" y="226" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10.5" text-anchor="middle">1. Thẳng đều (a = 0)</text>
+![Các dạng đồ thị vận tốc - thời gian đặc trưng](./images/hinh_3b_cac_dang_do_thi_v_t.svg)
 
-  <!-- Panel 2: Nhanh dan deu v0 >= 0, a > 0 -->
-  <line x1="200" y1="165" x2="340" y2="165" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="345,165 337,161 337,169" fill="#94a3b8"/>
-  <text x="347" y="169" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10">t</text>
-  <line x1="200" y1="205" x2="200" y2="55" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="200,49 196,57 204,57" fill="#94a3b8"/>
-  <text x="200" y="45" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">v</text>
-  <line x1="200" y1="165" x2="320" y2="70" stroke="#22c55e" stroke-width="2.8"/>
-  <line x1="200" y1="130" x2="320" y2="62" stroke="#22c55e" stroke-width="2" stroke-dasharray="4,3"/>
-  <text x="295" y="102" fill="#22c55e" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold">v0 = 0</text>
-  <text x="235" y="92" fill="#22c55e" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold">v0 &gt; 0</text>
-  <text x="268" y="226" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10.5" text-anchor="middle">2. Nhanh dần đều (a &gt; 0, v &gt; 0)</text>
-
-  <!-- Panel 3: Cham dan deu roi doi chieu -->
-  <line x1="370" y1="135" x2="510" y2="135" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="515,135 507,131 507,139" fill="#94a3b8"/>
-  <text x="517" y="139" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10">t</text>
-  <line x1="370" y1="205" x2="370" y2="55" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="370,49 366,57 374,57" fill="#94a3b8"/>
-  <text x="370" y="45" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">v</text>
-  <polygon points="370,135 370,70 448,135" fill="#22c55e" fill-opacity="0.22"/>
-  <polygon points="448,135 495,135 495,175" fill="#ef4444" fill-opacity="0.25"/>
-  <line x1="370" y1="70" x2="495" y2="175" stroke="#f59e0b" stroke-width="2.8"/>
-  <circle cx="448" cy="135" r="3.5" fill="#f8fafc"/>
-  <text x="364" y="74" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="9.5" text-anchor="end">v0</text>
-  <text x="405" y="122" fill="#22c55e" font-family="Arial, sans-serif" font-size="10" font-weight="bold">S+</text>
-  <text x="476" y="153" fill="#ef4444" font-family="Arial, sans-serif" font-size="10" font-weight="bold">S-</text>
-  <text x="448" y="123" fill="#f8fafc" font-family="Arial, sans-serif" font-size="9" text-anchor="middle">đổi chiều</text>
-  <text x="438" y="226" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">3. Chậm dần rồi đổi chiều</text>
-  <text x="438" y="242" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="9.5" text-anchor="middle">(d = S+ - S- ; s = S+ + S-)</text>
-
-  <!-- Panel 4: Nhanh dan deu theo chieu am -->
-  <line x1="538" y1="80" x2="655" y2="80" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="660,80 652,76 652,84" fill="#94a3b8"/>
-  <text x="662" y="84" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10">t</text>
-  <line x1="538" y1="205" x2="538" y2="55" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="538,49 534,57 542,57" fill="#94a3b8"/>
-  <text x="538" y="45" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">v</text>
-  <line x1="538" y1="95" x2="640" y2="180" stroke="#ef4444" stroke-width="2.8"/>
-  <text x="533" y="98" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="9" text-anchor="end">v0</text>
-  <text x="595" y="125" fill="#ef4444" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold">a &lt; 0, v &lt; 0</text>
-  <text x="595" y="139" fill="#ef4444" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold">=&gt; a*v &gt; 0</text>
-  <text x="600" y="226" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">4. Nhanh dần chiều âm</text>
-</svg>
 <br><em>Hình 3b: Bốn trường hợp đồ thị v - t thường gặp và cách tính độ dịch chuyển d, quãng đường s khi vật đổi chiều.</em>
 </div>
 
 <div align="center">
-<svg width="680" height="240" viewBox="0 0 680 240" xmlns="http://www.w3.org/2000/svg">
-  <rect width="680" height="240" rx="12" fill="#0f172a" stroke="#334155" stroke-width="2"/>
-  <text x="340" y="25" fill="#f8fafc" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle">ĐỒ THỊ ĐỘ DỊCH CHUYỂN - THỜI GIAN (d - t) KHI BIẾN ĐỔI ĐỀU</text>
 
-  <!-- Panel 1: Thang deu -->
-  <line x1="40" y1="185" x2="205" y2="185" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="210,185 202,181 202,189" fill="#94a3b8"/>
-  <text x="212" y="189" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10">t</text>
-  <line x1="40" y1="195" x2="40" y2="55" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="40,49 36,57 44,57" fill="#94a3b8"/>
-  <text x="40" y="45" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">d</text>
-  <line x1="40" y1="185" x2="185" y2="75" stroke="#38bdf8" stroke-width="2.8"/>
-  <text x="120" y="102" fill="#38bdf8" font-family="Arial, sans-serif" font-size="10" font-weight="bold">d = v*t (bậc 1)</text>
-  <text x="120" y="214" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10.5" text-anchor="middle">1. Thẳng đều: Đường thẳng</text>
+![Đồ thị độ dịch chuyển - thời gian khi biến đổi đều](./images/hinh_3c_do_thi_d_t_bien_doi_deu.svg)
 
-  <!-- Panel 2: Nhanh dan deu a > 0 -->
-  <line x1="255" y1="185" x2="420" y2="185" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="425,185 417,181 417,189" fill="#94a3b8"/>
-  <text x="427" y="189" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10">t</text>
-  <line x1="255" y1="195" x2="255" y2="55" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="255,49 251,57 259,57" fill="#94a3b8"/>
-  <text x="255" y="45" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">d</text>
-  <path d="M 255 185 Q 345 178 405 65" fill="none" stroke="#22c55e" stroke-width="3"/>
-  <text x="315" y="105" fill="#22c55e" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Độ dốc tăng dần</text>
-  <text x="315" y="120" fill="#22c55e" font-family="Arial, sans-serif" font-size="10">(a &gt; 0, s = d)</text>
-  <text x="338" y="214" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10.5" text-anchor="middle">2. Nhanh dần đều: Parabol cong lên</text>
-
-  <!-- Panel 3: Cham dan deu v0 > 0, a < 0 -->
-  <line x1="470" y1="185" x2="640" y2="185" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="645,185 637,181 637,189" fill="#94a3b8"/>
-  <text x="647" y="189" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10">t</text>
-  <line x1="470" y1="195" x2="470" y2="55" stroke="#94a3b8" stroke-width="1.5"/>
-  <polygon points="470,49 466,57 474,57" fill="#94a3b8"/>
-  <text x="470" y="45" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="10" text-anchor="middle">d</text>
-  <path d="M 470 185 Q 525 65 570 85 T 635 175" fill="none" stroke="#f59e0b" stroke-width="3"/>
-  <circle cx="551" cy="80" r="4" fill="#ef4444"/>
-  <line x1="551" y1="80" x2="551" y2="185" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="551" y="68" fill="#ef4444" font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle">Đỉnh (v = 0, đổi chiều)</text>
-  <text x="551" y="199" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="9.5" text-anchor="middle">t_dừng</text>
-  <text x="555" y="214" fill="#94a3b8" font-family="Arial, sans-serif" font-size="10.5" text-anchor="middle">3. Chậm dần (a &lt; 0): Parabol úp xuống</text>
-</svg>
 <br><em>Hình 3c: So sánh đồ thị d - t của chuyển động thẳng đều (đường thẳng) và biến đổi đều (parabol).</em>
 </div>
 
